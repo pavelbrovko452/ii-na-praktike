@@ -1,0 +1,25 @@
+/* Демо-превью: служебные элементы снимка (полоса, уведомление, корзина/оформление). Цвета — токены темы с запасными значениями. */
+.kp-demo-banner{position:relative;z-index:50;margin:0;padding:8px 16px;background:var(--color-sun,#ffd36e);color:var(--color-ink-deep,#1e3a37);font:600 14px/1.4 system-ui,sans-serif;text-align:center}
+.kp-demo-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:1000;max-width:calc(100% - 32px);padding:12px 18px;border-radius:999px;background:var(--color-text,#284b47);color:var(--color-bg,#fff9f4);font:600 15px/1.4 system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:opacity .4s}
+.kp-demo-toast.is-hide{opacity:0}
+.kp-demo-cart{max-width:880px;margin:32px auto;padding:0 16px}
+.kp-demo-lines{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px}
+.kp-demo-lines li{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;padding:12px;border-radius:20px;background:var(--color-surface,#fff)}
+.kp-demo-lines li img{border-radius:14px;object-fit:cover}
+.kp-demo-lines .kp-rm{grid-column:2/4;justify-self:start;background:none;border:0;color:var(--color-coral-deep,#b5432f);text-decoration:underline;cursor:pointer;min-height:44px}
+.kp-q{min-width:44px;min-height:44px;border-radius:999px;border:2px solid var(--color-mint-deep,#2f7f6d);background:var(--color-surface,#fff);color:var(--color-text,#284b47);font-weight:800;cursor:pointer}
+.kp-demo-totals{display:grid;gap:16px;padding:20px;border-radius:24px;background:var(--color-surface,#fff)}
+.kp-demo-totals dl,.kp-checkout dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:0}
+.kp-demo-totals dd,.kp-checkout dd{margin:0;text-align:right}
+.kp-demo-totals fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+.kp-demo-totals label{display:flex;gap:8px;align-items:center;min-height:44px}
+.kp-coupon{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kp-coupon input,.kp-checkout input{min-height:44px;padding:8px 14px;border-radius:14px;border:2px solid var(--color-mint,#54bfa6);font:inherit;max-width:100%}
+.kp-checkout{display:grid;gap:12px;padding:20px;border-radius:24px;background:var(--color-surface,#fff)}
+.kp-checkout label{display:grid;gap:4px;font-weight:600}
+.kp-checkout input[readonly]{background:var(--color-bg,#fff9f4);color:var(--color-text,#284b47)}
+.kp-demo-note,.kp-demo-msg,.kp-demo-empty{padding:12px 16px;border-radius:16px;background:var(--color-mint-soft,#dff3ee);color:var(--color-text,#284b47)}
+@media (prefers-reduced-motion:reduce){.kp-demo-toast{transition:none}}
+
+/* digital-face-001: видимый фокус клавиатуры на ссылке карточки (WCAG 2.4.7) */
+.card__link:focus-visible{outline:3px solid #284B47;outline-offset:2px}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="kp-mark-t">
+<title id="kp-mark-t">Капитошка</title>
+<rect width="128" height="128" rx="32" fill="#FF806B"/>
+<g transform="translate(22 15) scale(.42)">
+  <path d="M100 14C100 14 28 104 28 156A72 72 0 0 0 172 156C172 104 100 14 100 14Z" fill="#54BFA6" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+  <circle cx="76" cy="160" r="11" fill="#284B47"/><circle cx="124" cy="160" r="11" fill="#284B47"/>
+  <path d="M78 184Q100 210 122 184" fill="none" stroke="#284B47" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="56" cy="184" r="13" fill="#FF806B"/><circle cx="144" cy="184" r="13" fill="#FF806B"/>
+</g>
+</svg>

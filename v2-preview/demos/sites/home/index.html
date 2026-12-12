@@ -1,0 +1,49 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Уют — демо-магазин товаров для дома</title>
+<link rel="stylesheet" href="../_shared/demo.css"><script src="../_shared/art.js"></script>
+<style>
+body{background:#f4f1ea;color:#23281f}
+header{position:sticky;top:0;z-index:50;background:#23281f;color:#f4f1ea;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.logo{font:700 21px DejaVu Serif,serif;letter-spacing:.02em}
+.bag{font-weight:700;font-size:14px;padding:8px 12px;border-radius:10px;background:#c5d36b;color:#23281f}
+.banner{margin:14px 18px;padding:18px;border-radius:6px;background:#dfe6c4;border-left:6px solid #7b8f3a}
+.banner h1{font:700 26px/1.1 DejaVu Serif,serif}.banner p{font-size:13px;margin-top:6px;color:#4d5543}
+.tabs{display:flex;gap:18px;padding:6px 18px;border-bottom:1px solid #d8d2c4;font-weight:700;font-size:14px;color:#7d7869}
+.tabs .on{color:#23281f;border-bottom:3px solid #7b8f3a;padding-bottom:8px}
+.list{padding:10px 18px 120px}
+.row{display:grid;grid-template-columns:96px 1fr auto;gap:12px;align-items:center;background:#fff;border-radius:8px;padding:10px;margin-bottom:10px}
+.row .im{width:96px;height:96px;border-radius:6px;overflow:hidden}.row .im svg{width:100%;height:100%}
+.row .n{font-weight:700}.row .d{font-size:12px;color:#7d7869;margin-top:4px}
+.row .go{width:38px;height:38px;border-radius:50%;background:#23281f;color:#fff;display:grid;place-items:center;font-weight:800}
+.page{position:fixed;inset:0;background:#f4f1ea;z-index:120;display:none;overflow:auto}
+.page.on{display:block}
+.page .big{height:360px}.page .big svg{width:100%;height:100%}
+.page .in{padding:18px}.page h2{font:700 26px DejaVu Serif,serif}.page .d{color:#59604d;margin:8px 0 14px;font-size:14px}
+.opts{display:flex;gap:8px;margin-bottom:16px}.opt{width:38px;height:38px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px #c9c2b2}.opt.on{box-shadow:0 0 0 3px #7b8f3a}
+.add{width:100%;padding:16px;border:0;border-radius:6px;background:#7b8f3a;color:#fff;font-weight:800;font-size:16px}
+.back{position:absolute;top:14px;left:14px;width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:800}
+.drawer{position:fixed;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;padding:18px;z-index:300;transform:translateY(110%);transition:transform .25s;box-shadow:0 -6px 30px rgba(0,0,0,.15)}
+.drawer.on{transform:none}
+.drawer h3{font:700 20px DejaVu Serif,serif;margin-bottom:12px}.drawer .it{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee}
+.drawer .it .im{width:56px;height:56px;border-radius:6px;overflow:hidden}.drawer .it svg{width:100%;height:100%}
+.drawer .note{font-size:12px;color:#7d7869;margin:12px 0}.drawer button{width:100%;padding:14px;border:0;border-radius:6px;background:#23281f;color:#fff;font-weight:800}
+</style></head><body>
+<header><div class="logo">Уют · дом</div><div class="bag" id="bag">Корзина · 0</div></header>
+<div class="banner"><h1>Вещи, с которыми дома теплее</h1><p>Демо-каталог: товары, варианты цвета, корзина</p></div>
+<div class="tabs"><span class="on">Всё</span><span>Кухня</span><span>Свет</span><span>Текстиль</span></div>
+<div class="list" id="list"></div>
+<div class="page" id="page"><div class="back">←</div><div class="big" id="big"></div><div class="in"><h2 id="pn"></h2><div class="d">Демо-карточка товара: описание, материал, уход</div>
+<div class="opts" id="opts"></div><button class="add" id="add">Добавить в корзину</button></div></div>
+<div class="drawer" id="drawer"><h3>Корзина</h3><div id="dl"></div><div class="note">Демо-оформление: оплата и доставка не подключены</div><button>Перейти к оформлению</button></div>
+<div class="demo-badge">ДЕМО-КОНЦЕПТ</div>
+<script>
+const IT=[['Кружка «Утро»','mug',{bg:'#efe6d8',floor:'#ded2bd',main:'#c65d3b'},'Кухня · керамика'],['Лампа «Тихий вечер»','lamp',{bg:'#e9ecdc',floor:'#d7dcc2',main:'#e7b84a'},'Свет · настольная'],['Ваза «Олива»','vase',{bg:'#eef0e6',floor:'#dfe3cf',main:'#7b8f3a'},'Декор · стекло'],['Подушка «Лён»','pillow',{bg:'#f1ece4',floor:'#e2d9cb',main:'#a9b7c9'},'Текстиль · лён'],['Плед «Клетка»','plaid',{bg:'#f2ebe1',floor:'#e5d9c7',main:'#9b4f3c'},'Текстиль · шерсть'],['Свеча «Кедр»','candle',{bg:'#ece9df',floor:'#dbd5c6',main:'#d9cbb1'},'Декор · соевый воск']];
+const L=document.getElementById('list');
+IT.forEach((x,i)=>{const r=document.createElement('div');r.className='row';r.dataset.i=i;r.innerHTML=`<div class="im">${homeItem(x[1],x[2])}</div><div><div class="n">${x[0]}</div><div class="d">${x[3]}</div></div><div class="go">›</div>`;r.onclick=()=>op(i);L.appendChild(r)});
+let cur=0;function op(i){cur=i;const x=IT[i];document.getElementById('big').innerHTML=homeItem(x[1],x[2]);document.getElementById('pn').textContent=x[0];
+document.getElementById('opts').innerHTML=['#c65d3b','#7b8f3a','#2f3b4d','#e7b84a'].map((c,k)=>`<div class="opt${k?'':' on'}" style="background:${c}" data-c="${c}"></div>`).join('');
+document.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{document.querySelectorAll('.opt').forEach(z=>z.classList.remove('on'));o.classList.add('on');x[2]={...x[2],main:o.dataset.c};document.getElementById('big').innerHTML=homeItem(x[1],x[2])});
+document.getElementById('page').classList.add('on')}
+let n=0;document.getElementById('add').onclick=()=>{n++;const x=IT[cur];document.getElementById('bag').textContent='Корзина · '+n;
+document.getElementById('dl').innerHTML+=`<div class="it"><div class="im">${homeItem(x[1],x[2])}</div><div><b>${x[0]}</b><div style="font-size:12px;color:#7d7869">1 шт · демо</div></div></div>`;document.getElementById('drawer').classList.add('on')};
+</script></body></html>

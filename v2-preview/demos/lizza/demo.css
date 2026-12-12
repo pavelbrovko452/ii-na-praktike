@@ -1,0 +1,112 @@
+/* SHOP-023: дополнения публичного DEMO к стилям темы LIZZA (theme.css — без изменений). Только токены LIZZA. */
+html { -webkit-text-size-adjust: 100%; }
+body.lzd { overflow-x: hidden; }
+.lzd [hidden] { display: none !important; }
+.lzd .brand img { display: block; height: 34px; width: auto; }
+.lzd .lz-hero__media { position: relative; }
+.lzd .lz-hero__media img, .lzd .lzd-hero-video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.lzd .lzd-hero-video { position: absolute; inset: 0; }
+.lzd .cart-count { position: absolute; top: 2px; right: 0; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--c-accent); color: var(--c-accent-ink); font-size: 11px; line-height: 18px; text-align: center; }
+.lzd .tabbar a { position: relative; }
+.lzd .tabbar .cart-count { top: 0; right: 18%; }
+.lzd-h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(24px, 6vw, 34px); margin: 18px 0 12px; overflow-wrap: anywhere; }
+.lzd-page { padding-top: 6px; padding-bottom: 32px; }
+.lzd-small { display: block; font-size: var(--fs-sm); color: var(--c-ink-2); }
+.lzd-note { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--radius); padding: 10px 12px; font-size: var(--fs-sm); }
+.lzd-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.lzd-actions .btn { flex: 1 1 220px; }
+.lzd-wide { width: 100%; margin-top: 12px; }
+.lzd-btn-sm { min-height: 44px; padding: 0 14px; }
+.lzd-link { background: none; border: 0; color: var(--c-accent); text-decoration: underline; cursor: pointer; min-height: 44px; padding: 0 6px; font: inherit; }
+.lzd-search { display: flex; gap: 8px; align-items: center; margin: 14px 0 6px; }
+.lzd-search .lz-search__input { flex: 1; min-width: 0; min-height: 44px; }
+.lzd-chips { margin: 10px 0 14px; }
+.lzd-chips .lz-chips__row { display: flex; flex-wrap: wrap; gap: 8px; }
+.lzd-chips .lz-chip { min-height: 40px; display: inline-flex; align-items: center; }
+.lzd-chips .lz-chip[aria-pressed="true"] { background: var(--c-accent); color: var(--c-accent-ink); border-color: var(--c-accent); }
+.lzd-grid { margin-top: 8px; }
+.lzd-card .lzc-cover { position: relative; }
+.lzd-count { position: absolute; right: 8px; bottom: 8px; background: rgba(250,245,238,.92); color: var(--c-ink); font-size: 11px; padding: 3px 7px; border-radius: 999px; }
+.lzd-card .stock { margin: 0 2px 8px; font-size: 13px; }
+.lzd-promo { background: var(--c-surface); border-top: 1px solid var(--c-line); border-bottom: 1px solid var(--c-line); padding: 22px 0; margin: 18px 0 0; }
+.lzd-promo h2 { font-family: var(--font-display); font-weight: 400; margin: 0 0 8px; }
+/* карточка товара */
+.lzd-product__grid { display: grid; gap: 18px; padding-top: 12px; padding-bottom: 28px; }
+@media (min-width: 900px) { .lzd-product__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; } }
+.lzd-gal { min-width: 0; }
+.lzd-gal__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--radius); background: var(--c-surface); }
+.lzd-gal__track::-webkit-scrollbar { display: none; }
+.lzd-gal__item { flex: 0 0 100%; margin: 0; scroll-snap-align: start; aspect-ratio: 4 / 5; }
+.lzd-gal__item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lzd-gal__dots { display: flex; justify-content: center; gap: 6px; margin-top: 8px; }
+.lzd-gal__dots button { width: 40px; height: 40px; border: 0; background: none; padding: 0; cursor: pointer; position: relative; }
+.lzd-gal__dots button::after { content: ""; position: absolute; inset: 16px; border-radius: 50%; background: var(--c-line); }
+.lzd-gal__dots button[aria-current="true"]::after { background: var(--c-accent); }
+.lzd-product .summary { min-width: 0; }
+.lzd-product .product_title { font-family: var(--font-display); font-weight: 400; font-size: clamp(24px, 6vw, 32px); margin: 4px 0 6px; overflow-wrap: anywhere; }
+.lzd-price { display: block; font-size: 20px; font-weight: 600; margin-bottom: 10px; }
+.lzd-price del, .lzd-lines .price del { color: var(--c-ink-2); font-weight: 400; font-size: .8em; margin-right: 6px; }
+.lzd-price ins, .lzd-lines .price ins { text-decoration: none; color: var(--c-sale); }
+.lzd-crumb { margin: 0; font-size: var(--fs-sm); }
+.lzd-label { margin: 14px 0 6px; font-weight: 500; }
+.lzd-optname { font-weight: 400; color: var(--c-ink-2); }
+.lzd-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.lzd-swatch { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--c-line); background: var(--c-surface); padding: 5px; cursor: pointer; }
+.lzd-swatch[aria-pressed="true"] { border: 2px solid var(--c-accent); padding: 4px; }
+.lzd-swatch.is-out { opacity: .45; }
+.lzd-swatch__dot { display: inline-block; width: 100%; height: 100%; border-radius: 50%; border: 1px solid rgba(54,34,31,.18); vertical-align: middle; }
+.lzd-chk .lzd-swatch__dot { width: 16px; height: 16px; }
+.lzd-size { min-width: 48px; min-height: 44px; padding: 0 12px; border: 1px solid var(--c-line); border-radius: var(--radius); background: var(--c-surface); color: var(--c-ink); font: inherit; cursor: pointer; }
+.lzd-size[aria-pressed="true"] { border-color: var(--c-accent); background: var(--c-accent); color: var(--c-accent-ink); }
+.lzd-size.is-out, .lzd-size:disabled { text-decoration: line-through; color: var(--c-ink-2); cursor: not-allowed; opacity: .6; }
+.lzd .stock.in-stock { color: var(--lz-ok); }
+.lzd .stock.out-of-stock { color: var(--lz-err); }
+.lzd-buy { display: flex; gap: 10px; align-items: stretch; margin-top: 10px; flex-wrap: wrap; }
+.lzd-buy .lzd-add { flex: 1 1 180px; min-height: 48px; }
+.lzd-qty { display: inline-flex; align-items: center; border: 1px solid var(--c-line); border-radius: var(--radius); background: var(--c-surface); }
+.lzd-qty button { width: 44px; height: 44px; border: 0; background: none; font-size: 20px; cursor: pointer; color: var(--c-ink); }
+.lzd-qty output { min-width: 28px; text-align: center; font-weight: 600; }
+/* корзина, заказ, оплата */
+.lzd-lines { list-style: none; margin: 0 0 14px; padding: 0; }
+.lzd-line { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid var(--c-line); align-items: center; }
+.lzd-line > img { grid-row: span 3; width: 72px; height: 90px; object-fit: cover; border-radius: var(--radius); }
+.lzd-line > div { min-width: 0; }
+.lzd-line b { display: block; font-weight: 500; overflow-wrap: anywhere; }
+.lzd-line .lzd-qty, .lzd-line .lzd-link { justify-self: start; }
+.lzd-line.is-bad { background: #fbeeee; }
+.lzd-lines--short li { padding: 6px 0; border-bottom: 1px solid var(--c-line); overflow-wrap: anywhere; }
+.lzd-delivery { border: 1px solid var(--c-line); border-radius: var(--radius); padding: 8px 12px; margin: 0 0 12px; }
+.lzd-delivery label { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.lzd-delivery input { width: 20px; height: 20px; }
+.lzd-sum { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; margin: 10px 0; }
+.lzd-sum dd { margin: 0; text-align: right; white-space: nowrap; }
+.lzd-sum__total { font-weight: 600; font-size: 18px; border-top: 1px solid var(--c-line); padding-top: 8px; }
+.lzd-pay__warn { background: var(--lz-beige); color: var(--lz-chocolate); font-weight: 600; padding: 12px 14px; border-radius: var(--radius); }
+.lzd-field { display: flex; flex-direction: column; gap: 4px; margin: 10px 0; font-weight: 500; }
+.lzd-field input, .lzd-field select { min-height: 44px; font: inherit; padding: 0 10px; border: 1px solid var(--c-line); border-radius: var(--radius); background: var(--c-surface); color: var(--c-ink); max-width: 100%; }
+.lzd-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+/* демо-управление */
+.lzd-mgr__list { list-style: none; padding: 0; margin: 12px 0; }
+.lzd-mgr__list li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--c-line); }
+.lzd-mgr__list img { width: 56px; height: 70px; object-fit: cover; border-radius: var(--radius); }
+.lzd-mgr__list b { display: block; font-weight: 500; overflow-wrap: anywhere; }
+.lzd-mgr__list .price { font-weight: 600; }
+.lzd-picks { display: flex; flex-wrap: wrap; gap: 8px; }
+.lzd-pick { position: relative; cursor: pointer; }
+.lzd-pick input { position: absolute; top: 4px; left: 4px; width: 20px; height: 20px; }
+.lzd-pick img { width: 64px; height: 80px; object-fit: cover; border-radius: var(--radius); border: 2px solid transparent; display: block; }
+.lzd-pick input:checked + img { border-color: var(--c-accent); }
+.lzd-chk { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px; border: 1px solid var(--c-line); border-radius: 999px; background: var(--c-surface); cursor: pointer; }
+.lzd-chk input { width: 18px; height: 18px; }
+.lzd-stock { overflow-x: auto; max-width: 100%; }
+.lzd-stock__t { border-collapse: collapse; }
+.lzd-stock__t th, .lzd-stock__t td { padding: 4px; text-align: center; font-weight: 400; font-size: var(--fs-sm); }
+.lzd-stock__t input { width: 62px; min-height: 40px; text-align: center; font: inherit; border: 1px solid var(--c-line); border-radius: var(--radius); }
+/* подвал и уведомления */
+.lzd-footer { padding-bottom: 80px; }
+.lzd-footer .footer-brand img { height: 56px; width: auto; }
+.lzd-made { font-weight: 500; margin: 12px 0 4px; }
+.lzd-footer .lzd-small { color: var(--c-dark-ink-2); }
+.lzd-cta { margin-top: 8px; }
+.lzd-toast { position: fixed; left: 50%; bottom: calc(76px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60; max-width: min(92vw, 520px); background: var(--lz-chocolate); color: var(--lz-milk); padding: 10px 14px; border-radius: var(--radius); font-size: var(--fs-sm); box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+@media (prefers-reduced-motion: reduce) { .lzd * { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }

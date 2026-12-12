@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Кофейня «Зерно» — учебный сайт</title>
+  <meta name="description" content="Учебный сайт кофейни «Зерно»: меню с ценами, адрес, часы работы. ДЕМО, уроки №3–4 «ИИ на практике».">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-bar" role="note">Учебный сайт · ДЕМО · контакты и цены условные</div>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="logo">☕ Зерно</p>
+      <h1>Свежий кофе и выпечка каждый день</h1>
+      <p class="lead">Маленькая кофейня у дома. Заходите за капучино или берите с собой.</p>
+      <button class="call call-main" type="button" data-call>📞 Позвонить</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="menu" aria-labelledby="menu-h">
+      <h2 id="menu-h">Меню</h2>
+      <div class="menu-groups">
+        <div class="menu-group">
+          <h3>Кофе</h3>
+          <ul class="menu">
+            <li><span>Эспрессо</span><b>700 ₸</b></li>
+            <li><span>Американо</span><b>900 ₸</b></li>
+            <li><span>Капучино</span><b>1 200 ₸</b></li>
+            <li><span>Латте</span><b>1 300 ₸</b></li>
+            <li><span>Раф</span><b>1 500 ₸</b></li>
+          </ul>
+        </div>
+        <div class="menu-group">
+          <h3>Выпечка</h3>
+          <ul class="menu">
+            <li><span>Круассан</span><b>900 ₸</b></li>
+            <li><span>Чизкейк</span><b>1 400 ₸</b></li>
+          </ul>
+          <p class="note">Цены условные — это учебный пример.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="info">
+      <section id="address" aria-labelledby="addr-h">
+        <h2 id="addr-h"><span aria-hidden="true">📍</span> Адрес</h2>
+        <p>ул. Примерная, 1</p>
+        <p class="note">Демо-адрес, кофейня вымышленная.</p>
+      </section>
+      <section id="hours" aria-labelledby="hours-h">
+        <h2 id="hours-h"><span aria-hidden="true">🕗</span> Часы работы</h2>
+        <p>Пн–Пт: 8:00–21:00</p>
+        <p>Сб–Вс: 9:00–22:00</p>
+      </section>
+    </div>
+
+    <section class="cta" aria-label="Связаться">
+      <p>Хотите заказать заранее?</p>
+      <button class="call call-main" type="button" data-call>📞 Позвонить</button>
+    </section>
+  </main>
+
+  <footer class="wrap">Учебный сайт уроков №3–4 «ИИ на практике». Без оплаты и без личных данных.</footer>
+
+  <div class="callbar" aria-label="Быстрый звонок">
+    <button class="call call-main" type="button" data-call>📞 Позвонить</button>
+  </div>
+
+  <div class="toast" id="toast" role="dialog" aria-modal="false" aria-labelledby="toast-t" hidden>
+    <p id="toast-t"><b>ДЕМО:</b> звонок не выполняется.</p>
+    <p class="note">В настоящем сайте здесь будет номер кофейни.</p>
+    <button type="button" id="toast-ok">Понятно</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

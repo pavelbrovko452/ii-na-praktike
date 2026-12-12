@@ -1,0 +1,135 @@
+/* Урок №4: улучшенный дизайн сайта урока №3. Палитра та же кофейная, плюс карамельный акцент для главного действия. */
+:root {
+  --brown: #6b4226;
+  --brown-dark: #4a2c18;
+  --espresso: #33200f;
+  --cream: #faf6f0;
+  --sand: #efe3d4;
+  --line: #eadccb;
+  --caramel: #e8a055;
+  --ink: #2b1d14;
+  --muted: #6e5a4b;
+  --radius: 18px;
+  --shadow: 0 1px 2px rgba(51, 32, 15, .06), 0 8px 24px rgba(51, 32, 15, .07);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 18px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+.demo-bar {
+  background: var(--espresso); color: #fff; text-align: center;
+  font-size: 14px; font-weight: 600; padding: 7px 12px;
+}
+
+/* Шапка: крупный заголовок, спокойный подзаголовок, заметная карамельная кнопка */
+.hero {
+  background: linear-gradient(160deg, var(--brown) 0%, var(--brown-dark) 100%);
+  color: #fff; padding: 56px 0 60px;
+}
+.logo {
+  display: inline-block; margin: 0 0 18px; padding: 6px 14px; border-radius: 999px;
+  background: rgba(255, 255, 255, .12); font-size: 18px; font-weight: 800; letter-spacing: .02em;
+}
+.hero h1 { margin: 0 0 14px; font-size: 48px; line-height: 1.08; letter-spacing: -.01em; max-width: 14em; text-wrap: balance; }
+.lead { margin: 0 0 30px; font-size: 20px; color: #f6eadc; max-width: 30em; }
+
+.call {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 56px; padding: 14px 32px;
+  border: 0; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 19px; font-weight: 800;
+}
+.call-main { background: var(--caramel); color: var(--ink); box-shadow: 0 6px 18px rgba(232, 160, 85, .35); }
+.call-main:hover { background: #eeaa62; }
+.call:focus-visible, #toast-ok:focus-visible { outline: 3px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 6px var(--espresso); }
+
+/* Основная часть: ровные отступы между блоками */
+/* В уроке №3 класс .wrap перебивал отступ у main, и «Меню» прилипало к шапке (0 px). Теперь отступ задан точнее. */
+main.wrap { padding-top: 48px; padding-bottom: 24px; }
+section { margin-bottom: 40px; }
+h2 { margin: 0 0 18px; font-size: 32px; line-height: 1.15; color: var(--brown-dark); letter-spacing: -.01em; }
+h3 {
+  margin: 0 0 10px; font-size: 14px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--brown);
+}
+
+/* Меню: группы, название и цена рядом, цифры в столбик */
+.menu-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.menu-group { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 22px 14px; }
+.menu { list-style: none; margin: 0; padding: 0; }
+.menu li {
+  display: flex; align-items: baseline; gap: 10px; padding: 11px 0;
+  border-bottom: 1px solid var(--line); font-size: 19px;
+}
+.menu li:last-child { border-bottom: 0; }
+.menu li span { font-weight: 600; }
+.menu li::after { content: ""; order: 1; flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-5px); }
+.menu b { order: 2; white-space: nowrap; color: var(--brown-dark); font-variant-numeric: tabular-nums; }
+.note { margin: 10px 0 0; font-size: 15px; color: var(--muted); }
+
+/* Адрес и часы: компактные карточки */
+.info { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 40px; }
+.info section { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; margin: 0; }
+.info h2 { font-size: 22px; margin-bottom: 10px; }
+.info p { margin: 0 0 4px; font-size: 19px; }
+.info .note { font-size: 15px; }
+
+/* Призыв: тёмный блок, чтобы кнопка была главным акцентом */
+.cta {
+  text-align: center; background: var(--espresso); color: #fff;
+  border-radius: var(--radius); padding: 30px 22px;
+}
+.cta p { margin: 0 0 16px; font-size: 22px; font-weight: 700; }
+
+footer.wrap { padding-top: 4px; padding-bottom: 36px; font-size: 15px; color: var(--muted); }
+
+/* Нижняя панель звонка (только телефон): кнопка всегда под пальцем, пока листаешь меню */
+.callbar { display: none; }
+
+.toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 20;
+  width: min(420px, calc(100% - 32px));
+  background: var(--espresso); color: #fff; border-radius: var(--radius); padding: 18px 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .3);
+}
+.toast[hidden] { display: none; }
+.toast p { margin: 0 0 4px; }
+.toast .note { color: #e3d3c2; }
+#toast-ok {
+  margin-top: 12px; min-height: 48px; padding: 10px 22px; border: 0; border-radius: 999px;
+  background: var(--caramel); color: var(--ink); font: inherit; font-weight: 800; cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .menu-groups, .info { grid-template-columns: 1fr; gap: 16px; }
+  .info { margin-bottom: 32px; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 17px; padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .wrap { padding: 0 18px; }
+  .hero { padding: 32px 0 36px; }
+  .hero h1 { font-size: 34px; }
+  .lead { font-size: 18px; margin-bottom: 24px; }
+  .call { display: flex; width: 100%; }
+  main.wrap { padding-top: 32px; }
+  section { margin-bottom: 32px; }
+  h2 { font-size: 28px; }
+  .menu-group { padding: 16px 18px 10px; }
+  .menu li { font-size: 18px; }
+  .cta p { font-size: 20px; }
+  .callbar {
+    display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+    background: rgba(250, 246, 240, .94); border-top: 1px solid var(--line);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  }
+  .callbar.is-hidden { transform: translateY(110%); }
+  .toast { bottom: calc(96px + env(safe-area-inset-bottom)); }
+}
