@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>ИИ на практике — готовые ИИ-решения для бизнеса и творчества</title>
+<meta name="description" content="Сайты и магазины, ИИ-боты, видео и анимация, детские поздравления и очное обучение ИИ в Алматы. Живые демонстрации прямо в браузере.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ИИ на практике">
+<meta property="og:title" content="ИИ на практике">
+<meta property="og:description" content="Готовые ИИ-решения для бизнеса и творчества. Алматы. Живые демонстрации: сайты, боты, видео, поздравления, обучение.">
+<link rel="canonical" href="https://pavelbrovko452.github.io/ii-na-praktike/">
+<meta property="og:url" content="https://pavelbrovko452.github.io/ii-na-praktike/">
+<meta property="og:image" content="https://pavelbrovko452.github.io/ii-na-praktike/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101B25">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<style>
+/* «ИИ на практике» — живая цифровая визитка. Токены: #101B25 #19323F #00D9F5 #FFB43A #F5F7FF.
+   Графика — CSS/SVG/Canvas; внешних ресурсов нет. Каталог работ — объект SLIDES ниже; реестр — ../project/portfolio-manifest.json */
+:root{--bg:#0e1922;--g1:#101b25;--g2:#19323f;--cy:#00d9f5;--am:#ffb43a;--wh:#f5f7ff;--mu:#b3c4d1;--line:rgba(0,217,245,.24);
+  --disp:"Arial Black","Segoe UI Black","Helvetica Neue",system-ui,sans-serif;--text:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--e:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(90% 60% at 75% 0,#173444 0,transparent 60%),radial-gradient(70% 50% at 0 100%,#12283a 0,transparent 60%),var(--bg);color:var(--wh);font:16px/1.55 var(--text);overflow-x:hidden;min-height:100svh}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--am);outline-offset:3px;border-radius:10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.tag{display:inline-block;justify-self:start;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:1px solid currentColor;font-weight:700}
+.t-demo{color:var(--cy)}.t-live{color:#5ee08c}.t-am{color:var(--am)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Шапка */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(12px,env(safe-area-inset-top)) 0 6px}
+.brand{font:900 15px/1 var(--disp);letter-spacing:.06em;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}
+.brand b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(145deg,#0f2a36,#06131b);border:1px solid var(--line);color:var(--cy);font-size:13px;box-shadow:0 0 18px rgba(0,217,245,.25)}
+.ibtn{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(25,50,63,.6);cursor:pointer;display:inline-grid;place-items:center;padding:0 12px;font-size:14px;text-decoration:none}
+.ibtn:disabled{opacity:.35;cursor:default}
+/* Первый экран */
+.hero{display:grid;gap:10px;align-items:center;padding:4px 0}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);padding-top:24px}}
+.kick{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+h1{margin:4px 0 6px;font:900 clamp(44px,13vw,108px)/.9 var(--disp);letter-spacing:-.01em;text-transform:uppercase;font-style:italic;
+  background:linear-gradient(180deg,#fff 0,#d6f6ff 38%,#7fc9da 52%,#e9fbff 70%,#9ecfdc 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(1px 1px 0 #0b5566) drop-shadow(2px 2px 0 #0a4757) drop-shadow(3px 3px 0 #083a47) drop-shadow(4px 5px 0 #062c37) drop-shadow(0 14px 22px rgba(0,0,0,.55))}
+h1 span{display:block;font-size:.6em}
+.glow{height:3px;width:min(420px,80%);background:linear-gradient(90deg,transparent,var(--am),transparent);box-shadow:0 0 16px var(--am);border-radius:3px;margin:2px 0 10px}
+.offer{font:800 clamp(20px,4.8vw,30px)/1.15 var(--text);margin:0 0 6px}
+.offer em{font-style:normal;color:var(--cy)}
+.verbs{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin:0}
+/* Стеклянный куб на пьедестале */
+.cube-stage{position:relative;height:clamp(130px,30vw,320px);perspective:900px;display:grid;place-items:center;--s:clamp(84px,18vw,170px)}
+@media(max-width:899px){.hero{grid-template-columns:minmax(0,1fr) auto}.hero>div:first-child{grid-column:1/-1}.cube-stage{display:none}}
+.cube{position:relative;width:var(--s);height:var(--s);transform-style:preserve-3d;transform:rotateX(calc(-18deg + var(--ty,0)*10deg)) rotateY(calc(-32deg + var(--tx,0)*18deg));transition:transform .35s var(--e);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{translate:0 -8px}}
+.face{position:absolute;inset:0;border-radius:18px;border:2px solid rgba(255,180,58,.85);background:linear-gradient(145deg,rgba(0,217,245,.28),rgba(16,27,37,.35));box-shadow:inset 0 0 30px rgba(0,217,245,.35),0 0 22px rgba(255,180,58,.3);display:grid;place-items:center;font:900 calc(var(--s)*.36)/1 var(--disp);font-style:italic;color:#e9fbff;text-shadow:0 0 18px rgba(0,217,245,.8)}
+.f1{transform:translateZ(calc(var(--s)/2))}.f2{transform:rotateY(180deg) translateZ(calc(var(--s)/2))}.f3{transform:rotateY(90deg) translateZ(calc(var(--s)/2))}
+.f4{transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}.f5{transform:rotateX(90deg) translateZ(calc(var(--s)/2))}.f6{transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
+.pedestal{position:absolute;bottom:6%;width:calc(var(--s)*1.7);height:26px;border-radius:50%;background:radial-gradient(closest-side,#1d3a48,#08121a);box-shadow:0 0 0 2px rgba(255,180,58,.6),0 0 40px rgba(255,180,58,.3),0 12px 30px rgba(0,217,245,.25)}
+/* Направления */
+.dirs{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0 18px}
+@media(min-width:900px){.dirs{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}}
+.dir{position:relative;text-decoration:none;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:148px;padding:14px 14px 40px;border-radius:18px;cursor:pointer;border:1px solid var(--line);
+  background:linear-gradient(160deg,rgba(25,50,63,.88),rgba(16,27,37,.92));box-shadow:inset 0 1px 0 rgba(255,255,255,.08);transition:transform .25s var(--e),box-shadow .25s,border-color .25s}
+.dir:hover{transform:translateY(-3px);border-color:var(--cy);box-shadow:0 10px 28px rgba(0,217,245,.18)}
+.dir.kids{border-color:rgba(255,180,58,.75);box-shadow:0 0 22px rgba(255,180,58,.18)}
+.dir:last-child{grid-column:1/-1}
+@media(min-width:900px){.dir:last-child{grid-column:auto}}
+.dir svg{width:44px;height:44px}
+.dir b{font:800 18px/1.15 var(--text)}
+.dir small{color:var(--mu);font-size:14px;line-height:1.35}
+.dir i{position:absolute;right:12px;bottom:12px;width:28px;height:28px;border-radius:50%;border:1px solid var(--cy);display:grid;place-items:center;font-style:normal;color:var(--cy)}
+.cta-main{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border:0;border-radius:999px;cursor:pointer;font-weight:800;font-size:17px;color:#2a1a00;
+  background:linear-gradient(180deg,#ffd27a,#ffb43a 55%,#f29a17);box-shadow:0 0 0 2px rgba(255,210,122,.45),0 10px 30px rgba(255,180,58,.3)}
+@media(min-width:700px){.cta-main{width:auto;padding:0 34px}}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0;color:var(--mu);font-size:14px}
+@media(min-width:900px){.feat{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.feat div{display:flex;gap:8px;align-items:center}.feat svg{width:24px;height:24px;flex:none}
+.contact{border-top:1px solid var(--line);padding:22px 0 calc(96px + env(safe-area-inset-bottom));display:grid;gap:10px;color:var(--mu);font-size:15px}
+@media(min-width:700px){.contact{grid-template-columns:1fr auto;align-items:center}}
+.contact .acts a{min-height:44px}
+/* Постоянная кнопка связи */
+.wa{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;min-height:52px;padding:0 18px 0 14px;border:0;border-radius:999px;cursor:pointer;background:#1fbe5a;color:#fff;font-weight:800;box-shadow:0 8px 24px rgba(31,190,90,.4)}
+.wa svg{width:26px;height:26px}
+@media(max-width:420px){.wa span{display:none}.wa{padding:0;width:56px;justify-content:center}}
+/* Раздел */
+.sheet{position:fixed;inset:0;z-index:50;background:linear-gradient(180deg,#0f1d27,#0b141b);display:flex;flex-direction:column;opacity:0;transform:translateY(24px) scale(.98);transition:opacity .3s var(--e),transform .3s var(--e)}
+.sheet.on{opacity:1;transform:none}
+.sheet[hidden]{display:none}
+.sh-top{display:flex;align-items:center;gap:10px;padding:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 10px max(12px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
+.sh-top h2{margin:0;flex:1;font:900 clamp(17px,4.5vw,26px)/1.1 var(--disp)}
+.sh-body{flex:1;display:flex;flex-direction:column;min-height:0}
+.track{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;overflow-y:auto;padding:16px max(16px,env(safe-area-inset-right)) 28px max(16px,env(safe-area-inset-left))}
+.slide>.in{max-width:1000px;margin:0 auto;display:grid;gap:16px;align-items:start}
+@media(min-width:900px){.slide>.in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;min-height:100%}}
+.txt{display:grid;gap:12px;align-content:start}
+.slide h3{margin:0;font:900 clamp(22px,5vw,34px)/1.1 var(--disp)}
+.slide p{margin:0;color:var(--mu)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:999px;border:1px solid var(--cy);background:rgba(0,217,245,.08);cursor:pointer;text-decoration:none;font-weight:700;text-align:center}
+.btn.am{border-color:var(--am);background:var(--am);color:#2a1a00}
+.note{font-size:14px;color:var(--mu)}
+.pager{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 16px max(10px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.dots{display:flex;gap:8px}.dots span{width:8px;height:8px;border-radius:50%;background:#35566a;transition:width .25s}.dots span.on{background:var(--cy);width:22px;border-radius:4px}
+#pos{min-width:44px;text-align:center}
+/* Устройства */
+.devices{position:relative;display:grid;place-items:center;min-height:220px;padding-bottom:10px}
+.laptop{width:min(100%,520px);border-radius:12px 12px 4px 4px;border:8px solid #1f2d36;border-bottom-width:12px;background:#000;box-shadow:0 20px 40px rgba(0,0,0,.5);aspect-ratio:16/10;overflow:hidden}
+.laptop img,.phone img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.phone{position:absolute;right:2%;bottom:0;width:min(30%,150px);aspect-ratio:1/2;border-radius:20px;border:6px solid #1f2d36;background:#000;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.6)}
+.zoom{cursor:zoom-in}
+.minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:900px){.minis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mini{display:grid;gap:6px;padding:8px;border-radius:16px;border:1px solid var(--line);background:rgba(25,50,63,.5);text-decoration:none}
+.mini img{width:100%;height:auto;aspect-ratio:1/1.3;object-fit:cover;object-position:top;border-radius:10px;display:block}
+.mini b{font-size:15px}.mini span{font-size:13px;color:var(--mu)}
+/* Чаты */
+.chat{width:min(100%,380px);margin:0 auto;border-radius:24px;border:6px solid #1f2d36;background:#0b141a;overflow:hidden;display:flex;flex-direction:column;height:min(560px,62svh)}
+.chat header{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#1f2c34}
+.chat header b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--g2);color:var(--cy);font-size:13px}
+.msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;background:radial-gradient(#0f1c22 1px,transparent 1px) 0 0/14px 14px,#0b141a}
+.m{max-width:86%;padding:8px 11px;border-radius:12px;font-size:15px;line-height:1.4;animation:pop .25s var(--e);white-space:pre-line}
+.m.in{background:#1f2c34;align-self:flex-start;border-top-left-radius:4px}.m.out{background:#005c4b;align-self:flex-end;border-top-right-radius:4px}
+.m.typing{color:var(--mu)}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.quick{display:flex;flex-wrap:wrap;gap:6px;padding:10px;background:#111d24}
+.quick button{min-height:44px;padding:0 12px;border-radius:999px;border:1px solid #2f6b5e;background:#132a26;cursor:pointer;font-size:14px}
+.tg{background:#17212b}.tg header{background:#242f3d}.tg .msgs{background:#0e1621}.tg .m.in{background:#182533}.tg .m.out{background:#2b5278}.tg .quick{background:#17212b}.tg .quick button{border-color:#3a5f86;background:#1d2d3f}
+/* Видео 9:16 */
+.reel{position:relative;width:min(100%,300px);max-height:66svh;aspect-ratio:9/16;margin:0 auto;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#000}
+.reel video,.reel canvas{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+.reel .ctl{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.reel .ctl button{min-width:44px;min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.45);cursor:pointer}
+.reel .cap{position:absolute;left:12px;right:12px;top:10px;font-weight:800;text-shadow:0 2px 8px #000;font-size:15px}
+.reel .big{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:2px solid rgba(255,255,255,.8);background:rgba(0,0,0,.45);cursor:pointer;font-size:26px}
+.reel.playing .big{display:none}
+/* Мультфильм */
+.cartoon{position:relative;width:min(100%,400px);max-height:68svh;aspect-ratio:4/5;margin:0 auto;border-radius:22px;overflow:hidden;border:2px solid rgba(255,180,58,.6);background:linear-gradient(#2a6fb0,#7ec8f0 60%,#9be08a 60%)}
+.cartoon svg{width:100%;height:100%;display:block}
+.cartoon .sub{position:absolute;left:10px;right:10px;bottom:10px;min-height:44px;padding:8px 12px;border-radius:14px;background:rgba(10,20,30,.78);font-weight:700;text-align:center}
+.cartoon .ctl{position:absolute;top:10px;right:10px;display:flex;gap:6px}
+.cartoon .ctl button{min-width:44px;min-height:44px;border-radius:12px;border:0;background:rgba(10,20,30,.65);cursor:pointer}
+/* Обучение */
+.chain{display:grid;gap:10px;counter-reset:s}
+.chain div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;padding:10px 12px;border-radius:16px;border:1px solid var(--line);background:rgba(25,50,63,.5);opacity:.4;transform:translateX(-8px);transition:opacity .4s,transform .4s,border-color .4s}
+.chain div.on{opacity:1;transform:none;border-color:var(--cy)}
+.chain div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(0,217,245,.12);color:var(--cy);font-weight:900}
+.chain b{display:block}.chain span span{color:var(--mu);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.facts li{padding:12px;border-radius:14px;border:1px solid var(--line);background:rgba(25,50,63,.5)}
+.facts b{display:block;font:900 20px/1.1 var(--disp);color:var(--wh)}.facts span{font-size:14px;color:var(--mu)}
+.dirs4{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.dirs4 li{padding:10px 12px;border-left:3px solid var(--cy);background:rgba(25,50,63,.45);border-radius:0 12px 12px 0}
+.dirs4 li.five{border-color:var(--am)}
+/* Окна */
+dialog{width:min(520px,calc(100vw - 24px));border:1px solid var(--line);border-radius:22px;background:#0f1d27;color:var(--wh);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+dialog .d{padding:20px;display:grid;gap:12px}
+dialog textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid var(--line);background:#0b141b;color:var(--wh);padding:10px;font:inherit}
+.viewer{width:min(96vw,1100px)}
+.viewer #vBox img{width:100%;height:auto;max-height:80svh;object-fit:contain;display:block;border-radius:12px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="ИИ на практике — на главную"><b aria-hidden="true">ИИ</b>ИИ НА ПРАКТИКЕ</a>
+    <button class="ibtn" id="share" type="button">Поделиться</button>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="h1">
+      <div>
+        <div class="kick">Творческая лаборатория ИИ · Алматы</div>
+        <h1 id="h1">ИИ<span>на практике</span></h1>
+        <div class="glow" aria-hidden="true"></div>
+        <p class="offer">Готовые ИИ-решения <em>для бизнеса и творчества</em></p>
+        <p class="verbs"><span>создаём</span><span aria-hidden="true">·</span><span>автоматизируем</span><span aria-hidden="true">·</span><span>оживляем</span><span aria-hidden="true">·</span><span>обучаем</span></p>
+      </div>
+      <div class="cube-stage" aria-hidden="true">
+        <div class="pedestal"></div>
+        <div class="cube"><div class="face f1">ИИ</div><div class="face f2"></div><div class="face f3"></div><div class="face f4"></div><div class="face f5"></div><div class="face f6"></div></div>
+      </div>
+    </section>
+
+    <nav class="dirs" aria-label="Направления" id="dirs">
+      <a class="dir" id="sites" href="#sites" data-open="sites"><svg viewBox="0 0 48 48" fill="none" stroke="#00d9f5" stroke-width="2.4" aria-hidden="true"><rect x="8" y="10" width="32" height="21" rx="3"/><path d="M4 36h40l-3 4H7z" stroke="#ffb43a"/><path d="m14 25 6-7 5 5 4-4 5 6" stroke="#ffb43a"/></svg><b>Сайты и магазины</b><small>Лендинги, витрины, интернет-магазины</small><i aria-hidden="true">→</i></a>
+      <a class="dir" id="bots" href="#bots" data-open="bots"><svg viewBox="0 0 48 48" fill="none" stroke="#00d9f5" stroke-width="2.4" aria-hidden="true"><path d="M24 6a17 17 0 0 0-14.6 25.6L7 41l9.6-2.5A17 17 0 1 0 24 6Z"/><path d="M17 20h14M17 27h9" stroke="#ffb43a"/></svg><b>ИИ-боты</b><small>WhatsApp и Telegram: ответы, заявки, запись</small><i aria-hidden="true">→</i></a>
+      <a class="dir" id="video" href="#video" data-open="video"><svg viewBox="0 0 48 48" fill="none" stroke="#00d9f5" stroke-width="2.4" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="3"/><path d="M6 14 10 6h32l-4 8M18 6l-4 8M30 6l-4 8" stroke="#ffb43a"/><path d="m21 22 9 5-9 5z" fill="#00d9f5"/></svg><b>Видео и анимация</b><small>Ролики, оживление фото, презентации</small><i aria-hidden="true">→</i></a>
+      <a class="dir kids" id="kids" href="#kids" data-open="kids"><svg viewBox="0 0 48 48" fill="none" stroke="#ffb43a" stroke-width="2.4" aria-hidden="true"><circle cx="24" cy="22" r="12"/><circle cx="20" cy="20" r="1.6" fill="#ffb43a"/><circle cx="28" cy="20" r="1.6" fill="#ffb43a"/><path d="M19 26c3 3 7 3 10 0"/><path d="M15 12 12 6M33 12l3-6" stroke="#00d9f5"/><path d="M14 42c2-6 6-8 10-8s8 2 10 8" stroke="#00d9f5"/></svg><b>Детские поздравления</b><small>Мультфильмы, приглашения, персонажи</small><i aria-hidden="true">→</i></a>
+      <a class="dir" id="learn" href="#learn" data-open="learn"><svg viewBox="0 0 48 48" fill="none" stroke="#00d9f5" stroke-width="2.4" aria-hidden="true"><path d="M4 18 24 9l20 9-20 9z"/><path d="M12 22v9c4 4 20 4 24 0v-9" stroke="#ffb43a"/><path d="M42 19v11"/></svg><b>Обучение</b><small>Очные практические занятия по ИИ в Алматы</small><i aria-hidden="true">→</i></a>
+    </nav>
+    <a class="cta-main" href="#sites" data-open="sites">Посмотреть все возможности <span aria-hidden="true">→</span></a>
+
+    <div class="feat">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#00d9f5" stroke-width="2" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Быстрый запуск</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#00d9f5" stroke-width="2" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Живые демонстрации</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#00d9f5" stroke-width="2" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/></svg>Креативный подход</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#00d9f5" stroke-width="2" aria-hidden="true"><path d="M18.2 8.5a5 5 0 1 1 0 7c-1.8-1.8-4.6-5.2-6.2-7a5 5 0 1 0 0 7c1.6-1.8 4.4-5.2 6.2-7z"/></svg>Поддержка и развитие</div>
+    </div>
+  </main>
+  <footer class="contact" id="contact">
+    <div><b style="color:var(--wh)">«ИИ на практике»</b> · Алматы, Казахстан<br>Ваши идеи. Наши технологии.</div>
+    <div class="acts"><button class="btn am" type="button" data-wa="home">Обсудить идею</button><a class="btn" id="igLink" href="#" target="_blank" rel="noopener">Instagram</a></div>
+  </footer>
+</div>
+
+<button class="wa" id="wa" type="button" aria-label="Связаться: WhatsApp или Instagram">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.4 3.4 14.8 14.8 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4Z"/></svg><span>Написать</span>
+</button>
+
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle" hidden>
+  <div class="sh-top">
+    <button class="ibtn" id="back" type="button" aria-label="Назад к направлениям">←</button>
+    <h2 id="shTitle"></h2>
+    <button class="ibtn" id="shShare" type="button" aria-label="Поделиться разделом">⤴</button>
+    <button class="ibtn" id="shWa" type="button">Обсудить</button>
+  </div>
+  <div class="sh-body"><div class="track" id="track" tabindex="0" aria-roledescription="карусель" aria-label="Демонстрации раздела"></div>
+    <div class="pager"><button class="ibtn" id="prev" type="button" aria-label="Предыдущая демонстрация">←</button><div class="dots" id="dots" aria-hidden="true"></div><span class="note" id="pos" aria-live="polite"></span><button class="ibtn" id="next" type="button" aria-label="Следующая демонстрация">→</button></div>
+  </div>
+</section>
+
+<dialog id="waDlg" aria-labelledby="waH"><div class="d">
+  <h3 id="waH" style="margin:0">Связаться с «ИИ на практике»</h3>
+  <p class="note" id="waNote"></p>
+  <label for="waText"><b>Готовый текст сообщения</b></label>
+  <textarea id="waText"></textarea>
+  <div class="acts" id="waActs"></div>
+  <p class="note" id="waStatus" role="status"></p>
+</div></dialog>
+<dialog id="viewer" class="viewer" aria-label="Просмотр скриншота"><div class="d"><div id="vBox"></div><div class="acts"><button class="btn" type="button" data-close>Закрыть</button></div></div></dialog>
+
+<script>
+{
+'use strict';
+/* ===== Контакты =====
+   WHATSAPP_NUMBER — утверждённый публичный коммерческий номер «ИИ на практике» в формате E.164 без «+» (например 7XXXXXXXXXX).
+   В проверенных источниках сборки номера нет → пусто: кнопки открывают окно с готовым текстом и Instagram бренда.
+   INSTAGRAM — аккаунт бренда (@pavelbrovko452). */
+const WHATSAPP_NUMBER = '';
+const INSTAGRAM = 'https://www.instagram.com/pavelbrovko452/';
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s, r = document) => r.querySelector(s);
+const DIRS = { sites: 'Сайты и магазины', bots: 'ИИ-боты', video: 'Видео и анимация', kids: 'Детские поздравления', learn: 'Обучение' };
+const MSG = {
+  home: 'Здравствуйте! Хочу обсудить идею с «ИИ на практике».',
+  sites: 'Здравствуйте! Хочу обсудить сайт или интернет-магазин.',
+  shop: 'Здравствуйте! Хочу интернет-магазин, как в демо.',
+  bots: 'Здравствуйте! Интересует ИИ-бот для WhatsApp или Telegram.',
+  luna: 'Здравствуйте, Луна! Хочу узнать про ИИ-администратора для WhatsApp.',
+  video: 'Здравствуйте! Хочу обсудить видео или анимацию.',
+  kids: 'Здравствуйте! Хочу детское поздравление.',
+  learn: 'Здравствуйте! Хочу записаться на бесплатное занятие по ИИ.'
+};
+$('#igLink').href = INSTAGRAM;
+
+/* Куб: лёгкий наклон за мышью, без постоянного вращения */
+if (!RM && matchMedia('(pointer:fine)').matches) {
+  const cube = $('.cube');
+  addEventListener('pointermove', (e) => { cube.style.setProperty('--tx', (e.clientX / innerWidth - .5).toFixed(3)); cube.style.setProperty('--ty', (e.clientY / innerHeight - .5).toFixed(3)); }, { passive: true });
+}
+
+/* ===== Каталог работ (статусы — в project/portfolio-manifest.json) ===== */
+const dev = (n, alt) => `<div class="devices"><div class="laptop"><img class="zoom" src="img/${n}-d.webp" alt="${alt} — экран компьютера" loading="lazy" width="960" height="600"></div><div class="phone"><img class="zoom" src="img/${n}-m.webp" alt="${alt} — экран телефона" loading="lazy" width="360" height="720"></div></div>`;
+const vid = (src, poster, cap, label) => `<div class="reel" data-v><video src="media/${src}" poster="img/${poster}" muted playsinline loop preload="none" aria-label="${label}"></video><div class="cap">${cap}</div><button class="big" type="button" data-play aria-label="Смотреть">▶</button><div class="ctl"><button type="button" data-play aria-label="Смотреть">▶</button><button type="button" data-mute aria-label="Звук выключен (в ролике нет звуковой дорожки)" aria-pressed="true">🔇</button><button type="button" data-full aria-label="На весь экран">⛶</button></div></div>`;
+const SLIDES = {
+  sites: [
+    `<div class="in">${dev('lizza', 'LIZZA')}<div class="txt"><span class="tag t-demo">Демо — без списания денег</span><h3>LIZZA — магазин одежды</h3><p>Попробуйте сами: категории, поиск, карточка с цветами и размерами, корзина с расчётом в тенге и оформление заказа. Оплата демонстрационная, заказ никуда не уходит — всё остаётся в вашем браузере.</p><div class="acts"><a class="btn am" href="demos/lizza/index.html">Попробовать магазин</a><button class="btn" type="button" data-wa="shop">Хочу такой магазин</button></div></div></div>`,
+    `<div class="in">${dev('semgin', 'Сёмгин')}<div class="txt"><span class="tag t-live">Действующий сайт</span><h3>«Сёмгин» — рыба и морепродукты</h3><p>Сайт магазина у дома: каталог, удобная мобильная версия, русский и казахский языки. Открывается настоящий сайт semgin.kz.</p><div class="acts"><a class="btn am" href="https://semgin.kz/" target="_blank" rel="noopener">Открыть сайт</a><button class="btn" type="button" data-wa="sites">Хочу такой сайт</button></div><p class="note">Откроется в новой вкладке; визитка останется на месте.</p></div></div>`,
+    `<div class="in">${dev('speed', 'SPEED DISTRICT')}<div class="txt"><span class="tag t-demo">Демо · вымышленный автосалон</span><h3>SPEED DISTRICT</h3><p>Премиальный лендинг: автомобиль выезжает на сцену, блики и параллакс, живой спидометр, выбор модели и цвета кузова.</p><div class="acts"><a class="btn am" href="demos/speed-district/index.html">Попробовать</a><button class="btn" type="button" data-wa="sites">Обсудить идею</button></div></div></div>`,
+    `<div class="in">${dev('kapitoshka', 'Капитошка')}<div class="txt"><span class="tag t-demo">Демо · синтетический магазин</span><h3>«Капитошка» — игрушки 3–6 лет</h3><p>Магазин развивающих игрушек: подбор по возрасту и навыку, избранное, корзина, доставка. Товары и цены демонстрационные.</p><div class="acts"><a class="btn am" href="demos/kapitoshka/index.html">Попробовать</a><button class="btn" type="button" data-wa="shop">Хочу магазин</button></div></div></div>`,
+    `<div class="in" style="grid-template-columns:1fr"><div class="txt"><span class="tag t-demo">Демо-концепты</span><h3>Ещё идеи для бизнеса</h3><p>Короткие живые демо: меню и предзаказ, запись к врачу, каталог с фильтрами, товары с вариантами.</p></div><div class="minis">
+      <a class="mini" href="demos/sites/bakery/index.html"><img src="img/bakery-m.webp" alt="Демо-сайт пекарни" loading="lazy" width="360" height="720"><b>Пекарня</b><span>меню и предзаказ</span></a>
+      <a class="mini" href="demos/sites/dental/index.html"><img src="img/dental-m.webp" alt="Демо-сайт стоматологии" loading="lazy" width="360" height="720"><b>Стоматология</b><span>услуги и запись</span></a>
+      <a class="mini" href="demos/sites/flowers/index.html"><img src="img/flowers-m.webp" alt="Демо-магазин цветов" loading="lazy" width="360" height="720"><b>Цветы</b><span>каталог и фильтры</span></a>
+      <a class="mini" href="demos/sites/home/index.html"><img src="img/home-m.webp" alt="Демо-магазин товаров для дома" loading="lazy" width="360" height="720"><b>Товары для дома</b><span>варианты и корзина</span></a>
+    </div></div>`
+  ],
+  bots: [
+    `<div class="in"><div class="chat" id="chat"><header><b aria-hidden="true">Л</b><div><strong>Луна</strong><div class="note">демо-переписка</div></div></header><div class="msgs" id="msgs" aria-live="polite"></div><div class="quick" id="quick"></div></div><div class="txt"><span class="tag t-demo">Демо-сценарий — не живой ИИ</span><h3>Луна — ИИ-администратор WhatsApp</h3><p>Нажимайте вопросы: так Луна отвечает клиентам, принимает заявки, понимает голосовые и передаёт диалог человеку. Ответы здесь заранее подготовлены по утверждённому каталогу.</p><div class="acts"><button class="btn am" type="button" data-wa="luna">Поговорить с Луной</button><button class="btn" type="button" id="chatReset">Начать заново</button></div></div></div>`,
+    `<div class="in"><div class="chat tg"><header><b aria-hidden="true">TG</b><div><strong>Магазин и запись</strong><div class="note">демо Telegram-бота</div></div></header><div class="msgs" id="tgMsgs" aria-live="polite"></div><div class="quick" id="tgQuick"></div></div><div class="txt"><span class="tag t-demo">Демо — без реальных заказов и записей</span><h3>Telegram: магазин и запись</h3><p>Посетитель выбирает товар или удобное время — бот отвечает сразу. В демонстрации ничего не отправляется сотрудникам и не сохраняется.</p><div class="acts"><button class="btn am" type="button" data-wa="bots">Хочу такого бота</button><button class="btn" type="button" id="tgReset">Начать заново</button></div></div></div>`
+  ],
+  video: [
+    `<div class="in">${vid('lizza-reel-9x16.mp4', 'poster-lizza-reel-9x16.webp', 'Оживление фото товара', 'Оживлённые фото моделей магазина LIZZA')}<div class="txt"><span class="tag t-am">Реальная работа · магазин LIZZA</span><h3>Фото оживают</h3><p>Статичные фото коллекции превращены в короткие живые видео для витрины магазина. Без звука.</p><div class="acts"><button class="btn am" type="button" data-wa="video">Хочу так же</button></div></div></div>`,
+    `<div class="in">${vid('video-add-product-phone.mp4', 'poster-video-add-product-phone.webp', 'Товар — с телефона', 'Запись экрана: добавление товара в кабинете магазина с телефона')}<div class="txt"><span class="tag t-am">Запись экрана · тестовый стенд</span><h3>Новый товар за минуту</h3><p>Владелец добавляет товар, цвета и фото прямо с телефона. Закрытый тестовый стенд, данные синтетические.</p><div class="acts"><button class="btn am" type="button" data-wa="shop">Хочу такой кабинет</button></div></div></div>`,
+    `<div class="in">${vid('video-buyer-flow-phone.mp4', 'poster-video-buyer-flow-phone.webp', 'Путь покупателя', 'Запись экрана: покупка в демо-магазине')}<div class="txt"><span class="tag t-am">Запись экрана · тестовый режим</span><h3>Покупка в пару касаний</h3><p>Покупатель выбирает товар, доставку и оплату. Тестовый режим — деньги не списываются.</p><div class="acts"><button class="btn am" type="button" data-wa="shop">Обсудить магазин</button></div></div></div>`,
+    `<div class="in"><div class="reel" data-c><canvas width="360" height="640" aria-label="Программная анимация: рекламный ролик"></canvas><div class="cap">Реклама за 15 секунд</div><div class="ctl"><button type="button" data-cplay aria-label="Пауза">❚❚</button><button type="button" data-full aria-label="На весь экран">⛶</button></div></div><div class="txt"><span class="tag t-demo">Демо · анимация создана кодом</span><h3>Вертикальный ролик 9:16</h3><p>Динамичная типографика и призыв для Reels и статусов WhatsApp. Этот ролик рисуется программно прямо в браузере.</p><div class="acts"><button class="btn am" type="button" data-wa="video">Хочу ролик</button></div></div></div>`
+  ],
+  kids: [
+    `<div class="in"><div class="cartoon"><svg viewBox="0 0 400 500" role="img" aria-label="Мультфильм: дракончик Искорка поздравляет Алию"><defs><radialGradient id="sun"><stop offset="0" stop-color="#fff6c2"/><stop offset="1" stop-color="#ffb43a"/></radialGradient></defs>
+      <circle cx="330" cy="70" r="38" fill="url(#sun)"/><ellipse cx="80" cy="80" rx="46" ry="18" fill="#fff" opacity=".85"/><ellipse cx="210" cy="50" rx="36" ry="14" fill="#fff" opacity=".7"/>
+      <path d="M0 300 Q100 270 200 300 T400 300 V500 H0Z" fill="#6cc46a"/>
+      <g id="dragon" transform="translate(0 0)"><ellipse cx="160" cy="350" rx="62" ry="54" fill="#36c7a8"/><ellipse cx="160" cy="362" rx="36" ry="34" fill="#c9f5e6"/><path d="M106 330 70 300 112 312Z" fill="#ffb43a"/><circle cx="160" cy="270" r="44" fill="#36c7a8"/><circle cx="145" cy="262" r="8" fill="#fff"/><circle cx="177" cy="262" r="8" fill="#fff"/><circle cx="147" cy="263" r="4" fill="#102030"/><circle cx="179" cy="263" r="4" fill="#102030"/><path d="M146 286 Q160 298 174 286" stroke="#102030" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M138 230 132 214 148 228M182 228 192 212 184 230" fill="#ffb43a"/><ellipse cx="132" cy="282" rx="7" ry="4" fill="#ff8fa3" opacity=".7"/><ellipse cx="188" cy="282" rx="7" ry="4" fill="#ff8fa3" opacity=".7"/></g>
+      <g id="cake" opacity="0"><rect x="250" y="340" width="90" height="56" rx="10" fill="#ff8fa3"/><rect x="250" y="340" width="90" height="16" rx="8" fill="#fff"/><rect x="290" y="316" width="8" height="26" fill="#ffd66b"/><path id="flame" d="M294 300 C284 312 290 318 294 318 C298 318 304 312 294 300Z" fill="#ff7a2a"/></g>
+      <g id="conf"></g>
+      <text id="title" x="200" y="160" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="34" fill="#fff" stroke="#102030" stroke-width="6" paint-order="stroke" opacity="0">С днём рождения,</text>
+      <text id="name" x="200" y="205" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="46" fill="#ffd66b" stroke="#102030" stroke-width="7" paint-order="stroke" opacity="0">Алия!</text>
+    </svg><div class="ctl"><button type="button" id="kVoice" aria-pressed="true" aria-label="Озвучка включена">🔊</button><button type="button" id="kPlay" aria-label="Смотреть мультфильм">▶</button></div><div class="sub" id="kSub" aria-live="polite">Нажмите ▶ — 15 секунд</div></div>
+    <div class="txt"><span class="tag t-demo">Демо · вымышленные персонаж и имя</span><h3>Мультфильм-поздравление</h3><p>Короткая история с героем, именем ребёнка и финалом. Дракончик Искорка и имя Алия вымышлены. Озвучка — синтетический голос вашего устройства, субтитры всегда на экране.</p><div class="acts"><button class="btn am" type="button" data-wa="kids">Хочу поздравление</button></div></div></div>`,
+    `<div class="in">${dev('birthday', 'Приглашение на день рождения')}<div class="txt"><span class="tag t-demo">Демо · вымышленные имя и адрес</span><h3>Живое приглашение на праздник</h3><p>Открытка-сайт: шары, дата, программа праздника, маршрут и подтверждение. Отправляется ссылкой в WhatsApp.</p><div class="acts"><a class="btn am" href="demos/invitations/03-party-birthday-ru.html">Открыть приглашение</a><button class="btn" type="button" data-wa="kids">Хочу приглашение</button></div></div></div>`
+  ],
+  learn: [
+    `<div class="in"><div class="chain" id="chain"><div><span><b>Идея</b><span>Вы ставите задачу обычными словами</span></span></div><div><span><b>ChatGPT</b><span>Анализ, проектирование и постановка задач</span></span></div><div><span><b>Claude Code</b><span>Создаёт продукт: пишет код, исправляет, тестирует</span></span></div><div><span><b>GitHub</b><span>Хранит проекты и историю версий</span></span></div><div><span><b>Готовый продукт</b><span>Вы — руководитель проекта и принимаете результат</span></span></div></div>
+    <div class="txt"><span class="tag t-am">Очно · Алматы</span><h3>Управляйте ИИ как командой</h3><ul class="dirs4"><li>Сайты</li><li>Интернет-магазины</li><li>Telegram-боты</li><li>ИИ-помощники и автоматизация бизнеса</li><li class="five">Сквозной навык — управление ИИ для своих идей, работы и проектов</li></ul><div class="acts"><button class="btn" type="button" id="chainReplay">Показать ещё раз</button></div></div></div>`,
+    `<div class="in"><ul class="facts"><li><b>3 недели</b><span>9 занятий по 90 минут</span></li><li><b>3–5 человек</b><span>группа, очно с преподавателем</span></li><li><b>Бесплатно</b><span>первое занятие, без обязательства продолжать</span></li><li><b>190 000 ₸</b><span>полный курс</span></li></ul>
+    <div class="txt"><span class="tag t-am">Условия курса</span><h3>Начать можно с нуля</h3><p>Программирование, английский и опыт работы с ИИ не нужны. С собой — свой ноутбук. Подписки ChatGPT и Claude ученик оплачивает отдельно. Время, дату старта и адрес согласует преподаватель.</p><p class="note">Доход и трудоустройство не обещаем — результат зависит от вашей практики.</p><div class="acts"><button class="btn am" type="button" data-wa="learn">Записаться на бесплатное занятие</button></div></div></div>`,
+    `<div class="in">${dev('zerno-after', 'Учебный сайт кофейни')}<div class="txt"><span class="tag t-demo">Учебный проект</span><h3>Сайт, собранный на занятии</h3><p>Кофейня «Зерно» — учебный пример: меню, кнопка звонка и аккуратная мобильная версия. Так выглядит результат одного урока.</p><div class="acts"><a class="btn am" href="demos/zerno-after/index.html">Открыть сайт урока</a><button class="btn" type="button" data-wa="learn">Хочу научиться</button></div></div></div>`
+  ]
+};
+
+/* ===== Маршруты: #sites #bots #video #kids #learn (+ /номер) ===== */
+const sheet = $('#sheet'), track = $('#track'), dots = $('#dots');
+let cur = null, lastFocus = null;
+function open(id, idx) {
+  if (cur !== id) {
+    stopAll(); cur = id; $('#shTitle').textContent = DIRS[id];
+    track.innerHTML = SLIDES[id].map((s, i) => `<article class="slide" role="group" aria-label="${i + 1} из ${SLIDES[id].length}">${s}</article>`).join('');
+    dots.innerHTML = SLIDES[id].map(() => '<span></span>').join('');
+    setup(id);
+  }
+  if (sheet.hidden) { lastFocus = document.activeElement; sheet.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => sheet.classList.add('on'))); document.body.style.overflow = 'hidden'; setTimeout(() => $('#back').focus({ preventScroll: true }), 60); }
+  requestAnimationFrame(() => goTo(idx, false));
+}
+function close() {
+  stopAll(); cur = null; sheet.classList.remove('on'); document.body.style.overflow = '';
+  setTimeout(() => { if (!cur) { sheet.hidden = true; track.innerHTML = ''; } }, 300);
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+const idxNow = () => Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+function goTo(i, smooth = true) { const n = track.children.length; i = Math.max(0, Math.min(n - 1, i)); lock = Date.now() + 600; track.scrollTo({ left: i * track.clientWidth, behavior: smooth && !RM ? 'smooth' : 'auto' }); mark(i); setHash(i); }
+function setHash(i) { if (cur) history.replaceState(null, '', `#${cur}${i ? '/' + (i + 1) : ''}`); }
+let shown = -1;
+function mark(i) {
+  [...dots.children].forEach((s, k) => s.classList.toggle('on', k === i));
+  $('#pos').textContent = `${i + 1} / ${track.children.length}`; $('#prev').disabled = i === 0; $('#next').disabled = i === track.children.length - 1;
+  if (i !== shown) { shown = i; pauseVideos(); reelsFocus(i); }
+}
+let st = 0, lock = 0;
+track.addEventListener('scroll', () => { clearTimeout(st); st = setTimeout(() => { if (Date.now() < lock) return; const i = idxNow(); mark(i); setHash(i); }, 120); }, { passive: true });
+$('#prev').addEventListener('click', () => goTo(shown - 1));
+$('#next').addEventListener('click', () => goTo(shown + 1));
+addEventListener('resize', () => { if (cur) goTo(shown, false); });
+track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); goTo(shown + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(shown - 1); } });
+let fromHome = false;
+$('#back').addEventListener('click', () => { if (fromHome) history.back(); else { history.pushState(null, '', location.pathname + location.search); route(''); } });
+addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden && !document.querySelector('dialog[open]')) $('#back').click(); });
+function route(h) { const [id, n] = h.replace(/^#/, '').split('/'); if (DIRS[id]) open(id, (parseInt(n, 10) || 1) - 1); else if (!sheet.hidden) { fromHome = false; close(); } }
+addEventListener('hashchange', () => route(location.hash));
+document.addEventListener('click', (e) => {
+  const o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); fromHome = true; shown = -1; location.hash = o.dataset.open; return; }
+  const w = e.target.closest('[data-wa]'); if (w) { contact(w.dataset.wa); return; }
+  const z = e.target.closest('img.zoom'); if (z) { const im = new Image(); im.src = z.getAttribute('src'); im.alt = z.alt; $('#vBox').replaceChildren(im); $('#viewer').showModal(); return; }
+  const c = e.target.closest('[data-close]'); if (c) c.closest('dialog').close();
+});
+document.querySelectorAll('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d) d.close(); }));
+$('#shWa').addEventListener('click', () => contact(cur || 'home'));
+$('#wa').addEventListener('click', () => contact('home'));
+
+/* ===== Связь: WhatsApp (если номер подтверждён) или Instagram + готовый текст ===== */
+function contact(key) {
+  const text = MSG[key] || MSG.home;
+  if (/^\d{10,15}$/.test(WHATSAPP_NUMBER)) { window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank', 'noopener'); return; }
+  $('#waText').value = text; $('#waStatus').textContent = '';
+  $('#waNote').textContent = 'WhatsApp-номер подключается. Пока напишите нам в Instagram: скопируйте готовый текст и отправьте его в Direct. Ничего не отправляется автоматически.';
+  $('#waActs').innerHTML = `<button class="btn am" type="button" id="waCopy">Скопировать текст</button><a class="btn" href="${INSTAGRAM}" target="_blank" rel="noopener">Открыть Instagram</a><button class="btn" type="button" data-close>Закрыть</button>`;
+  $('#waCopy').onclick = () => copy($('#waText').value, $('#waStatus'), 'Текст скопирован — вставьте его в сообщение.');
+  $('#waDlg').showModal();
+}
+async function copy(t, out, ok) { try { await navigator.clipboard.writeText(t); out.textContent = ok; } catch { out.textContent = 'Выделите текст и скопируйте вручную.'; } }
+async function share(url, btn) {
+  try { if (navigator.share) { await navigator.share({ title: 'ИИ на практике', text: 'Готовые ИИ-решения для бизнеса и творчества', url }); return; } await navigator.clipboard.writeText(url); flash(btn, 'Ссылка скопирована'); }
+  catch (e) { if (e && e.name === 'AbortError') return; flash(btn, 'Скопируйте адрес из браузера'); }
+}
+function flash(btn, t) { const o = btn.textContent; btn.textContent = t; setTimeout(() => { btn.textContent = o; }, 2200); }
+$('#share').addEventListener('click', (e) => share(location.href.split('#')[0], e.currentTarget));
+$('#shShare').addEventListener('click', (e) => share(location.href, e.currentTarget));
+
+/* ===== Живые демонстрации ===== */
+let timers = [], raf = 0;
+function stopAll() { timers.forEach(clearTimeout); timers = []; cancelAnimationFrame(raf); raf = 0; pauseVideos(); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+function later(fn, ms) { timers.push(setTimeout(fn, RM ? Math.min(ms, 50) : ms)); }
+function setup(id) { if (id === 'bots') { chatInit(); tgInit(); } if (id === 'kids') kidsInit(); if (id === 'learn') chainPlay(); if (id === 'video') videoInit(); }
+
+/* Луна — демо по утверждённому каталогу (config/sales/catalog.json, утв. владельцем) */
+const LUNA = {
+  'Что ты умеешь?': 'Отвечаю клиентам в WhatsApp, принимаю заявки, помню историю общения, понимаю голосовые сообщения и при необходимости передаю диалог человеку.',
+  'Сколько стоит?': 'Тариф «Стандарт» — 17 900 ₸ в месяц. Первые 72 часа — бесплатно с момента запуска, без обязательства покупать.',
+  'Можно голосовым?': 'Да, голосовые сообщения я понимаю и отвечаю текстом. (В демо голос не записывается.)',
+  'Хочу на обучение': 'Очный курс в Алматы: 3 недели, 9 занятий по 90 минут, группа 3–5 человек. Первое занятие — бесплатно. Записать вас?',
+  'Позовите человека': 'Передаю диалог сотруднику — он ответит вам здесь же. Спасибо!'
+};
+function bubble(box, t, cls) { const m = document.createElement('div'); m.className = 'm ' + cls; m.textContent = t; box.appendChild(m); box.scrollTop = box.scrollHeight; return m; }
+function chatInit() {
+  const msgs = $('#msgs'), quick = $('#quick'); if (!msgs) return;
+  msgs.innerHTML = ''; quick.innerHTML = '';
+  bubble(msgs, 'Здравствуйте! Я Луна, ИИ-администратор «ИИ на практике». Чем помочь?', 'in');
+  Object.keys(LUNA).forEach((q) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = q; b.onclick = () => { bubble(msgs, q, 'out'); const t = bubble(msgs, 'печатает…', 'in typing'); later(() => { t.classList.remove('typing'); t.textContent = LUNA[q]; msgs.scrollTop = msgs.scrollHeight; }, 900); }; quick.appendChild(b); });
+  $('#chatReset').onclick = chatInit;
+}
+function tgInit() {
+  const msgs = $('#tgMsgs'), quick = $('#tgQuick'); if (!msgs) return;
+  msgs.innerHTML = ''; quick.innerHTML = '';
+  const ask = (q, opts, next) => { bubble(msgs, q, 'in'); quick.innerHTML = ''; opts.forEach((o) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o; b.onclick = () => { bubble(msgs, o, 'out'); quick.innerHTML = ''; later(() => next(o), 500); }; quick.appendChild(b); }); };
+  const end = (t) => { bubble(msgs, t, 'in'); const b = document.createElement('button'); b.type = 'button'; b.textContent = 'В начало'; b.onclick = tgInit; quick.appendChild(b); };
+  ask('Добро пожаловать! Что вас интересует?', ['🛍 Магазин', '📅 Запись'], (c) => {
+    if (c.includes('Магазин')) ask('Каталог (демо):', ['Кружка «Утро»', 'Свеча «Лес»', 'Плед «Облако»'], (p) => ask(`«${p.replace(/^.*?«|».*$/g, '')}» — добавить в корзину?`, ['Добавить', 'Назад'], (a) => a === 'Добавить' ? end('Готово! Товар в корзине. Это демонстрация: заказ не создан.') : tgInit()));
+    else ask('Выберите услугу:', ['Консультация', 'Пробное занятие'], (s) => ask('Удобное время (демо):', ['Сегодня 18:00', 'Завтра 11:00', 'Завтра 15:30'], (t) => end(`Записали: ${s}, ${t}. Это демонстрация: запись не создана и никуда не отправлена.`)));
+  });
+  $('#tgReset').onclick = tgInit;
+}
+
+/* Видео: без автозапуска, пауза при уходе со слайда и из раздела */
+function pauseVideos() { document.querySelectorAll('.reel video').forEach((v) => { v.pause(); v.closest('.reel').classList.remove('playing'); v.closest('.reel').querySelectorAll('[data-play]').forEach((b) => { b.textContent = '▶'; b.setAttribute('aria-label', 'Смотреть'); }); }); }
+const reels = [];
+function videoInit() {
+  document.querySelectorAll('.reel[data-v]').forEach((el) => {
+    const v = el.querySelector('video');
+    const toggle = () => { if (v.paused) { pauseVideos(); v.play().catch(() => {}); el.classList.add('playing'); el.querySelectorAll('[data-play]').forEach((b) => { b.textContent = '❚❚'; b.setAttribute('aria-label', 'Пауза'); }); } else pauseVideos(); };
+    el.querySelectorAll('[data-play]').forEach((b) => { b.onclick = toggle; });
+    el.querySelector('[data-mute]').onclick = (e) => { v.muted = !v.muted; e.currentTarget.textContent = v.muted ? '🔇' : '🔈'; e.currentTarget.setAttribute('aria-pressed', String(v.muted)); };
+  });
+  document.querySelectorAll('[data-full]').forEach((b) => { b.onclick = () => { const el = b.closest('.reel'); const v = el.querySelector('video'); const f = el.requestFullscreen || el.webkitRequestFullscreen; if (f) f.call(el); else if (v && v.webkitEnterFullscreen) v.webkitEnterFullscreen(); }; });
+  reels.length = 0;
+  document.querySelectorAll('.reel[data-c]').forEach((el) => {
+    const r = { el, cx: el.querySelector('canvas').getContext('2d'), t: 0, on: !RM, vis: false, idx: [...track.children].indexOf(el.closest('.slide')) };
+    reels.push(r); drawReel(r);
+    el.querySelector('[data-cplay]').onclick = (e) => { r.on = !r.on; e.currentTarget.textContent = r.on ? '❚❚' : '▶'; e.currentTarget.setAttribute('aria-label', r.on ? 'Пауза' : 'Смотреть'); };
+  });
+  const tick = () => { reels.forEach((r) => { if (r.on && r.vis) { r.t += 1; drawReel(r); } }); raf = requestAnimationFrame(tick); };
+  if (!RM) raf = requestAnimationFrame(tick);
+}
+function reelsFocus(i) { reels.forEach((r) => { r.vis = r.idx === i; }); }
+function drawReel(r) {
+  const c = r.cx, W = 360, H = 640, t = r.t / 60;
+  const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#101b25'); g.addColorStop(1, '#19323f'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  for (let k = 0; k < 14; k++) { const y = ((k * 60 + t * 220) % (H + 80)) - 40; c.fillStyle = `rgba(0,217,245,${.05 + (k % 3) * .05})`; c.fillRect(0, y, W, 2); }
+  const s = 1 + .06 * Math.sin(t * 3); c.save(); c.translate(W / 2, H * .45); c.scale(s, s);
+  c.fillStyle = '#ffb43a'; c.beginPath(); c.arc(0, 0, 92, 0, Math.PI * 2); c.fill();
+  c.fillStyle = '#101b25'; c.font = '900 40px Arial Black, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('ВАШ', 0, -16); c.fillText('ТОВАР', 0, 26); c.restore();
+  const words = ['НОВИНКА', 'УЖЕ В ПРОДАЖЕ', 'ЗАКАЖИТЕ СЕЙЧАС'], ph = Math.floor(t / 2.5) % 3;
+  c.fillStyle = '#f5f7ff'; c.font = '900 30px Arial Black, sans-serif'; c.textAlign = 'center'; c.globalAlpha = RM ? 1 : Math.min(1, (t % 2.5) * 2); c.fillText(words[ph], W / 2, H * .76); c.globalAlpha = 1;
+  c.fillStyle = '#00d9f5'; c.font = '700 17px Arial, sans-serif'; c.fillText('пример ролика · демо', W / 2, H * .83);
+}
+
+/* Мультфильм 15 секунд: субтитры + синтетическая озвучка устройства (по нажатию) */
+function kidsInit() {
+  const sub = $('#kSub'), play = $('#kPlay'), voice = $('#kVoice'), dr = $('#dragon'), cake = $('#cake'), title = $('#title'), name = $('#name'), conf = $('#conf'), flame = $('#flame');
+  let speak = 'speechSynthesis' in window;
+  if (!speak) { voice.disabled = true; voice.setAttribute('aria-label', 'Озвучка недоступна на этом устройстве'); voice.textContent = '🔇'; }
+  voice.onclick = () => { speak = !speak; voice.textContent = speak ? '🔊' : '🔇'; voice.setAttribute('aria-pressed', String(speak)); voice.setAttribute('aria-label', speak ? 'Озвучка включена' : 'Озвучка выключена'); if (!speak) speechSynthesis.cancel(); };
+  const say = (t) => { sub.textContent = t; if (speak && 'speechSynthesis' in window) { const u = new SpeechSynthesisUtterance(t.replace(/\(демо\)/, '')); u.lang = 'ru-RU'; u.rate = 1.05; u.pitch = 1.4; const ru = speechSynthesis.getVoices().find((v) => /^ru/i.test(v.lang)); if (ru) u.voice = ru; speechSynthesis.cancel(); speechSynthesis.speak(u); } };
+  const reset = () => { dr.setAttribute('transform', RM ? 'translate(0 0)' : 'translate(-260 0)'); [cake, title, name].forEach((e) => e.setAttribute('opacity', '0')); flame.setAttribute('opacity', '1'); conf.innerHTML = ''; };
+  const tween = (el, from, to, ms) => { if (RM) { el.setAttribute('transform', `translate(${to} 0)`); return; } const s = performance.now(); const f = (n) => { const k = Math.min(1, (n - s) / ms); el.setAttribute('transform', `translate(${from + (to - from) * (1 - (1 - k) ** 3)} 0)`); if (k < 1 && cur === 'kids') requestAnimationFrame(f); }; requestAnimationFrame(f); };
+  play.onclick = () => {
+    timers.forEach(clearTimeout); timers = []; reset(); play.textContent = '↻'; play.setAttribute('aria-label', 'Смотреть заново');
+    say('Жила-была маленькая дракониха Искорка.'); tween(dr, -260, 0, 1800);
+    later(() => { say('Она спешила на праздник с тортом!'); cake.setAttribute('opacity', '1'); }, 3500);
+    later(() => say('Задуй свечку и загадай желание!'), 6500);
+    later(() => { flame.setAttribute('opacity', '0'); say('Фух! Желание загадано.'); for (let k = 0; k < 40; k++) conf.insertAdjacentHTML('beforeend', `<rect x="${(k * 97) % 400}" y="${RM ? 60 + (k * 53) % 400 : -20 - (k * 37) % 200}" width="8" height="12" fill="${['#ffb43a', '#00d9f5', '#ff8fa3', '#9be08a'][k % 4]}">${RM ? '' : `<animate attributeName="y" to="520" dur="${3 + (k % 4)}s" fill="freeze"/>`}</rect>`); }, 9000);
+    later(() => { title.setAttribute('opacity', '1'); name.setAttribute('opacity', '1'); say('С днём рождения, Алия!'); }, 11500);
+    later(() => { sub.textContent = 'Конец. Хотите такой мультфильм с вашим героем?'; }, 15000);
+  };
+  dr.setAttribute('transform', 'translate(0 0)'); sub.textContent = 'Нажмите ▶ — 15 секунд'; play.textContent = '▶';
+}
+
+/* Цепочка обучения */
+function chainPlay() { const items = document.querySelectorAll('#chain > div'); items.forEach((d) => d.classList.remove('on')); items.forEach((d, i) => later(() => d.classList.add('on'), 350 * i + 200)); const r = $('#chainReplay'); if (r) r.onclick = chainPlay; }
+
+route(location.hash);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Улыбка — демо-сайт стоматологии</title>
+<link rel="stylesheet" href="../_shared/demo.css"><script src="../_shared/art.js"></script>
+<style>
+body{background:#f5f9fc;color:#10283c}
+nav{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#fff;border-bottom:1px solid #e2edf5}
+.logo{display:flex;gap:8px;align-items:center;font:800 20px Inter Display,Inter}.logo .t{width:30px;height:30px}
+.btn{padding:11px 16px;border-radius:12px;background:#1673c9;color:#fff;font-weight:800;border:0;font-size:14px}
+.links{display:none;gap:24px;font-weight:600;color:#4b6578}
+.hero{padding:26px 20px;background:linear-gradient(160deg,#e3f1fc,#f5f9fc)}
+.hero h1{font:800 34px/1.05 Inter Display,Inter;letter-spacing:-.02em}.hero p{color:#4b6578;margin:10px 0 18px;font-size:15px}
+.pills{display:flex;gap:8px;flex-wrap:wrap}.pill{background:#fff;border:1px solid #d6e6f2;border-radius:99px;padding:8px 12px;font-size:13px;font-weight:600}
+h2{font:800 24px Inter Display,Inter;padding:24px 20px 10px}
+.svc{display:grid;gap:10px;padding:0 20px}.s{background:#fff;border-radius:16px;padding:14px;display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;border:1.5px solid #e2edf5}
+.s .ic{width:48px;height:48px;border-radius:12px;background:#e3f1fc;padding:6px}.s b{display:block}.s span{font-size:12px;color:#6c8599}.s .ch{width:26px;height:26px;border-radius:50%;border:2px solid #b8cfe0}
+.s.on{border-color:#1673c9;background:#f0f7fe}.s.on .ch{background:#1673c9;border-color:#1673c9}
+.form{margin:22px 20px 140px;background:#fff;border-radius:20px;padding:18px;border:1.5px solid #e2edf5}
+.form h3{font:800 20px Inter Display,Inter}.form p{font-size:12px;color:#6c8599;margin:4px 0 12px}
+.form input{width:100%;padding:13px;border-radius:12px;border:1.5px solid #d6e6f2;font-size:15px;margin-bottom:10px;font-family:Inter}
+.slots{display:flex;gap:8px;margin-bottom:12px}.slot{flex:1;text-align:center;padding:10px;border-radius:12px;border:1.5px solid #d6e6f2;font-weight:700;font-size:14px}.slot.on{background:#1673c9;color:#fff;border-color:#1673c9}
+.form button{width:100%;padding:15px;border-radius:12px;border:0;background:#1673c9;color:#fff;font-weight:800;font-size:15px}
+.done{display:none;margin-top:12px;padding:12px;border-radius:12px;background:#e7f7ee;color:#1d6b3f;font-weight:700;font-size:14px}.done.on{display:block}
+@media(min-width:900px){.links{display:flex}.hero{padding:60px 80px}.hero h1{font-size:58px;max-width:760px}h2{padding:30px 80px 12px}.svc{grid-template-columns:repeat(3,1fr);padding:0 80px}.form{margin:26px 80px;max-width:560px}}
+</style></head><body>
+<nav><div class="logo"><span class="t" id="lt"></span>Улыбка</div><div class="links"><span>Услуги</span><span>Врачи</span><span>Контакты</span></div><button class="btn">Записаться</button></nav>
+<section class="hero"><h1>Спокойный визит к стоматологу</h1><p>Демо-сайт клиники: услуги, выбор времени и онлайн-заявка</p><div class="pills"><span class="pill">Консультация</span><span class="pill">Гигиена</span><span class="pill">Лечение</span></div></section>
+<h2 id="svcH">Услуги</h2>
+<div class="svc" id="svc"></div>
+<div class="form" id="form"><h3>Заявка на приём</h3><p>Демо-форма: данные не отправляются, контакты не нужны</p>
+<input id="name" placeholder="Как к вам обращаться?"><div class="slots" id="slots"><div class="slot">10:00</div><div class="slot">13:30</div><div class="slot">17:00</div></div>
+<button id="send">Отправить заявку (демо)</button><div class="done" id="done">✓ Демо-заявка сформирована. Администратор перезвонил бы для подтверждения.</div></div>
+<div class="demo-badge">ДЕМО-КОНЦЕПТ</div>
+<script>
+document.getElementById('lt').innerHTML=tooth('#1673c9');
+const S=[['Консультация','первичный осмотр и план'],['Профгигиена','чистка и рекомендации'],['Лечение','по назначению врача'],['Детский приём','для маленьких пациентов'],['Отбеливание','после консультации'],['Ортодонтия','брекеты и элайнеры']];
+const v=document.getElementById('svc');S.forEach(([n,d],i)=>{const e=document.createElement('div');e.className='s';e.innerHTML=`<div class="ic">${tooth('#1673c9')}</div><div><b>${n}</b><span>${d}</span></div><div class="ch"></div>`;e.onclick=()=>{document.querySelectorAll('.s').forEach(x=>x.classList.remove('on'));e.classList.add('on')};v.appendChild(e)});
+document.querySelectorAll('.slot').forEach(s=>s.onclick=()=>{document.querySelectorAll('.slot').forEach(x=>x.classList.remove('on'));s.classList.add('on')});
+document.getElementById('send').onclick=()=>document.getElementById('done').classList.add('on');
+</script></body></html>
