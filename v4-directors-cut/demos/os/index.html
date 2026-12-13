@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ОСЬ — точная механика · демо-концепт</title>
+<meta name="description" content="Демо-концепт сайта вымышленного производства точной механики «ОСЬ»: детали и узлы по чертежу — от заготовки до сборки.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0c0e'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ece9e4' stroke-width='2.4'/%3E%3Cpath d='M16 3v26' stroke='%23ff5a1a' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="media/film-m/00.webp" media="(max-width:1023px)">
+<link rel="preload" as="image" href="media/film-d/00.webp" media="(min-width:1024px)">
+<link rel="preload" as="font" type="font/woff2" href="fonts/exo-2-cyrillic-800-normal.woff2" crossorigin>
+<link rel="stylesheet" href="os.css">
+<link rel="stylesheet" href="chat.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="plq" role="note">Демо-концепт · сайт создан <b>«ИИ на практике»</b></div>
+
+<header class="hdr">
+  <a class="logo" href="#top" aria-label="ОСЬ — к началу">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#ece9e4" stroke-width="2.2"/><circle cx="16" cy="16" r="3.2" fill="none" stroke="#ece9e4" stroke-width="1.6"/><path d="M16 1v30" stroke="#ff5a1a" stroke-width="2.2"/></svg>
+    <span>ОСЬ</span><small>точная<br>механика</small>
+  </a>
+  <nav aria-label="Основное">
+    <a class="back" href="../../index.html#sites">← К примерам</a>
+    <a class="btn btn--s" href="#calc">Расчёт</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- 1. Плёнка: разнесённый вид собирается прокруткой -->
+  <section class="film" id="film" aria-label="Узел собирается из деталей">
+    <div class="film__stage">
+      <img class="film__poster-m" src="media/film-m/00.webp" width="640" height="1138" alt="Планетарный редуктор в разнесённом виде: корпус, водило, сателлиты, солнечная шестерня, коронное колесо, подшипник, крышка и винты на одной оси" fetchpriority="high">
+      <img class="film__poster-d" src="media/film-d/00.webp" width="1280" height="720" alt="" loading="lazy">
+      <canvas id="filmCanvas" aria-hidden="true"></canvas>
+      <div class="film__shade"></div>
+      <div class="tags" id="tags" aria-hidden="true"></div>
+      <div class="gauge" aria-hidden="true">разнесено <i id="gauge"></i> собрано</div>
+
+      <div class="film__copy c-top" id="heroTop">
+        <p class="kicker">Детали и узлы по чертежу · ЧПУ</p>
+        <h1 class="h1">Ось<span>точная механика</span></h1>
+      </div>
+      <div class="film__copy c-bot" id="heroBot">
+        <p class="lead" id="heroLead">Берём ваш чертёж и доводим его до работающего узла — от заготовки до сборки.</p>
+        <div class="hint" id="heroHint" aria-hidden="true"><i></i>Листайте — узел соберётся</div>
+        <div class="end" id="heroEnd">
+          <a class="btn" href="#request">Отправить чертёж на расчёт</a>
+          <p>Ниже — как деталь проходит путь от линии на чертеже до узла.</p>
+        </div>
+      </div>
+      <p class="say" id="say1" aria-hidden="true">Каждая деталь —<br><em>отдельная задача.</em></p>
+      <p class="say" id="say2" aria-hidden="true">Вместе —<br>узел, который <em>работает.</em></p>
+    </div>
+  </section>
+
+  <!-- 2. Этапы -->
+  <section class="intro" id="stages" aria-labelledby="stagesH">
+    <h2 id="stagesH" class="rv">От чертежа<br>до <span>узла</span></h2>
+    <p class="rv">Пять этапов, через которые проходит каждая деталь. Прокрутка показывает, что происходит на каждом.</p>
+  </section>
+
+  <div class="stw">
+  <nav class="rail" id="rail" aria-label="Этапы производства">
+    <a href="#st1" data-i="0">Чертёж<i></i></a>
+    <a href="#st2" data-i="1">Металл<i></i></a>
+    <a href="#st3" data-i="2">Обработка<i></i></a>
+    <a href="#st4" data-i="3">Контроль<i></i></a>
+    <a href="#st5" data-i="4">Сборка<i></i></a>
+  </nav>
+
+  <section class="st" id="st1" data-fx="wipe" aria-labelledby="h-st1">
+    <div class="st__in">
+      <div class="st__media">
+        <img src="media/blue.webp" width="720" height="900" loading="lazy" alt="Линейный чертёж редуктора в разнесённом виде с осевой линией">
+        <img class="wipe" src="media/shade.webp" width="720" height="900" loading="lazy" alt="" aria-hidden="true">
+        <span class="wipe-edge" aria-hidden="true"></span>
+        <span class="cap" aria-hidden="true">линия → металл</span>
+      </div>
+      <div class="st__txt rv">
+        <p class="st__no">Этап 1</p>
+        <h3 id="h-st1">Чертёж</h3>
+        <p>Начинаем с вашего чертежа, эскиза или образца. Разбираем узел на детали и до первого реза договариваемся о материале, посадках и покрытии.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="st st--metal" id="st2" data-fx="zoom" aria-labelledby="h-st2">
+    <div class="st__in">
+      <div class="st__media">
+        <picture>
+          <source media="(min-width:1024px)" srcset="media/metal-d.webp" width="1440" height="900">
+          <img src="media/metal.webp" width="720" height="900" loading="lazy" alt="Пачка стальных прутков с фаской на торцах, рядом заготовка-диск">
+        </picture>
+      </div>
+      <p class="big" aria-hidden="true">Металл</p>
+      <div class="st__txt rv">
+        <p class="st__no">Этап 2</p>
+        <h3 id="h-st2">Металл</h3>
+        <p>Сталь, алюминий, бронза. Заготовку подбираем под нагрузку и среду, в которой будет работать деталь.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="st st--flip" id="st3" data-fx="seq" data-seq="mill" aria-labelledby="h-st3">
+    <div class="st__in">
+      <div class="st__media">
+        <img src="media/mill/35.webp" width="600" height="750" loading="lazy" alt="Концевая фреза прорезает впадины зубьев на стальной заготовке шестерни">
+        <canvas aria-hidden="true"></canvas>
+        <span class="cap" aria-hidden="true">зуб за зубом</span>
+      </div>
+      <div class="st__txt rv">
+        <p class="st__no">Этап 3</p>
+        <h3 id="h-st3">Обработка</h3>
+        <p>Токарная и фрезерная обработка на станках с ЧПУ. Фреза снимает лишнее — и из диска появляется венец.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="st" id="st4" data-fx="probe" aria-labelledby="h-st4">
+    <div class="st__in">
+      <div class="st__media">
+        <img src="media/probe.webp" width="720" height="900" loading="lazy" alt="Измерительный щуп касается боковой поверхности зуба шестерни">
+        <span class="scan" aria-hidden="true"></span>
+        <span class="pt l" style="left:63%;top:60%"><span>точка касания</span></span>
+        <span class="pt" style="left:40%;top:47%"><span>профиль зуба</span></span>
+        <span class="pt" style="left:30%;top:36%"><span>посадочное отверстие</span></span>
+        <span class="pt l" style="left:62%;top:27%"><span>торец</span></span>
+      </div>
+      <div class="st__txt rv">
+        <p class="st__no">Этап 4</p>
+        <h3 id="h-st4">Контроль</h3>
+        <p>Замеряем поверхности, от которых зависит работа узла, — до того как деталь уйдёт в сборку.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="st st--flip" id="st5" data-fx="seq" data-seq="cut" aria-labelledby="h-st5">
+    <div class="st__in">
+      <div class="st__media">
+        <img src="media/cut/18.webp" width="600" height="750" loading="lazy" alt="Собранный редуктор в четвертном разрезе: видны сателлиты, солнечная шестерня и водило">
+        <canvas aria-hidden="true"></canvas>
+        <span class="turn" aria-hidden="true"><i></i></span>
+        <span class="cap" aria-hidden="true">прокрутка вращает вал</span>
+      </div>
+      <div class="st__txt rv">
+        <p class="st__no">Этап 5</p>
+        <h3 id="h-st5">Сборка</h3>
+        <p>Собираем узел и прокручиваем его. Вы получаете готовую сборку, а не коробку деталей.</p>
+      </div>
+    </div>
+  </section>
+
+  </div>
+
+  <!-- 3. Конфигуратор: сборка + расчёт заявки (цены примера) -->
+  <section class="calc" id="calc" aria-labelledby="calcH">
+    <div class="calc__in">
+      <div class="calc__view">
+        <div class="calc__grid" aria-hidden="true"></div>
+        <img id="calcImg" src="media/film-m/71.webp" width="640" height="1138" alt="Редуктор ОСЬ в сборке" loading="lazy">
+        <span class="calc__shadow" aria-hidden="true"></span>
+        <span class="calc__tag" id="calcTag" aria-hidden="true">собрано</span>
+        <label class="calc__rng"><span>Разнесено</span><input type="range" id="calcRange" min="0" max="71" value="71" aria-label="Сборка узла: от разнесённого вида до сборки"><span>Собрано</span></label>
+      </div>
+      <div class="calc__panel">
+        <p class="kicker">Конфигуратор · <b class="ex">цены примера</b></p>
+        <h2 id="calcH">Соберите <span>заявку</span></h2>
+        <fieldset class="opts" data-g="kind"><legend>Что изготовить</legend>
+          <button type="button" data-v="part" aria-pressed="false">Деталь</button><button type="button" data-v="unit" aria-pressed="false">Узел 3–5 деталей</button><button type="button" data-v="gear" aria-pressed="true">Редуктор под ключ</button></fieldset>
+        <fieldset class="opts" data-g="mat"><legend>Материал</legend>
+          <button type="button" data-v="al" aria-pressed="false">Алюминий</button><button type="button" data-v="st" aria-pressed="true">Сталь</button><button type="button" data-v="br" aria-pressed="false">Бронза</button></fieldset>
+        <fieldset class="opts" data-g="cov"><legend>Покрытие</legend>
+          <button type="button" data-v="none" aria-pressed="true">Без покрытия</button><button type="button" data-v="anod" aria-pressed="false">Анодирование</button><button type="button" data-v="ox" aria-pressed="false">Оксидирование</button></fieldset>
+        <div class="qty" role="group" aria-labelledby="qtyL"><span id="qtyL">Партия, шт.</span>
+          <button type="button" data-q="-1" aria-label="Меньше">−</button><output id="qtyV" aria-live="polite">10</output><button type="button" data-q="1" aria-label="Больше">+</button></div>
+        <dl class="sum" aria-live="polite">
+          <div><dt>За штуку</dt><dd id="sUnit">—</dd></div>
+          <div><dt>Скидка партии</dt><dd id="sDisc">—</dd></div>
+          <div class="tot"><dt>Итого, пример</dt><dd id="sTot">—</dd></div>
+        </dl>
+        <p class="note">Цены примера: вымышленные, только чтобы показать, как сайт считает заявку.</p>
+        <a class="btn" href="#request" id="toReq">Перенести в заявку</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Заявка -->
+  <section class="req" id="request" aria-labelledby="reqH">
+    <div class="req__bg" aria-hidden="true">
+      <picture>
+        <source media="(min-width:1024px)" srcset="media/film-d/71.webp">
+        <img src="media/film-m/71.webp" alt="" loading="lazy" width="640" height="1138">
+      </picture>
+    </div>
+    <div class="req__in">
+      <p class="kicker rv">Следующий шаг</p>
+      <h2 id="reqH" class="rv">Отправить чертёж<br>на <span>расчёт</span></h2>
+      <p class="req__lead rv">Приложите чертёж или фото эскиза и оставьте контакт — инженер посмотрит задачу и вернётся с вопросами и расчётом.</p>
+      <form id="reqForm" novalidate>
+        <label class="drop" id="drop">
+          <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 4h11l6 6v20H9z"/><path d="M20 4v6h6"/><path d="M17.5 26V15m-4.5 4.5 4.5-4.5 4.5 4.5"/></svg>
+          <span><b id="dropT">Чертёж или эскиз</b><small id="dropS">PDF, DWG, STEP, фото — нажмите или перетащите файл</small></span>
+          <input type="file" id="file" name="file" accept=".pdf,.dwg,.dxf,.step,.stp,.igs,.png,.jpg,.jpeg,.webp" aria-label="Файл чертежа">
+        </label>
+        <div class="pick" id="pick" aria-live="polite">Расчёт из конфигуратора: <b id="pickT">не выбран</b></div>
+        <div class="row">
+          <div class="fld"><label for="nm">Имя</label><input id="nm" name="name" autocomplete="off" placeholder="Как к вам обращаться"></div>
+          <div class="fld"><label for="ct">Телефон или мессенджер</label><input id="ct" name="contact" autocomplete="off" placeholder="+7… или @ник"></div>
+        </div>
+        <button class="btn" type="submit">Отправить на расчёт
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button>
+        <p class="note">Это демонстрация: форма ничего не отправляет и не сохраняет, файл не загружается.</p>
+        <div class="done" id="done" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <p><b>ОСЬ</b> — вымышленный бренд. Демо-концепт сайта, созданный «ИИ на практике». Все изображения — собственный 3D-рендер; компания, контакты и производство не существуют.</p>
+  <a class="back" href="../../index.html#sites">← К примерам</a>
+</footer>
+
+<script src="tags.js" defer></script>
+<script src="chat.js" defer></script>
+<script src="os.js" defer></script>
+</body>
+</html>
