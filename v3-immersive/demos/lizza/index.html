@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF5EE">
+<title>LIZZA — демонстрационный интернет-магазин · «ИИ на практике»</title>
+<meta name="description" content="Демонстрационный интернет-магазин женской одежды LIZZA: каталог, карточки с цветами и размерами, корзина и оформление заказа. Разработано «ИИ на практике». Оплата демонстрационная — деньги не списываются.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LIZZA DEMO · «ИИ на практике»">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="LIZZA — демонстрационный интернет-магазин">
+<meta property="og:description" content="Откройте с телефона: каталог, выбор размера, корзина и заказ. Разработано «ИИ на практике». Оплата демонстрационная.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LIZZA — женская одежда, демонстрационный магазин">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="img/hero.jpg" as="image" fetchpriority="high">
+<link rel="preload" href="assets/fonts/jost-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="demo.css">
+<script src="config.js" defer></script>
+<script src="catalog.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body class="lzd">
+<a class="skip-link screen-reader-text" href="#app">К содержимому</a>
+<div class="test-banner" role="note">Демо-магазин · Разработано «ИИ на практике»</div>
+<header class="site-header">
+	<div class="wrap">
+		<div class="hdr-left">
+			<button class="icon-btn" type="button" data-drawer-open aria-controls="site-drawer" aria-expanded="false" aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h12M4 17h16"/></svg></button>
+		</div>
+		<a class="brand" href="index.html?route=/" aria-label="LIZZA — на главную"><img src="assets/brand/lizza-logo-compact.svg" alt="LIZZA" width="120" height="40"></a>
+		<div class="hdr-right">
+			<a class="icon-btn" href="index.html?route=/search" aria-label="Поиск"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+			<a class="icon-btn" href="index.html?route=/cart" aria-label="Корзина"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-count" data-cart-count hidden>0</span></a>
+		</div>
+	</div>
+</header>
+<div class="drawer" id="site-drawer" aria-hidden="true">
+	<button class="drawer__shade" type="button" data-drawer-close aria-label="Закрыть меню" tabindex="-1"></button>
+	<nav class="drawer__panel" aria-label="Меню магазина">
+		<div class="drawer__head"><b>Меню</b><button class="icon-btn" type="button" data-drawer-close aria-label="Закрыть меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+		<ul>
+			<li><a href="index.html?route=/catalog">Весь каталог</a></li>
+			<li><a href="index.html?route=/cart">Корзина</a></li>
+			<li><a href="index.html?route=/orders">Мои демо-заказы</a></li>
+		</ul>
+		<p class="drawer__label">Категории</p>
+		<ul data-drawer-cats></ul>
+	</nav>
+</div>
+<nav class="tabbar" aria-label="Быстрая навигация">
+	<a href="index.html?route=/" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/></svg>Главная</a>
+	<a href="index.html?route=/catalog" data-tab="catalog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5"/><rect x="13.5" y="4" width="6.5" height="6.5"/><rect x="4" y="13.5" width="6.5" height="6.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5"/></svg>Каталог</a>
+	<a href="index.html?route=/search" data-tab="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Поиск</a>
+	<a href="index.html?route=/cart" data-tab="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Корзина<span class="cart-count" data-cart-count hidden>0</span></a>
+</nav>
+<main id="app" class="site-main-wrap" tabindex="-1">
+	<section class="lz-hero" id="hero" aria-labelledby="hero-title">
+		<div class="lz-hero__media"><img src="img/hero.jpg" alt="Новая коллекция LIZZA" width="732" height="366" fetchpriority="high" decoding="async"></div>
+		<span class="lz-hero__silk" aria-hidden="true"></span>
+		<div class="lz-hero__inner"><div class="lz-hero__text"><h1 id="hero-title">Новая коллекция</h1><p class="lz-hero__sub">Уютные и стильные образы на&nbsp;каждый день</p></div></div>
+	</section>
+	<div id="view" data-view></div>
+	<noscript><p class="lzd-note">Для демонстрации магазина включите JavaScript.</p></noscript>
+</main>
+<footer class="site-footer lzd-footer">
+	<div class="wrap">
+		<div class="footer-brand"><img src="assets/brand/lizza-logo.svg" alt="LIZZA — Women's store" width="180" height="60" loading="lazy"></div>
+		<p class="lzd-made">Демонстрационный интернет-магазин. Разработано «ИИ на практике».</p>
+		<p class="lzd-small">Товары, цены и остатки условные. Оплата демонстрационная — деньги не списываются, заказы не передаются в доставку. Данные демонстрации хранятся только в вашем браузере.</p>
+		<p><a class="btn lzd-cta" href="index.html?route=/want">Хочу такой интернет-магазин</a></p>
+	</div>
+</footer>
+<div class="lzd-toast" role="status" aria-live="polite" data-toast hidden></div>
+</body>
+</html>

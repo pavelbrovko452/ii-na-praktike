@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#020202">
+<title>ТЕМБР — демо-магазин аудиотехники · «ИИ на практике»</title>
+<meta name="description" content="Демо-концепт вымышленного бренда ТЕМБР: наушники, вкладыши, колонка и подставка. Каталог, выбор цвета, корзина и тестовое оформление без оплаты. Сайт создан «ИИ на практике».">
+<link rel="preload" href="seq/m/f000.webp" as="image" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" href="seq/d/f000.webp" as="image" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" href="fonts/exo-2-cyrillic-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23020202'/%3E%3Cpath d='M9 22v-6a7 7 0 0 1 14 0v6' fill='none' stroke='%23f3efe8' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23ff7a45'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="tembr.css">
+<script src="tembr.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#catalog">К каталогу</a>
+<div class="demo-bar" role="note"><span>Демо-концепт · сайт создан «ИИ на практике»</span><a class="demo-bar__back" href="../../index.html#sites">← К примерам</a></div>
+
+<header class="hdr">
+  <a class="brand" href="#main" data-scroll="film" aria-label="ТЕМБР — в начало"><span class="brand__mark" aria-hidden="true"></span>ТЕМБР</a>
+  <nav class="hdr__nav" aria-label="Разделы">
+    <a href="#catalog" data-scroll="catalog">Каталог</a>
+    <a href="#details" data-scroll="details" class="hide-sm">Материалы</a>
+  </nav>
+  <a class="cartbtn" href="#catalog" data-route="#/cart" aria-label="Корзина, товаров: 0" data-cartbtn>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V7a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span class="cartbtn__n" data-cartcount>0</span>
+  </a>
+</header>
+
+<main id="main">
+  <!-- Скролл-фильм: кадры собственного 3D-рендера, прокрутка управляет кадром -->
+  <section class="film" id="film" aria-label="Тембр Н1 — полноразмерные наушники">
+    <div class="film__stage">
+      <picture class="film__poster" data-poster><source media="(min-aspect-ratio: 1/1)" srcset="seq/d/f089.webp"><img src="seq/m/f089.webp" alt="Наушники Тембр Н1 цвета «песок» в тёмной студии, от чашки расходятся световые кольца" width="600" height="1066"></picture>
+      <canvas class="film__canvas" aria-hidden="true"></canvas>
+      <div class="film__word" aria-hidden="true">ТЕМБР</div>
+      <div class="film__beats">
+        <div class="beat beat--1" data-beat="0">
+          <p class="eyebrow">Новая модель · демо</p>
+          <h1 class="beat__h">Тембр Н1</h1>
+          <p class="beat__p">Полноразмерные наушники вымышленного бренда. Прокрутите — они раскроются.</p>
+        </div>
+        <div class="beat beat--2" data-beat="1">
+          <h2 class="beat__h2">Раскрываются<br>одним движением</h2>
+          <p class="beat__p">Чашки поворачиваются плашмя, а слайдеры прячутся в оголовье.</p>
+        </div>
+        <div class="beat beat--3" data-beat="2">
+          <h2 class="beat__h2">Алюминий<br>и трикотаж</h2>
+          <p class="beat__p">Анодированный корпус, полированная фаска, тканевая панель чашки.</p>
+        </div>
+        <div class="beat beat--4" data-beat="3">
+          <h2 class="beat__h2">Звук,<br>который видно</h2>
+          <p class="beat__p">Световая рябь — фирменный знак ТЕМБР. Её вы увидите ещё раз — у корзины.</p>
+        </div>
+        <div class="beat beat--5" data-beat="4">
+          <p class="eyebrow">Тембр Н1 · три цвета</p>
+          <p class="beat__price"><span data-price="hp"></span> <small>демо-цена</small></p>
+          <div class="beat__cta">
+            <a class="btn btn--light" href="#catalog" data-route="#/p/hp">Выбрать цвет</a>
+            <a class="btn btn--ghost" href="#catalog" data-scroll="catalog">Весь каталог</a>
+          </div>
+        </div>
+      </div>
+      <div class="film__rail" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <section class="details" id="details" aria-labelledby="details-h">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark">Материалы</p>
+      <h2 id="details-h" class="sec-h">Детали, которые<br>хочется трогать</h2>
+      <div class="details__grid">
+        <figure class="det">
+          <img src="img/hp-sand-2-480.webp" srcset="img/hp-sand-2-480.webp 480w, img/hp-sand-2-800.webp 800w" sizes="(min-width: 900px) 30vw, 88vw" alt="Чашка наушников Тембр Н1 крупно: тканевая панель и полированная фаска" loading="lazy" width="800" height="800">
+          <figcaption><b>Тканевая панель</b> Плотный трикотаж на внешней стороне чашки — тёплый на ощупь, без глянца.</figcaption>
+        </figure>
+        <figure class="det">
+          <img src="img/sp-terracotta-2-480.webp" srcset="img/sp-terracotta-2-480.webp 480w, img/sp-terracotta-2-800.webp 800w" sizes="(min-width: 900px) 30vw, 88vw" alt="Колонка Тембр Тон крупно: кромка алюминиевой крышки над тканевой решёткой" loading="lazy" width="800" height="800">
+          <figcaption><b>Алюминиевая кромка</b> Крышка колонки выточена как отдельная деталь и отполирована по краю.</figcaption>
+        </figure>
+        <figure class="det">
+          <img src="img/eb-graphite-2-480.webp" srcset="img/eb-graphite-2-480.webp 480w, img/eb-graphite-2-800.webp 800w" sizes="(min-width: 900px) 30vw, 88vw" alt="Вкладыш Тембр Капли крупно в открытом кейсе" loading="lazy" width="800" height="800">
+          <figcaption><b>Металлическая крышка</b> Вкладыш закрыт алюминиевым диском с тонким полированным кольцом.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog" aria-labelledby="catalog-h">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark">Каталог · 4 товара</p>
+      <h2 id="catalog-h" class="sec-h">Вся линейка</h2>
+      <p class="sec-note">Цены — демонстрационные. Наведите на карточку или нажмите «↻», чтобы увидеть второй ракурс.</p>
+      <ul class="grid" data-grid>
+        <!-- карточки строятся скриптом; без JS — статичный список ниже -->
+        <li class="card card--static"><a class="card__link" href="#catalog" data-route="#/p/hp"><img src="img/hp-graphite-0-480.webp" alt="Тембр Н1, графит" width="800" height="800" loading="lazy"><span class="card__body"><span class="card__name">Тембр Н1</span><span class="card__kind">Полноразмерные наушники</span></span></a></li>
+        <li class="card card--static"><a class="card__link" href="#catalog" data-route="#/p/eb"><img src="img/eb-graphite-0-480.webp" alt="Тембр Капли, графит" width="800" height="800" loading="lazy"><span class="card__body"><span class="card__name">Тембр Капли</span><span class="card__kind">Беспроводные вкладыши</span></span></a></li>
+        <li class="card card--static"><a class="card__link" href="#catalog" data-route="#/p/sp"><img src="img/sp-graphite-0-480.webp" alt="Тембр Тон, графит" width="800" height="800" loading="lazy"><span class="card__body"><span class="card__name">Тембр Тон</span><span class="card__kind">Компактная колонка</span></span></a></li>
+        <li class="card card--static"><a class="card__link" href="#catalog" data-route="#/p/st"><img src="img/st-alu-0-480.webp" alt="Тембр Опора, алюминий" width="800" height="800" loading="lazy"><span class="card__body"><span class="card__name">Тембр Опора</span><span class="card__kind">Подставка для наушников</span></span></a></li>
+      </ul>
+      <noscript><p class="sec-note">Корзина и оформление работают с включённым JavaScript.</p></noscript>
+    </div>
+  </section>
+
+  <section class="honest" aria-label="О демо">
+    <div class="wrap">
+      <p>ТЕМБР — вымышленный бренд. Все изображения — собственный 3D-рендер, товары не продаются, цены и описания демонстрационные. Оформление заказа показывает сценарий покупки: деньги не списываются, данные никуда не отправляются.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <span class="brand brand--ftr"><span class="brand__mark" aria-hidden="true"></span>ТЕМБР</span>
+    <p>Демо-концепт · сайт создан «ИИ на практике»</p>
+    <a class="btn btn--ghost" href="../../index.html#sites">← К примерам</a>
+  </div>
+</footer>
+
+<!-- Слои: карточка товара, корзина, оформление (маршруты #/p/…, #/cart, #/checkout, #/done) -->
+<div class="scrim" data-scrim hidden></div>
+<section class="sheet" data-sheet role="dialog" aria-modal="true" aria-labelledby="sheet-h" hidden></section>
+<aside class="drawer" data-drawer role="dialog" aria-modal="true" aria-labelledby="drawer-h" hidden></aside>
+<section class="flow" data-flow role="dialog" aria-modal="true" aria-labelledby="flow-h" hidden></section>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>
