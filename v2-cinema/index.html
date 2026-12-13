@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>ИИ на практике — готовые ИИ-решения для бизнеса и творчества</title>
+<meta name="description" content="Сайты и магазины, ИИ-боты, видео и анимация, детские поздравления и очное обучение ИИ в Алматы. Живые демонстрации прямо в браузере.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ИИ на практике">
+<meta property="og:title" content="ИИ на практике">
+<meta property="og:description" content="Готовые ИИ-решения для бизнеса и творчества. Алматы. Живые демонстрации: сайты, боты, видео, поздравления, обучение.">
+<link rel="canonical" href="https://pavelbrovko452.github.io/ii-na-praktike/v2-cinema/">
+<meta property="og:url" content="https://pavelbrovko452.github.io/ii-na-praktike/v2-cinema/">
+<meta property="og:image" content="https://pavelbrovko452.github.io/ii-na-praktike/v2-cinema/img/v21/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101B25">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="preload" href="fonts/exo-2-cyrillic-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/v2/h00-720.webp" as="image" media="(max-width:599px)">
+<link rel="preload" href="img/v2/h00-960.webp" as="image" media="(min-width:600px)">
+<script src="assets.js"></script>
+<style data-v21-cinema>
+/* «ИИ на практике» — цифровая визитка V2.1 CINEMA. Палитра: графит #101B25/#19323F 60%, бирюза #00D9F5 25%, янтарь #FFB43A 10%, белый #F5F7FF 5%.
+   3D-логотип и объекты — офлайн-рендер настоящей геометрии; медиа — по реестру assets.js. */
+@font-face{font-family:"Exo 2";font-style:italic;font-weight:800;font-display:swap;src:url(fonts/exo-2-cyrillic-800-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Exo 2";font-style:italic;font-weight:800;font-display:swap;src:url(fonts/exo-2-latin-800-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20B8,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--bg:#0e1922;--g1:#101b25;--g2:#19323f;--cy:#00d9f5;--am:#ffb43a;--wh:#f5f7ff;--mu:#b3c4d1;--line:rgba(0,217,245,.24);
+  --disp:"Exo 2","Segoe UI",system-ui,sans-serif;--text:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--e:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(80% 40% at 50% 0,#12303d 0,transparent 70%),radial-gradient(70% 50% at 0 100%,#10222f 0,transparent 60%),var(--bg);color:var(--wh);font:16px/1.55 var(--text);overflow-x:hidden;min-height:100svh}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--am);outline-offset:3px;border-radius:10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.tag{display:inline-block;justify-self:start;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:1px solid currentColor;font-weight:700}
+.t-demo{color:var(--cy)}.t-live{color:#5ee08c}.t-am{color:var(--am)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Шапка */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(12px,env(safe-area-inset-top)) 0 6px}
+.brand{font:800 italic 15px/1 var(--disp);letter-spacing:.06em;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}
+.brand b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(145deg,#0f2a36,#06131b);border:1px solid var(--line);color:var(--cy);font-size:13px;box-shadow:0 0 18px rgba(0,217,245,.25)}
+.ibtn{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(25,50,63,.6);cursor:pointer;display:inline-grid;place-items:center;padding:0 12px;font-size:16px;text-decoration:none}
+.ibtn:disabled{opacity:.35;cursor:default}
+/* Первый экран: 3D-сцена H00 (видео поверх мгновенного постера) + предложение */
+.hero{display:grid;gap:4px;align-items:center;padding:0 0 4px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding-top:4px}.hero .stage{order:2;height:min(50svh,500px)}}
+.stage{position:relative;margin:0 calc(-1 * max(16px,env(safe-area-inset-left))) 0;height:clamp(196px,min(70vw,33svh),330px);overflow:hidden;background:#0d1923 url(img/v2/h00-720.webp) center 47%/cover no-repeat;contain:paint}
+@media(min-width:600px){.stage{margin:8px 0 0;border-radius:30px;background-image:url(img/v2/h00-960.webp);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(0,217,245,.12)}}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 47%;opacity:0;transition:opacity .5s var(--e)}
+@media(max-width:599px){.stage{background-size:108% auto;background-position:center 58%}.stage video{transform:scale(1.08);transform-origin:50% 62%}}
+.stage video.live{opacity:1}
+.stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+@media(min-width:600px){.stage::after{display:none}}
+.kick{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+.offer{font:800 italic clamp(20px,5.6vw,40px)/1.08 var(--disp);margin:4px 0 6px;letter-spacing:-.005em}
+.offer em{font-style:inherit;color:var(--cy)}
+.verbs{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin:0 0 12px}
+.verbs i{font-style:normal;color:var(--am)}
+.hero-acts{display:grid;gap:10px}
+@media(min-width:600px){.hero-acts{display:flex;flex-wrap:wrap;align-items:center}}
+.btn.ghost{border-color:rgba(245,247,255,.35);background:transparent}
+@media(max-width:599px){.hero-acts .btn.ghost{display:none}.sec-p{display:none}.kick{font-size:11px}}
+@media(max-width:599px) and (max-height:700px){.stage{height:max(168px,27svh)}.verbs{display:none}.offer{margin-bottom:10px}}
+@media(max-width:369px) and (max-height:700px){.dir:not(:last-child) small{display:none}}
+/* Направления: плитки с коротким 3D-кадром */
+.sec-h{font:800 italic clamp(19px,5vw,28px)/1.1 var(--disp);margin:18px 0 10px}
+@media(min-width:600px){.sec-h{margin-bottom:2px}}
+.sec-p{margin:0 0 12px;color:var(--mu);font-size:16px}
+.dirs{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 18px}
+@media(min-width:600px){.dirs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px){.dirs{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}}
+.dir{position:relative;text-decoration:none;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;cursor:pointer;border:1px solid var(--line);
+  background:linear-gradient(170deg,#132733,#0c1720);box-shadow:inset 0 1px 0 rgba(255,255,255,.07);transition:transform .25s var(--e),box-shadow .25s,border-color .25s}
+.dir:hover,.dir.play{border-color:rgba(0,217,245,.7);box-shadow:0 14px 34px rgba(0,217,245,.16)}
+.dir:hover{transform:translateY(-3px)}
+.dir.kids{border-color:rgba(255,180,58,.7)}.dir.kids.play,.dir.kids:hover{box-shadow:0 14px 34px rgba(255,180,58,.2)}
+.tm{position:relative;display:block;aspect-ratio:4/3;background:#0b141c;overflow:hidden}
+.tm img,.tm video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.tm video{opacity:0;transition:opacity .4s var(--e)}.tm video.live{opacity:1}
+.tm::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(transparent,#0c1720);pointer-events:none}
+.tx{display:grid;gap:3px;padding:0 12px 14px;margin-top:-18px;position:relative;z-index:1}
+.dir b{font:800 italic 17px/1.12 var(--disp)}
+.dir small{color:var(--mu);font-size:16px;line-height:1.3}
+.dir i{position:absolute;right:10px;top:10px;z-index:2;width:34px;height:34px;border-radius:50%;border:1px solid rgba(0,217,245,.7);background:rgba(11,20,28,.55);display:grid;place-items:center;font-style:normal;color:var(--cy)}
+.dir:last-child{grid-column:1/-1;flex-direction:row;align-items:center}
+.dir:last-child .tm{flex:0 0 44%}.dir:last-child .tm::after{display:none}.dir:last-child .tx{margin:0;padding:12px 44px 12px 14px}
+@media(min-width:600px) and (max-width:899px){.dirs .dir:nth-child(4){grid-column:span 1}.dir:last-child{grid-column:span 2}}
+@media(min-width:900px){.dir:last-child{grid-column:auto;flex-direction:column;align-items:stretch}.dir:last-child .tm{flex:none}.dir:last-child .tm::after{display:block}.dir:last-child .tx{margin-top:-18px;padding:0 12px 14px}}
+.cta-main{text-decoration:none;font-family:inherit;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border:0;border-radius:999px;cursor:pointer;font-weight:800;font-size:17px;color:#2a1a00;
+  background:linear-gradient(180deg,#ffd27a,#ffb43a 55%,#f29a17);box-shadow:0 0 0 2px rgba(255,210,122,.45),0 10px 30px rgba(255,180,58,.3)}
+@media(min-width:700px){.cta-main{width:auto;padding:0 34px}}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0;color:var(--mu);font-size:16px}
+@media(min-width:900px){.feat{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.feat div{display:flex;gap:8px;align-items:center}.feat svg{width:24px;height:24px;flex:none}
+.contact{border-top:1px solid var(--line);padding:22px 0 calc(96px + env(safe-area-inset-bottom));display:grid;gap:10px;color:var(--mu);font-size:16px}
+@media(min-width:700px){.contact{grid-template-columns:1fr auto;align-items:center}}
+.contact .acts a{min-height:44px}
+/* ===== V2.1 CINEMA: общие токены движения ===== */
+:root{--spring:cubic-bezier(.34,1.56,.64,1);--out:cubic-bezier(.16,1,.3,1);--fb:140ms;--tr:380ms}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln>span{display:block;transform:translateY(105%);transition:transform .7s var(--out);transition-delay:calc(var(--i,0)*70ms + 80ms)}
+.lit .ln>span{transform:none}
+.press{transition:transform var(--tr) var(--spring)}
+.press.down{transform:scale(.97) rotate(var(--tilt,0deg));transition:transform var(--fb) var(--out)}
+/* главная: заголовок-формула */
+.claim{font:800 italic clamp(24px,7vw,46px)/1.04 var(--disp);margin:2px 0 6px;letter-spacing:-.01em}
+.claim em{font-style:inherit;color:var(--cy)}
+.sub{margin:0 0 14px;color:var(--mu)}
+.sub b{color:var(--wh);font-weight:700}
+.dir{will-change:transform}
+.dir .tx b{font-size:18px}
+/* постоянная кнопка связи: нейтральная, без знака мессенджера */
+.wa{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;min-height:52px;padding:0 18px 0 14px;border:1px solid rgba(255,210,122,.6);border-radius:999px;cursor:pointer;background:linear-gradient(180deg,#ffd27a,#ffb43a 60%,#f29a17);color:#2a1a00;font-weight:800;box-shadow:0 10px 28px rgba(255,180,58,.35)}
+.wa svg{width:24px;height:24px}
+@media(max-width:420px){.wa span{display:none}.wa{padding:0;width:56px;justify-content:center}}
+/* раздел */
+.sheet{position:fixed;inset:0;z-index:50;background:radial-gradient(120% 60% at 50% -10%,#173847 0,transparent 60%),linear-gradient(180deg,#0f1d27,#0a131a);display:flex;flex-direction:column;opacity:0;transform:scale(.9);transition:opacity .34s var(--out),transform .42s var(--out)}
+.sheet.on{opacity:1;transform:none}
+.sheet[hidden]{display:none}
+.sh-top{display:flex;align-items:center;gap:10px;padding:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left))}
+.sh-top h2{margin:0;flex:1;min-width:0;font:900 italic clamp(17px,4.4vw,26px)/1.1 var(--disp);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs{display:none;gap:6px;margin:0 max(12px,env(safe-area-inset-left)) 6px;padding:4px;border-radius:999px;background:rgba(25,50,63,.7);border:1px solid var(--line);align-self:center}
+.tabs.on{display:flex}
+.tabs button{min-height:44px;min-width:112px;padding:0 18px;border:0;border-radius:999px;background:transparent;color:var(--mu);font-weight:800;cursor:pointer;transition:background .25s,color .25s}
+.tabs button[aria-selected=true]{background:var(--cy);color:#04222a}
+.sh-body{flex:1;display:flex;flex-direction:column;min-height:0}
+.track{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+.track::-webkit-scrollbar{display:none}
+.slide{--d:0;--ad:0;flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;overflow-y:auto;overflow-x:hidden;padding:8px max(16px,env(safe-area-inset-right)) 24px max(16px,env(safe-area-inset-left));position:relative}
+.scr{max-width:1060px;margin:0 auto;display:grid;gap:14px;align-items:start;overflow-x:clip;overflow-clip-margin:14px}
+@media(min-width:900px){.scr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;min-height:100%;gap:40px}}
+/* параллакс планов при свайпе: медиа и текст движутся с разной скоростью */
+.plx{transform:translate3d(calc(var(--d)*34%),0,0) scale(calc(1 + var(--ad)*.06));will-change:transform}
+.ptx{transform:translate3d(calc(var(--d)*-10%),0,0);opacity:calc(1 - var(--ad)*1.4)}
+/* вход экрана */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s var(--out),transform .6s var(--out);transition-delay:calc(var(--i,0)*70ms + 160ms)}
+.slide.on .rv{opacity:1;transform:none}
+.slide .ln>span{transform:translateY(105%)}
+.slide.on .ln>span{transform:none}
+.film{position:relative;margin:0 auto;border-radius:26px;overflow:hidden;background:#0b141c center/cover no-repeat;box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 0 0 1px rgba(0,217,245,.16);transform:scale(1.05);opacity:.55;transition:transform 1s var(--out),opacity .6s var(--out)}
+.slide.on .film{transform:none;opacity:1}
+.film.v916{aspect-ratio:9/16;height:min(50svh,620px);max-width:100%}
+.film.v45{aspect-ratio:4/5;height:min(50svh,560px);max-width:100%}
+@media(max-width:899px){.film.v916{height:min(44svh,560px)}.film.v45{height:min(44svh,520px)}.film.v11{width:min(100%,44svh,480px)}}
+.film.v11{aspect-ratio:1/1;width:min(100%,50svh,520px)}
+.film.v21{aspect-ratio:2/1;width:min(100%,640px)}
+.film.v169{aspect-ratio:16/9;width:min(100%,720px)}
+@media(min-width:900px){.film.v916{height:min(72svh,680px)}.film.v45{height:min(68svh,620px)}}
+.film video,.film img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film video{opacity:0;transition:opacity .45s var(--out)}.film video.live{opacity:1}
+.film .badge{position:absolute;left:12px;top:12px;z-index:2;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:rgba(8,16,22,.72);border:1px solid rgba(245,247,255,.28);color:var(--wh);backdrop-filter:blur(6px)}
+.film .badge.am{border-color:var(--am);color:var(--am)}
+.film .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.16) 50%,transparent 65%);transform:translateX(-120%)}
+.slide.on .film .sweep{animation:sweep 1.4s .35s var(--out) both}
+@keyframes sweep{to{transform:translateX(120%)}}
+.ctl{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;display:flex;gap:8px;justify-content:flex-end;transform:translateY(8px);opacity:.92;transition:transform .4s var(--out)}
+.slide.on .ctl{transform:none}
+.ctl button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(6,12,16,.55);backdrop-filter:blur(8px);cursor:pointer;display:grid;place-items:center;font-size:16px}
+.ctl button[aria-pressed=true]{border-color:var(--am);color:var(--am)}
+.subs{position:absolute;left:12px;right:12px;bottom:70px;z-index:3;text-align:center;font-weight:700;font-size:17px;line-height:1.35;text-shadow:0 2px 10px #000,0 0 2px #000;min-height:2.7em;pointer-events:none}
+.txt{display:grid;gap:12px;align-content:start}
+.kick2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--cy);font-weight:700}
+.slide h3{margin:0;font:900 italic clamp(25px,6.6vw,42px)/1.06 var(--disp);letter-spacing:-.01em}
+.slide p{margin:0;color:var(--mu)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--cy);background:rgba(0,217,245,.08);cursor:pointer;text-decoration:none;font-weight:700;text-align:center;font-size:16px}
+.btn.am{border-color:var(--am);background:var(--am);color:#2a1a00}
+.note{font-size:16px;color:var(--mu)}
+.tagl{display:inline-flex;align-items:center;gap:6px;justify-self:start;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid currentColor;font-weight:800;color:var(--cy)}
+.tagl.am{color:var(--am)}
+.pager{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 16px max(10px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.dots{display:flex;gap:8px}.dots span{width:8px;height:8px;border-radius:50%;background:#35566a;transition:width .3s var(--out),background .3s}.dots span.on{background:var(--cy);width:22px;border-radius:4px}
+#pos{min-width:52px;text-align:center}
+/* телефон-сцена (WhatsApp-подобный и Telegram-подобный чаты, свой стиль) */
+.stagep{position:relative;display:grid;justify-items:center}
+.phone{position:relative;width:min(100%,330px);height:min(52svh,640px);min-height:400px;border-radius:38px;padding:10px;background:linear-gradient(145deg,#2b3c47,#0c151b 40%,#1b2a33);box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 0 0 1.5px rgba(255,255,255,.14),0 0 0 1px rgba(0,217,245,.2)}
+.phone .scrn{position:relative;height:100%;border-radius:30px;overflow:hidden;display:flex;flex-direction:column;background:#0b1418}
+.cht-h{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#12312c;color:#eafff6}
+.cht-h .av{width:38px;height:38px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#bff6ff,#00b4d8 55%,#05303a);box-shadow:0 0 14px rgba(0,217,245,.5)}
+.cht-h b{display:block;font-size:16px}.cht-h small{display:block;font-size:13px;color:#9fd9c6;min-height:1.3em}
+.msgs{flex:1;overflow-y:auto;padding:12px 10px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(180deg,#0d1a1c,#0b1416)}
+.m{max-width:84%;padding:8px 11px 6px;border-radius:14px;font-size:16px;line-height:1.38;white-space:pre-line;position:relative;transform-origin:bottom left;animation:pop .32s var(--spring) both}
+.m.in{align-self:flex-start;background:#1d2c30;border-top-left-radius:4px}
+.m.out{align-self:flex-end;background:#0f5c4b;border-top-right-radius:4px;transform-origin:bottom right}
+.m time{display:block;text-align:right;font-size:12px;color:#9fc7bb;margin-top:2px}
+.m.out time::after{content:" ✓✓";letter-spacing:-3px;color:#9fc7bb}
+.m.out.read time::after{color:#53bdeb}
+.m.typing{display:flex;gap:4px;padding:12px 14px}.m.typing i{width:7px;height:7px;border-radius:50%;background:#8fb3aa;animation:dot 1s infinite}.m.typing i:nth-child(2){animation-delay:.15s}.m.typing i:nth-child(3){animation-delay:.3s}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.92)}}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.5}}
+.inp{display:flex;gap:6px;padding:8px;background:#0e1b1e;border-top:1px solid rgba(255,255,255,.06)}
+.inp input{flex:1;min-height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.12);background:#1a282c;color:#eafff6;padding:0 14px;font:inherit;font-size:16px}
+.inp button{width:44px;height:44px;border-radius:50%;border:0;background:#00a884;color:#fff;cursor:pointer;font-size:18px}
+.finger{position:absolute;z-index:5;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.85) 0 22%,rgba(255,255,255,.25) 23% 60%,transparent 61%);box-shadow:0 0 0 2px rgba(255,255,255,.5);opacity:0;pointer-events:none;transition:left .7s var(--out),top .7s var(--out),opacity .3s,transform .18s}
+.finger.on{opacity:1}.finger.tap{transform:scale(.8)}
+.lead{position:absolute;z-index:6;right:0;bottom:96px;width:min(76%,250px);padding:12px 14px;border-radius:16px;background:rgba(14,30,38,.92);border:1px solid var(--am);box-shadow:0 18px 40px rgba(0,0,0,.55);backdrop-filter:blur(10px);transform:translateX(30px) rotate(3deg);opacity:0;transition:transform .6s var(--spring),opacity .35s;pointer-events:none}
+.lead.on{transform:rotate(-1.5deg);opacity:1}
+@media(max-width:899px){.txt #quick{order:-1}.lead{bottom:70px}}
+.lead b{display:block;color:var(--am);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.lead div{font-size:15px;line-height:1.4;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(0,217,245,.55);background:rgba(0,217,245,.08);cursor:pointer;font-size:16px}
+.chips button:disabled{opacity:.4;cursor:default}
+.tg .cht-h{background:#17212b}.tg .cht-h .av{background:radial-gradient(circle at 35% 30%,#ffe2b0,#ffb43a 55%,#4a2c00)}
+.tg .msgs{background:linear-gradient(180deg,#0e1621,#0b121b)}.tg .m.in{background:#182533}.tg .m.out{background:#2b5278}
+.kb{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;padding:8px;background:#17212b}
+.kb button{min-height:44px;border-radius:10px;border:0;background:#2b5278;color:#fff;cursor:pointer;font-size:15px;font-weight:600}
+.kb button:disabled{opacity:.45}
+.cards{display:flex;gap:8px;overflow-x:auto;padding:2px 0 4px;align-self:stretch;scrollbar-width:none}
+.cards::-webkit-scrollbar{display:none}
+.pc{flex:0 0 132px;border-radius:12px;overflow:hidden;background:#182533;animation:pop .35s var(--spring) both}
+.pc img{display:block;width:100%;height:150px;object-fit:cover;object-position:top}
+.pc div{padding:6px 8px;font-size:14px;line-height:1.3}.pc b{display:block;font-size:14px}
+/* видео-зал */
+.ftype{display:flex;flex-wrap:wrap;gap:8px}
+/* дети */
+.kcards{display:grid;gap:12px}
+@media(min-width:700px){.kcards{grid-template-columns:repeat(3,1fr)}}
+.kc{position:relative;display:grid;gap:8px;padding:12px;border-radius:22px;background:linear-gradient(165deg,#1c2a36,#0f1a22);border:1px solid rgba(255,180,58,.45);overflow:hidden}
+.kc .km{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#0b141c}
+.kc .km img,.kc .km video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kc b{font:800 italic 20px/1.1 var(--disp)}
+.kc p{font-size:16px}
+/* обучение */
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(25,50,63,.6);cursor:pointer;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--cy);color:#04222a;border-color:var(--cy)}
+.story{position:relative;display:grid;gap:10px;padding:14px;border-radius:22px;background:linear-gradient(165deg,#14303c,#0c1820);border:1px solid var(--line);min-height:360px;overflow:hidden}
+.step{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:14px;background:rgba(6,14,18,.55);border:1px solid rgba(0,217,245,.14);opacity:.18;transform:translateX(-10px);transition:opacity .45s var(--out),transform .5s var(--out),border-color .4s}
+.step.on{opacity:1;transform:none;border-color:rgba(0,217,245,.5)}
+.step i{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-weight:900;background:rgba(0,217,245,.12);color:var(--cy)}
+.step b{display:block}.step span{display:block;color:var(--mu);font-size:15px;line-height:1.35}
+.step code{font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#9be8b4;display:block;white-space:pre-wrap}
+.result{display:flex;gap:12px;align-items:center;padding:10px;border-radius:16px;background:rgba(255,180,58,.08);border:1px solid rgba(255,180,58,.5);opacity:0;transform:scale(.96);transition:opacity .5s,transform .6s var(--spring)}
+.result.on{opacity:1;transform:none}
+.result img{width:84px;height:84px;object-fit:cover;border-radius:12px;flex:none}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.facts div{padding:12px;border-radius:16px;background:rgba(25,50,63,.6);border:1px solid var(--line)}
+.facts b{display:block;font:900 italic 24px/1.1 var(--disp);color:var(--wh)}.facts span{font-size:15px;color:var(--mu)}
+.facts .wide{grid-column:1/-1}
+dialog{width:min(520px,calc(100vw - 24px));border:1px solid var(--line);border-radius:22px;background:#0f1d27;color:var(--wh);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+dialog .d{padding:20px;display:grid;gap:12px}
+dialog textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid var(--line);background:#0b141b;color:var(--wh);padding:10px;font:inherit}
+::view-transition-old(scene),::view-transition-new(scene){animation-duration:.48s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001ms!important;scroll-behavior:auto!important}.rv,.film{opacity:1!important;transform:none!important}.ln>span{transform:none!important}.plx,.ptx{transform:none!important;opacity:1!important}.step{opacity:1!important;transform:none!important}.result{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="ИИ на практике — на главную"><b aria-hidden="true">ИИ</b>ИИ НА ПРАКТИКЕ</a>
+    <button class="ibtn" id="share" type="button">Поделиться</button>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="h1">
+      <div class="stage" aria-hidden="true"><video id="heroV" data-deco="H00" muted playsinline preload="none" disablepictureinpicture></video></div>
+      <div class="intro lit" id="intro">
+        <div class="kick">Творческая лаборатория ИИ · Алматы</div>
+        <h1 id="h1" class="sr">ИИ на практике</h1>
+        <p class="claim"><span class="ln" style="--i:0"><span>Ваши идеи.</span></span><span class="ln" style="--i:1"><span><em>Наши технологии.</em></span></span></p>
+        <p class="sub">Создаём цифровые продукты с ИИ: <b>сайты, ботов, фильмы, сказки</b> — и учим управлять ИИ.</p>
+        <div class="hero-acts"><button class="cta-main press" type="button" data-wa="home">Обсудить идею <span aria-hidden="true">→</span></button><a class="btn ghost press" href="#sites" data-open="sites">Смотреть работы</a></div>
+      </div>
+    </section>
+
+    <h2 class="sec-h">Выберите, что создадим</h2>
+    <p class="sec-p">Каждое направление — короткий фильм и живые примеры, которые можно потрогать.</p>
+    <nav class="dirs" aria-label="Направления" id="dirs">
+      <a class="dir press" id="sites" href="#sites" data-open="sites"><span class="tm"><img src="img/v2/t-sites.webp" alt="" width="512" height="512" decoding="async"><video data-deco="T-sites" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video></span><span class="tx"><b>Сайты и магазины</b><small>Создадим сайт, который хочется исследовать</small></span><i aria-hidden="true">→</i></a>
+      <a class="dir press" id="bots" href="#bots" data-open="bots"><span class="tm"><img src="img/v2/t-bots.webp" alt="" width="512" height="512" decoding="async"><video data-deco="T-bots" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video></span><span class="tx"><b>ИИ-боты</b><small>Создадим вашего ИИ-администратора</small></span><i aria-hidden="true">→</i></a>
+      <a class="dir press" id="video" href="#video" data-open="video"><span class="tm"><img src="img/v2/t-video.webp" alt="" width="512" height="512" decoding="async"><video data-deco="T-video" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video></span><span class="tx"><b>Видео и анимация</b><small>Оживим вашу идею</small></span><i aria-hidden="true">→</i></a>
+      <a class="dir press kids" id="kids" href="#kids" data-open="kids"><span class="tm"><img src="img/v2/t-kids.webp" alt="" width="512" height="512" decoding="async"><video data-deco="T-kids" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video></span><span class="tx"><b>Детям</b><small>Создадим персональную сказку</small></span><i aria-hidden="true">→</i></a>
+      <a class="dir press" id="learn" href="#learn" data-open="learn"><span class="tm"><img src="img/v2/t-learn.webp" alt="" width="512" height="512" decoding="async"><video data-deco="T-learn" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video></span><span class="tx"><b>Обучение</b><small>Научим управлять ИИ</small></span><i aria-hidden="true">→</i></a>
+    </nav>
+    <noscript><p class="note">Живые примеры: <a href="demos/os/index.html">ОСЬ</a> · <a href="demos/tau/index.html">ТАУ</a> · <a href="demos/luma/index.html">ЛУМА</a> · <a href="demos/lizza/index.html">LIZZA</a> · <a href="demos/tembr/index.html">ТЕМБР</a> · <a href="https://www.instagram.com/pavelbrovko452/">Instagram</a></p></noscript>
+  </main>
+  <footer class="contact" id="contact">
+    <div><b style="color:var(--wh)">«ИИ на практике»</b> · Алматы, Казахстан<br>Ваши идеи. Наши технологии.</div>
+    <div class="acts"><button class="btn am press" type="button" data-wa="home">Обсудить идею</button><a class="btn press" id="igLink" href="https://www.instagram.com/pavelbrovko452/" target="_blank" rel="noopener">Instagram</a></div>
+  </footer>
+</div>
+
+<button class="wa press" id="wa" type="button" aria-label="Связаться с «ИИ на практике»">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg><span>Связаться</span>
+</button>
+
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle" hidden>
+  <div class="sh-top">
+    <button class="ibtn press" id="back" type="button" aria-label="Назад к направлениям">←</button>
+    <h2 id="shTitle"></h2>
+    <button class="ibtn press" id="shShare" type="button" aria-label="Поделиться разделом">⤴</button>
+    <button class="ibtn press" id="shWa" type="button">Обсудить</button>
+  </div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Сайты или магазины"><button type="button" role="tab" data-tab="0" aria-selected="true">Сайты</button><button type="button" role="tab" data-tab="1" aria-selected="false">Магазины</button></div>
+  <div class="sh-body"><div class="track" id="track" tabindex="0" aria-roledescription="карусель" aria-label="Экраны раздела"></div>
+    <div class="pager"><button class="ibtn press" id="prev" type="button" aria-label="Предыдущий экран">←</button><div class="dots" id="dots" aria-hidden="true"></div><span class="note" id="pos" aria-live="polite"></span><button class="ibtn press" id="next" type="button" aria-label="Следующий экран">→</button></div>
+  </div>
+</section>
+
+<dialog id="waDlg" aria-labelledby="waH"><div class="d">
+  <h3 id="waH" style="margin:0">Связаться с «ИИ на практике»</h3>
+  <p class="note" id="waNote">Напишите нам в Instagram — ответим там. Скопируйте готовый текст и отправьте его в Direct; сами по себе сообщения не отправляются.</p>
+  <label for="waText"><b>Готовый текст сообщения</b></label>
+  <textarea id="waText"></textarea>
+  <div class="acts" id="waActs"><button class="btn am press" type="button" id="waCopy">Скопировать текст</button><a class="btn press" href="https://www.instagram.com/pavelbrovko452/" target="_blank" rel="noopener">Открыть Instagram</a><button class="btn press" type="button" data-close>Закрыть</button></div>
+  <p class="note" id="waStatus" role="status"></p>
+</div></dialog>
+
+<script>
+{
+'use strict';
+/* Контакт: подтверждённого публичного номера WhatsApp в источниках нет — только Instagram бренда. */
+const INSTAGRAM = 'https://www.instagram.com/pavelbrovko452/';
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const DIRS = { sites: 'Сайты и магазины', bots: 'ИИ-боты', video: 'Видео и анимация', kids: 'Детям', learn: 'Обучение' };
+const MSG = {
+  home: 'Здравствуйте! Хочу обсудить идею с «ИИ на практике».',
+  sites: 'Здравствуйте! Хочу обсудить сайт.', shop: 'Здравствуйте! Хочу интернет-магазин.',
+  bots: 'Здравствуйте! Интересует ИИ-администратор для WhatsApp или Telegram-бот.',
+  video: 'Здравствуйте! Хочу обсудить ролик.', kids: 'Здравствуйте! Хочу персональную сказку или поздравление для ребёнка.',
+  learn: 'Здравствуйте! Хочу записаться на первое бесплатное занятие по ИИ.'
+};
+
+/* ===== Нажатие: наклон 2–4°, сжатие 0,97, пружинный возврат ===== */
+document.addEventListener('pointerdown', (e) => { const b = e.target.closest('.press'); if (!b) return; const r = b.getBoundingClientRect(); b.style.setProperty('--tilt', ((e.clientX - r.left) / r.width < .5 ? -2.5 : 2.5) + 'deg'); b.classList.add('down'); });
+['pointerup', 'pointercancel', 'pointerleave'].forEach((t) => document.addEventListener(t, () => $$('.press.down').forEach((b) => b.classList.remove('down')), true));
+
+/* ===== Декоративные 3D-видео главной: не больше одного одновременно ===== */
+const A = window.V2_ASSETS || {};
+const NET = navigator.connection || {};
+const LITE = RM || NET.saveData === true || /(^|-)2g$/.test(NET.effectiveType || '');
+const BIG = matchMedia('(min-width:600px)').matches;
+const decos = $$('video[data-deco]'), ratio = new Map();
+let activeDeco = null;
+function decoSrc(v) {
+  const k = v.dataset.deco;
+  if (k === 'H00') { const h = A.H00 || {}; return v.dataset.phase === 'loop' ? (BIG ? h.loop_960 : h.loop_720) : (BIG ? h.intro_960 : h.intro_720); }
+  return (A[k] || {}).src;
+}
+function playDeco(v) {
+  if (LITE || document.hidden) return;
+  const src = decoSrc(v); if (!src) return;
+  if (v.getAttribute('src') !== src) v.src = src;
+  v.play().then(() => v.classList.add('live')).catch(() => {});
+}
+const sheet = $('#sheet'), track = $('#track'), dots = $('#dots');
+function pickDeco() {
+  let best = null, br = .45;
+  if (sheet.hidden && !document.hidden) ratio.forEach((r, v) => { if (r > br) { br = r; best = v; } });
+  if (best === activeDeco) return;
+  if (activeDeco) { activeDeco.pause(); activeDeco.closest('.dir')?.classList.remove('play'); }
+  activeDeco = best;
+  if (best) { playDeco(best); best.closest('.dir')?.classList.add('play'); }
+}
+const heroV = $('#heroV');
+heroV.addEventListener('ended', () => { heroV.dataset.phase = 'loop'; heroV.loop = true; playDeco(heroV); });
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((es) => { es.forEach((e) => ratio.set(e.target.querySelector('video[data-deco]'), e.intersectionRatio)); pickDeco(); }, { threshold: [0, .25, .45, .6, .8, 1] });
+  decos.forEach((v) => { ratio.set(v, 0); io.observe(v.parentElement); });
+}
+$('#intro').classList.remove('lit'); requestAnimationFrame(() => requestAnimationFrame(() => $('#intro').classList.add('lit')));
+
+/* ===== Строители экранов ===== */
+const lines = (t, i0 = 0) => t.split('|').map((s, i) => `<span class="ln" style="--i:${i0 + i}"><span>${s}</span></span>`).join('');
+const film = (o) => `<figure class="film ${o.ar || 'v916'} plx" style="background-image:url(${o.poster})" data-film>`
+  + `<video muted playsinline ${o.loop === false ? '' : 'loop'} preload="none" disablepictureinpicture data-src="${o.src}" ${o.audio ? 'data-audio="1"' : ''} aria-label="${esc(o.label || '')}"></video>`
+  + (o.badge ? `<span class="badge ${o.badgeAm ? 'am' : ''}">${o.badge}</span>` : '') + '<span class="sweep" aria-hidden="true"></span>'
+  + (o.subs ? '<div class="subs" aria-live="polite"></div>' : '')
+  + `<div class="ctl"><button type="button" data-vplay aria-label="Пауза">❚❚</button>${o.audio ? '<button type="button" data-vsound aria-pressed="false" aria-label="Включить звук">🔈</button>' : ''}<button type="button" data-vfull aria-label="На весь экран">⛶</button></div></figure>`;
+const txt = (o) => `<div class="txt ptx">${o.tag ? `<span class="tagl rv ${o.tagAm ? 'am' : ''}" style="--i:0">${o.tag}</span>` : ''}${o.kick ? `<span class="kick2 rv" style="--i:0">${o.kick}</span>` : ''}<h3>${lines(o.h, 1)}</h3>${o.p ? `<p class="rv" style="--i:3">${o.p}</p>` : ''}${o.more || ''}${o.acts ? `<div class="acts rv" style="--i:4">${o.acts}</div>` : ''}</div>`;
+const scr = (a, b, cls = '') => `<div class="scr ${cls}">${a}${b}</div>`;
+const wa = (k, t = 'Обсудить вашу идею') => `<button class="btn press" type="button" data-wa="${k}">${t}</button>`;
+const demo = (href, t = 'Открыть демо') => `<a class="btn am press" href="${href}" data-demo>${t} <span aria-hidden="true">↗</span></a>`;
+
+/* ===== Сайты и магазины ===== */
+const SITE = (slug, name, kind, h, p) => ({ tab: kind === 'Магазин' ? 1 : 0, html: scr(film({ src: `media/v21/${slug}-preview.mp4`, poster: `img/v21/${slug}-poster.webp`, badge: kind === 'Магазин' ? 'Демо-магазин' : 'Демо-концепт', label: `${name}: превью` }), txt({ tag: kind, h, p, acts: demo(`demos/${slug}/index.html`) + wa(kind === 'Магазин' ? 'shop' : 'sites', 'Хочу такой') })) });
+const SECTIONS = {
+  sites: [
+    { tab: 0, scene: 1, html: scr(film({ src: 'media/v21/s01-reel.mp4', poster: 'img/v21/s01-reel.webp', label: 'Сайты и магазины: шоурил' }), txt({ kick: 'Сайты и магазины', h: 'Создадим сайт,|который хочется|исследовать', p: 'Три сайта и два магазина — у каждого свой мир и своё движение. Листайте и открывайте: всё работает на телефоне.', acts: `<button class="btn am press" type="button" data-goto="1">Смотреть сайты →</button>` + wa('sites') })) },
+    SITE('os', 'ОСЬ', 'Сайт', 'ОСЬ —|точная механика', 'Деталь собирается при прокрутке, этапы производства раскрываются один за другим, в конце — заявка на расчёт по чертежу.'),
+    SITE('tau', 'ТАУ', 'Сайт', 'ТАУ —|дом в горах', 'Камера проходит от склона через террасу в дом, свет меняется от дня к вечеру. В конце — выбор дома и времени суток.'),
+    SITE('luma', 'ЛУМА', 'Сайт', 'ЛУМА —|свет как история', 'Лампа загорается в темноте и раскрывается при прокрутке. Меняйте материал и режим света — и оформите заказ.'),
+    { tab: 1, html: scr(film({ src: 'media/v2/s01b-720.mp4', poster: 'img/v2/s01b.webp', badge: 'Демо-магазин', label: 'LIZZA: проход по магазину' }), txt({ tag: 'Магазин', h: 'LIZZA —|магазин одежды', p: 'Каталог, цвета и размеры, корзина в тенге и тестовое оформление. Демо — без списания денег.', acts: demo('demos/lizza/index.html') + wa('shop', 'Хочу такой') })) },
+    SITE('tembr', 'ТЕМБР', 'Магазин', 'ТЕМБР —|звук крупным планом', 'Наушники и колонки в продуктовом фильме: цвет, ракурс, корзина и тестовое оформление. Демо — без списания денег.')
+  ],
+  bots: [
+    { scene: 1, html: scr(film({ src: 'media/v21/s02-luna.mp4', poster: 'img/v21/s02-luna.webp', audio: 1, subs: 1, badge: 'Пример-эскиз', label: 'Луна отвечает клиенту и собирает заявку' }), txt({ kick: 'ИИ-боты', h: 'Создадим вашего|ИИ-администратора', p: 'Луна отвечает клиентам в WhatsApp, принимает заявки, понимает голосовые и передаёт разговор человеку. Дальше — живой диалог.', acts: `<button class="btn am press" type="button" data-goto="1">Смотреть диалог →</button>` + wa('bots') })) },
+    { id: 'wa', html: scr(`<div class="stagep plx"><div class="phone" id="waPhone"><div class="scrn"><div class="cht-h"><span class="av" aria-hidden="true"></span><div><b>Луна · ИИ-администратор</b><small id="waState">в сети</small></div></div><div class="msgs" id="msgs" aria-live="polite"></div><form class="inp" id="waForm"><input id="waIn" autocomplete="off" placeholder="Напишите сообщение" aria-label="Ваше сообщение Луне"><button type="submit" aria-label="Отправить">➤</button></form></div><div class="finger" id="finger" aria-hidden="true"></div></div><div class="lead" id="lead" role="status"></div></div>`,
+      txt({ tag: 'Интерактивный пример', h: 'Луна —|живой диалог', p: 'Ответы подготовлены по утверждённому каталогу Луны; настоящая Луна отвечает сама и обучается на ваших товарах. Спросите о цене, запишитесь на курс или позовите человека.', more: `<div class="chips rv" style="--i:4" id="quick"><button type="button" data-q="price">Сколько стоит?</button><button type="button" data-q="learn">Хочу на курс</button><button type="button" data-q="human">Позовите человека</button><button type="button" data-q="replay">Повторить</button></div>`, acts: wa('luna', 'Хочу такого администратора') })) },
+    { id: 'tg', html: scr(`<div class="stagep plx"><div class="phone tg" id="tgPhone"><div class="scrn"><div class="cht-h"><span class="av" aria-hidden="true"></span><div><b>LIZZA · бот магазина</b><small id="tgState">бот</small></div></div><div class="msgs" id="tgMsgs" aria-live="polite"></div><div class="kb" id="tgQuick"></div></div><div class="finger" id="tgFinger" aria-hidden="true"></div></div></div>`,
+      txt({ tag: 'Демо Telegram-бота', h: 'Telegram:|магазин и запись', p: 'Каталог прямо в чате, корзина и оформление, запись на примерку и отмена. В демо ничего не отправляется и не создаётся.', more: `<div class="chips rv" style="--i:4"><button type="button" id="tgReplay">Сначала</button></div>`, acts: wa('bots', 'Хочу Telegram-бота') })) }
+  ],
+  video: [
+    { scene: 1, html: scr(film({ src: 'media/v21/s03-photo.mp4', poster: 'img/v21/s03-photo.webp', ar: 'v45', label: 'Фото превращается в видео', loop: true }), txt({ kick: 'Видео и анимация', h: 'Оживим|вашу идею', p: 'Первый кадр — обычная фотография. Через секунду она двигается: ткань, свет, взгляд. Дальше — кинозал наших роликов.', acts: `<button class="btn am press" type="button" data-goto="1">В кинозал →</button>` + wa('video', 'Создадим ролик для вас') })) },
+    { film: 1, html: scr(film({ src: 'media/v21/f-photo.mp4', poster: 'img/v21/f-photo.webp', ar: 'v21', audio: 1, subs: 1, badge: 'Оживление фото', label: 'Оживление фото: до и после' }), txt({ tag: 'Оживление фото', h: 'Фото →|видео', p: 'Сначала неподвижный кадр из каталога, затем — движение. Нажмите 🔈, чтобы услышать закадровый голос.', acts: wa('video', 'Создадим ролик для вас') })) },
+    { film: 1, html: scr(film({ src: 'media/v21/f-live.mp4', poster: 'img/v21/f-live.webp', ar: 'v21', badge: 'Живой товар', label: 'Живой товар: коллекция LIZZA' }), txt({ tag: 'Живой товар', h: 'Коллекция,|которая двигается', p: 'Карточки товара превращаются в короткие живые кадры для витрины, сторис и рекламы.', acts: wa('video', 'Создадим ролик для вас') })) },
+    { film: 1, html: scr(film({ src: 'media/v21/f-product.mp4', poster: 'img/v21/f-product.webp', ar: 'v169', badge: 'Продуктовый фильм', label: 'Продуктовый фильм: наушники, три цвета' }), txt({ tag: 'Реклама продукта', h: 'Продукт|крупным планом', p: 'Детали, свет и движение камеры — рекламный ролик для товара, который ещё вчера был просто фотографией.', acts: wa('video', 'Создадим ролик для вас') })) },
+    { film: 1, html: scr(film({ src: 'media/v21/f-luma.mp4', poster: 'img/v21/f-luma.webp', ar: 'v45', badge: 'Предметное видео', label: 'Презентация лампы: материалы и режимы света' }), txt({ tag: 'Презентация', h: 'Свет,|который продаёт', p: 'Кинематографичная презентация предмета: темнота, первый луч, облёт деталей.', acts: wa('video', 'Создадим ролик для вас') })) },
+    { film: 1, html: scr(film({ src: 'media/v2/h00-intro-960.mp4', poster: 'img/v2/h00-960.webp', ar: 'v11', loop: false, badge: 'Фирменный стиль', label: 'Объёмный логотип «ИИ на практике»' }), txt({ tag: 'Объёмный логотип', h: 'Ваш бренд|в объёме', p: 'Буквы из металла и стекла, свет по фаскам — заставка для Reels, сайта или презентации.', acts: wa('video', 'Создадим ролик для вас') })) }
+  ],
+  kids: [
+    { scene: 1, html: scr(film({ src: 'media/v21/s04-book.mp4', poster: 'img/v21/s04-book.webp', audio: 1, subs: 1, badge: 'Пример-эскиз', badgeAm: 1, label: 'Сказка: волшебная книга' }), txt({ kick: 'Детям', h: 'Создадим|персональную сказку', p: 'Книга открывается, из неё выходит герой и называет имя вашего ребёнка. Включите звук — голос и субтитры.', acts: `<button class="btn am press" type="button" data-goto="1">Что можно заказать →</button>` + wa('kids', 'Хочу сказку') })) },
+    { id: 'kcards', html: `<div class="scr" style="grid-template-columns:1fr">${txt({ tag: 'Творческие образцы', tagAm: 1, h: 'Три подарка|для ребёнка', p: 'Каждый делаем под ребёнка: имя, герой, праздник. Голоса персонажей подбираем под героя; детские голоса не клонируем.' })}<div class="kcards">`
+      + `<div class="kc rv" style="--i:3"><div class="km"><img src="img/v21/s04-book.webp" alt="Кадр сказки: волшебная книга" loading="lazy"></div><b>Персональный мультфильм</b><p>Свой герой, имя ребёнка в сюжете, закадровый голос и субтитры.</p><div class="acts"><button class="btn am press" type="button" data-goto="0">Смотреть пример</button></div></div>`
+      + `<div class="kc rv" style="--i:4"><div class="km"><img src="img/v21/k-greet.webp" alt="Кадр поздравления" loading="lazy"></div><b>Поздравление с именем</b><p>Короткое поздравление: персонаж обращается к ребёнку по имени.</p><div class="acts"><button class="btn press" type="button" id="kGreet" aria-pressed="false">▶ Послушать пример</button></div><p class="note" id="kSub" aria-live="polite"></p></div>`
+      + `<div class="kc rv" style="--i:5"><div class="km"><img src="img/birthday-m.webp" alt="Живое приглашение на день рождения" loading="lazy" style="object-position:top"></div><b>Живое приглашение</b><p>Открытка-сайт: дата, программа праздника, маршрут и подтверждение.</p><div class="acts">${demo('demos/invitations/03-party-birthday-ru.html', 'Открыть приглашение')}</div></div>`
+      + `</div><div class="acts rv" style="--i:6">${wa('kids', 'Хочу подарок ребёнку')}</div></div>` }
+  ],
+  learn: [
+    { scene: 1, id: 'lscene', html: scr(`<div class="story plx" id="lstory"><div class="step" data-s="0"><i>🎙</i><div><b>Задача голосом</b><span>«Нужен сайт для моей кофейни: меню и запись на дегустацию»</span></div></div><div class="step" data-s="1"><i>1</i><div><b>ChatGPT — план</b><span>страницы, тексты, что проверить</span></div></div><div class="step" data-s="2"><i>2</i><div><b>Claude Code — продукт</b><code>✓ создал страницы\n✓ проверил телефон 390 px\n✓ исправил 2 ошибки</code></div></div><div class="step" data-s="3"><i>3</i><div><b>GitHub — версии</b><code>commit «первая версия сайта»</code></div></div><div class="result" data-s="4"><img src="img/v21/luma-card.webp" alt="" loading="lazy"><div><b>Готово на телефоне</b><span class="note">Вы проверили и приняли результат.</span></div></div></div>`,
+      txt({ kick: 'Обучение', h: 'Научим|управлять ИИ', p: 'Вы — руководитель проекта: ставите задачу обычными словами, ИИ-инструменты пишут код и проверяют его, а вы принимаете результат.', more: `<div class="chips rv" style="--i:4"><button type="button" id="lVoice" aria-pressed="false">🔈 Послушать</button><button type="button" id="lReplay">Повторить</button></div>`, acts: `<button class="btn am press" type="button" data-goto="1">Что вы создадите →</button>` })) },
+    { id: 'lmini', html: scr(`<div class="story plx" id="mini"></div>`, txt({ tag: 'На курсе', h: 'Четыре вида|проектов', p: 'Выберите — и посмотрите, как задача превращается в результат.', more: `<div class="seg rv" style="--i:4" id="seg"><button type="button" data-m="site" aria-pressed="true">Сайт</button><button type="button" data-m="shop" aria-pressed="false">Магазин</button><button type="button" data-m="tg" aria-pressed="false">Telegram-бот</button><button type="button" data-m="ai" aria-pressed="false">ИИ-помощник</button></div>`, acts: '<span id="miniLink"></span>' })) },
+    { id: 'course', html: scr(`<div class="facts plx" id="chain"><div class="rv" style="--i:1"><b>3 недели</b><span>9 занятий по 90 минут</span></div><div class="rv" style="--i:2"><b>3–5 человек</b><span>очно, с преподавателем</span></div><div class="rv" style="--i:3"><b>С нуля</b><span>программирование и английский не нужны</span></div><div class="rv" style="--i:4"><b>Бесплатно</b><span>первое занятие, без предоплаты</span></div><div class="rv wide" style="--i:5"><b>190 000 ₸</b><span>весь курс. Подписки ChatGPT и Claude — отдельно; с собой — свой ноутбук</span></div></div>`,
+      txt({ tag: 'Очно · Алматы', tagAm: 1, h: 'Курс|в Алматы', p: 'Доход и трудоустройство не обещаем — результат зависит от вашей практики. Время, дату старта и места уточняет преподаватель.', acts: `<button class="btn am press" type="button" data-wa="learn">Записаться на первое занятие</button>` })) }
+  ]
+};
+
+/* ===== Раздел: открытие, экраны, контроллер ===== */
+const tabs = $('#tabs');
+let cur = null, lastFocus = null, shown = -1, lock = 0, fromHome = false;
+function open(id, idx, sync) {
+  const list = SECTIONS[id]; if (!list) return;
+  if (cur !== id) {
+    stopScreen(); cur = id; shown = -1;
+    $('#shTitle').textContent = DIRS[id];
+    track.innerHTML = list.map((s, i) => `<article class="slide" data-i="${i}" aria-roledescription="экран" aria-label="${i + 1} из ${list.length}">${s.html}</article>`).join('');
+    dots.innerHTML = list.map(() => '<span></span>').join('');
+    tabs.classList.toggle('on', id === 'sites');
+  }
+  if (sheet.hidden) { lastFocus = document.activeElement; sheet.hidden = false; document.body.style.overflow = 'hidden'; requestAnimationFrame(() => sheet.classList.add('on')); pickDeco(); }
+  requestAnimationFrame(() => { goTo(idx || 0, false); if (!sync) $('#back').focus({ preventScroll: true }); });
+}
+function close() {
+  stopScreen(); sheet.classList.remove('on'); sheet.hidden = true; document.body.style.overflow = ''; track.innerHTML = ''; cur = null; shown = -1;
+  history.replaceState(null, '', location.pathname + location.search); lastFocus?.focus?.({ preventScroll: true }); pickDeco();
+}
+const idxNow = () => Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+let want = 0;
+const base = () => (Date.now() < lock ? want : idxNow());
+function goTo(i, smooth = true) { const n = track.children.length; i = Math.max(0, Math.min(n - 1, i)); want = i; lock = Date.now() + 900; track.scrollTo({ left: i * track.clientWidth, behavior: smooth && !RM ? 'smooth' : 'auto' }); mark(i); setHash(i); }
+function setHash(i) { if (cur) history.replaceState(null, '', `#${cur}${i ? '/' + (i + 1) : ''}`); }
+function mark(i) {
+  const n = track.children.length;
+  [...dots.children].forEach((d, k) => d.classList.toggle('on', k === i));
+  $('#pos').textContent = `${i + 1} / ${n}`; $('#prev').disabled = i === 0; $('#next').disabled = i === n - 1;
+  if (cur === 'sites') { const t = SECTIONS.sites[i].tab ?? 0; $$('button', tabs).forEach((b) => b.setAttribute('aria-selected', String(+b.dataset.tab === t))); }
+  if (i !== shown) { stopScreen(); shown = i; startScreen(i); }
+}
+/* параллакс планов во время свайпа + определение активного экрана */
+let raf = 0;
+track.addEventListener('scroll', () => {
+  if (!raf) raf = requestAnimationFrame(() => {
+    raf = 0; const w = Math.max(1, track.clientWidth), x = track.scrollLeft;
+    if (!RM) [...track.children].forEach((s, k) => { const d = Math.max(-1, Math.min(1, (k * w - x) / w)); s.style.setProperty('--d', d.toFixed(3)); s.style.setProperty('--ad', Math.abs(d).toFixed(3)); });
+    if (Date.now() > lock) { const i = idxNow(); if (i !== shown) { mark(i); setHash(i); } }
+  });
+}, { passive: true });
+track.addEventListener('scrollend', () => { const i = idxNow(); if (Date.now() < lock && i !== want) return; lock = 0; if (i !== shown) { mark(i); setHash(i); } });
+$('#prev').onclick = () => goTo(base() - 1);
+$('#next').onclick = () => goTo(base() + 1);
+tabs.onclick = (e) => { const b = e.target.closest('[data-tab]'); if (b) goTo(+b.dataset.tab === 1 ? SECTIONS.sites.findIndex((s) => s.tab === 1) : 1); };
+track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); goTo(base() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(base() - 1); } });
+$('#back').onclick = () => { fromHome = false; close(); };
+sheet.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('#waDlg').open) { e.preventDefault(); close(); } });
+function route(h) { const [id, n] = h.replace(/^#/, '').split('/'); if (SECTIONS[id]) open(id, (parseInt(n, 10) || 1) - 1, true); else if (!sheet.hidden) close(); }
+addEventListener('hashchange', () => route(location.hash));
+document.addEventListener('click', (e) => {
+  const o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); openFrom(o); return; }
+  const g = e.target.closest('[data-goto]'); if (g) { goTo(+g.dataset.goto); return; }
+  const w = e.target.closest('[data-wa]'); if (w) { contact(w.dataset.wa); return; }
+  if (e.target.closest('[data-close]')) e.target.closest('dialog').close();
+});
+/* Фирменный переход: плитка приближается и становится первым кадром сцены */
+function openFrom(o) {
+  const id = o.dataset.open; fromHome = true;
+  history.pushState(null, '', '#' + id);
+  const media = o.querySelector('.tm');
+  if (document.startViewTransition && !RM && media) {
+    media.style.viewTransitionName = 'scene';
+    const t = document.startViewTransition(() => { media.style.viewTransitionName = ''; open(id, 0); sheet.classList.add('on'); const f = track.querySelector('.film,.story'); if (f) f.style.viewTransitionName = 'scene'; });
+    t.finished.finally(() => { const f = track.querySelector('.film,.story'); if (f) f.style.viewTransitionName = ''; });
+  } else open(id, 0);
+}
+$('#wa').onclick = () => contact(cur || 'home');
+$('#shWa').onclick = () => contact(cur === 'bots' && shown === 1 ? 'luna' : cur || 'home');
+function contact(key) { $('#waText').value = MSG[key] || MSG.home; $('#waStatus').textContent = ''; $('#waDlg').showModal(); }
+$('#waCopy').onclick = async () => { try { await navigator.clipboard.writeText($('#waText').value); $('#waStatus').textContent = 'Скопировано. Откройте Instagram и вставьте в Direct.'; } catch { $('#waStatus').textContent = 'Выделите текст и скопируйте вручную.'; } };
+async function share(url, btn) { try { if (navigator.share) await navigator.share({ title: 'ИИ на практике', url }); else { await navigator.clipboard.writeText(url); flash(btn, 'Ссылка скопирована'); } } catch {} }
+function flash(btn, t) { const o = btn.textContent; btn.textContent = t; setTimeout(() => { btn.textContent = o; }, 2200); }
+$('#share').onclick = (e) => share(location.href.split('#')[0], e.currentTarget);
+$('#shShare').onclick = (e) => share(location.href, e.currentTarget);
+
+/* ===== Жизненный цикл экрана: enter / active / exit ===== */
+let timers = [], audio = null;
+const later = (fn, ms) => { const t = setTimeout(fn, RM ? Math.min(ms, 40) : ms); timers.push(t); return t; };
+const wait = (ms) => new Promise((r) => later(r, ms));
+let gen = 0;
+function stopScreen() {
+  gen++; timers.forEach(clearTimeout); timers = [];
+  $$('video', track).forEach((v) => { v.pause(); v.muted = true; });
+  $$('[data-vsound]', track).forEach((b) => { b.setAttribute('aria-pressed', 'false'); b.textContent = '🔈'; });
+  if (audio) { audio.ontimeupdate = audio.onended = null; audio.pause(); audio = null; }
+  [['#kGreet', '▶ Послушать пример'], ['#lVoice', '🔈 Послушать']].forEach(([id, t]) => { const b = $(id); if (b && b.getAttribute('aria-pressed') === 'true') { b.textContent = t; b.setAttribute('aria-pressed', 'false'); } });
+  $$('.slide.on', track).forEach((s) => s.classList.remove('on'));
+}
+function startScreen(i) {
+  const s = track.children[i]; if (!s) return;
+  requestAnimationFrame(() => s.classList.add('on'));
+  const v = $('[data-film] video', s); if (v) filmPlay(v);
+  const id = SECTIONS[cur][i].id;
+  if (id === 'wa') waEnter(); if (id === 'tg') tgEnter(); if (id === 'lscene') learnEnter(); if (id === 'lmini') miniEnter('site');
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) { decos.forEach((v) => v.pause()); activeDeco = null; $$('video', track).forEach((v) => v.pause()); if (audio) audio.pause(); } else { pickDeco(); const s = track.children[shown]; const v = s && $('[data-film] video', s); if (v && !sheet.hidden) filmPlay(v); } });
+
+/* видео экрана: постер сразу, видео по активности; звук только по жесту */
+function filmPlay(v) {
+  if (LITE) return;
+  if (!v.getAttribute('src')) v.src = v.dataset.src;
+  v.play().then(() => v.classList.add('live')).catch(() => {});
+  const subs = v.parentElement.querySelector('.subs');
+  if (subs && !v._subs) { v._subs = 1; v.addEventListener('timeupdate', () => { const c = (SUBS[v.dataset.src] || []).find((q) => v.currentTime >= q[0] && v.currentTime < q[1]); subs.textContent = !v.muted && c ? c[2] : ''; }); }
+}
+track.addEventListener('click', (e) => {
+  const f = e.target.closest('[data-film]'); if (!f) return; const v = $('video', f);
+  if (e.target.closest('[data-vplay]')) { const b = e.target.closest('[data-vplay]'); if (v.paused) { filmPlay(v); b.textContent = '❚❚'; b.setAttribute('aria-label', 'Пауза'); } else { v.pause(); b.textContent = '▶'; b.setAttribute('aria-label', 'Смотреть'); } }
+  if (e.target.closest('[data-vsound]')) { const b = e.target.closest('[data-vsound]'); const on = v.muted; v.muted = !on; if (on) { v.currentTime = 0; filmPlay(v); } b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '🔊' : '🔈'; b.setAttribute('aria-label', on ? 'Выключить звук' : 'Включить звук'); }
+  if (e.target.closest('[data-vfull]')) { const el = v; (el.requestFullscreen || el.webkitEnterFullscreen || (() => {})).call(el); }
+});
+const SUBS = {
+  'media/v21/s04-book.mp4': [[0.8, 3.1, 'Жила-была волшебная книга.'], [3.1, 6.6, 'Каждый вечер она ждала, когда кто-нибудь назовёт имя.'], [6.6, 14, 'Сегодня это имя — Алия.']],
+  'media/v21/s02-luna.mp4': [[1.0, 2.95, 'Луна отвечает вашим клиентам,'], [2.95, 6.4, 'принимает заявки и передаёт разговор человеку.']],
+  'media/v21/f-photo.mp4': [[1.4, 5.3, 'Обычная фотография оживает и превращается в рекламный ролик.']]
+};
+
+/* ===== WhatsApp-сцена: машина состояний ===== */
+const LUNA = {
+  price: { q: 'Сколько стоит ИИ-администратор?', a: ['Тариф «Стандарт» — 17 900 ₸ в месяц.', 'Первые 72 часа бесплатно после запуска, без обязательства покупать. Отвечаю клиентам, принимаю заявки, понимаю голосовые и говорю по-казахски.'], lead: ['Заявка · ИИ-администратор', 'Тариф «Стандарт», 17 900 ₸/мес<br>Источник: WhatsApp<br><i>Демо: заявка не отправлена</i>'] },
+  learn: { q: 'Хочу записаться на курс по ИИ', a: ['Очный курс в Алматы: 3 недели, 9 занятий по 90 минут, группа 3–5 человек.', 'Первое занятие бесплатно и без предоплаты. Как вас зовут?'], name: 'Алия', a2: 'Спасибо, Алия! Записала вас на первое бесплатное занятие — преподаватель свяжется и уточнит время.', lead: ['Заявка · курс ИИ', 'Имя: Алия (пример)<br>Первое бесплатное занятие<br><i>Демо: заявка не отправлена</i>'] },
+  human: { q: 'Можно поговорить с человеком?', a: ['Конечно. Передаю разговор сотруднику — он получит уведомление в Telegram и продолжит здесь же.'], lead: ['Передача человеку', 'Сотрудник получает уведомление в Telegram<br><i>Демо: уведомление не отправлено</i>'] }
+};
+const now = () => new Date().toTimeString().slice(0, 5);
+function bubble(box, t, cls) { const m = document.createElement('div'); m.className = 'm ' + cls; m.innerHTML = `<span class="tx">${esc(t)}</span><time>${now()}</time>`; box.appendChild(m); box.scrollTo({ top: box.scrollHeight, behavior: RM ? 'auto' : 'smooth' }); return m; }
+function typingBubble(box) { const m = document.createElement('div'); m.className = 'm in typing'; m.innerHTML = '<i></i><i></i><i></i>'; box.appendChild(m); box.scrollTop = box.scrollHeight; return m; }
+async function fingerTo(fg, el, tap = true) { const p = fg.parentElement.getBoundingClientRect(), r = el.getBoundingClientRect(); fg.style.left = (r.left - p.left + r.width / 2) + 'px'; fg.style.top = (r.top - p.top + r.height / 2) + 'px'; fg.classList.add('on'); await wait(720); if (tap) { fg.classList.add('tap'); await wait(170); fg.classList.remove('tap'); } }
+let waBusy = false;
+async function waRun(key, scripted) {
+  const g = gen, box = $('#msgs'), st = $('#waState'), inp = $('#waIn'), fg = $('#finger'), lead = $('#lead'), L = LUNA[key];
+  if (!box || waBusy) return; waBusy = true; $$('#quick button').forEach((b) => b.disabled = true); lead.classList.remove('on');
+  const alive = () => g === gen;
+  try {
+    // IDLE → typingUser: касание поля, посимвольный набор
+    if (scripted && !RM) { await fingerTo(fg, inp); if (!alive()) return; st.textContent = 'в сети'; for (const ch of L.q) { inp.value += ch; await wait(38); if (!alive()) return; } await fingerTo(fg, $('#waForm button')); fg.classList.remove('on'); }
+    // sending
+    inp.value = ''; const out = bubble(box, L.q, 'out'); await wait(600); if (!alive()) return; out.classList.add('read');
+    for (const part of L.a) { // typingAssistant → streaming/reveal
+      st.textContent = 'печатает…'; const t = typingBubble(box); await wait(900 + part.length * 8); if (!alive()) return; t.remove(); st.textContent = 'в сети';
+      const m = bubble(box, '', 'in'); const words = part.split(' '); m.firstChild.textContent = '';
+      for (let k = 0; k < words.length; k++) { m.firstChild.textContent += (k ? ' ' : '') + words[k]; box.scrollTop = box.scrollHeight; await wait(45); if (!alive()) return; }
+      await wait(350);
+    }
+    if (L.name) { if (scripted && !RM) { await fingerTo(fg, inp); for (const ch of L.name) { inp.value += ch; await wait(60); if (!alive()) return; } fg.classList.remove('on'); } inp.value = ''; const o2 = bubble(box, L.name, 'out'); await wait(500); o2.classList.add('read'); st.textContent = 'печатает…'; const t2 = typingBubble(box); await wait(1100); if (!alive()) return; t2.remove(); st.textContent = 'в сети'; bubble(box, L.a2, 'in'); }
+    // result: карточка заявки сбоку
+    await wait(400); if (!alive()) return; lead.innerHTML = `<b>${L.lead[0]}</b><div>${L.lead[1]}</div>`; lead.classList.add('on'); if (matchMedia('(max-width:899px)').matches) later(() => lead.classList.remove('on'), 4200);
+  } finally { if (alive()) { waBusy = false; $$('#quick button').forEach((b) => b.disabled = false); } else waBusy = false; }
+}
+function waReset() { const box = $('#msgs'); if (!box) return; box.innerHTML = ''; $('#lead').classList.remove('on'); bubble(box, 'Здравствуйте! Я Луна, ИИ-администратор «ИИ на практике». Чем помочь?', 'in'); }
+function waEnter() { waBusy = false; waReset(); later(() => waRun('price', true), 900); }
+function waFree(t) {
+  const s = t.toLowerCase();
+  const key = /цен|стоим|сколько|тариф|прайс|₸/.test(s) ? 'price' : /курс|учи|обуч|занят|запис/.test(s) ? 'learn' : /человек|менеджер|оператор|сотрудник|позов/.test(s) ? 'human' : null;
+  if (key) { const L = { ...LUNA[key], q: t }; return waRun2(L); }
+  const box = $('#msgs'); bubble(box, t, 'out read'); const g = gen; later(() => { if (g !== gen) return; bubble(box, 'На этот вопрос в демо нет готового ответа, и я не буду его выдумывать. В этом примере я отвечаю про стоимость, обучение и связь с человеком. Настоящая Луна обучается на ваших товарах и услугах и отвечает на любые вопросы о них.', 'in'); }, 900);
+}
+function waRun2(L) { LUNA._tmp = L; return waRun('_tmp', false); }
+track.addEventListener('submit', (e) => { if (e.target.id !== 'waForm') return; e.preventDefault(); const v = $('#waIn').value.trim(); if (!v || waBusy) return; $('#waIn').value = ''; waFree(v); });
+track.addEventListener('click', (e) => {
+  const q = e.target.closest('#quick [data-q]'); if (!q || q.disabled) return;
+  if (q.dataset.q === 'replay') { stopScreen(); shown = -1; mark(idxNow()); return; }
+  waRun(q.dataset.q, false);
+});
+
+/* ===== Telegram-мир ===== */
+const TGP = [['m01', 'Водолазка «Бордо»', '12 900 ₸'], ['m04', 'Свитер «Косы»', '21 900 ₸'], ['m05', 'Топ «Сатин»', '9 900 ₸']];
+let tgCart = 0;
+function tgKb(btns) { const kb = $('#tgQuick'); kb.innerHTML = btns.map(([t, a]) => `<button type="button" data-tg="${a}">${t}</button>`).join(''); }
+async function tgBot(text, kb, extra) { const g = gen, box = $('#tgMsgs'); const t = typingBubble(box); await wait(650); if (g !== gen) return; t.remove(); const m = bubble(box, text, 'in'); if (extra) m.insertAdjacentHTML('beforeend', extra); box.scrollTop = box.scrollHeight; if (kb) tgKb(kb); }
+const TG = {
+  start: () => tgBot('Здравствуйте! Это бот магазина LIZZA. Что сделаем?', [['🛍 Каталог', 'cat'], ['📅 Примерка', 'book']]),
+  cat: () => tgBot('Новинки недели:', [['В корзину: Водолазка', 'add'], ['📅 Примерка', 'book']], `<div class="cards">${TGP.map(([i, n, p]) => `<div class="pc"><img src="demos/lizza/img/${i}-1.jpg" alt="${n}" loading="lazy"><div><b>${n}</b>${p}</div></div>`).join('')}</div>`),
+  add: () => { tgCart++; return tgBot(`Добавлено: Водолазка «Бордо», размер S.\nВ корзине: ${tgCart} · ${(12900 * tgCart).toLocaleString('ru-RU')} ₸`, [['Оформить заказ', 'pay'], ['🛍 Каталог', 'cat']]); },
+  pay: () => tgBot('Демо: заказ не создан, деньги не списаны. В настоящем боте здесь — доставка и оплата.', [['🛍 Каталог', 'cat'], ['📅 Примерка', 'book']]),
+  book: () => tgBot('Выберите день примерки:', [['Сегодня', 'day'], ['Завтра', 'day']]),
+  day: () => tgBot('Свободное время:', [['12:00', 'time'], ['16:00', 'time']]),
+  time: () => tgBot('Готово! Это демо: запись не создана, уведомления не отправлены.', [['Отменить запись', 'cancel'], ['🛍 Каталог', 'cat']]),
+  cancel: () => tgBot('Запись отменена (демо). Ждём вас!', [['🛍 Каталог', 'cat'], ['📅 Примерка', 'book']])
+};
+const TGL = { cat: '🛍 Каталог', add: 'В корзину', pay: 'Оформить заказ', book: '📅 Примерка', day: 'Завтра', time: '16:00', cancel: 'Отменить запись' };
+async function tgDo(a, label) { $$('#tgQuick button').forEach((b) => b.disabled = true); bubble($('#tgMsgs'), label, 'out read'); await TG[a](); }
+async function tgEnter() {
+  const g = gen, box = $('#tgMsgs'); if (!box) return; box.innerHTML = ''; tgCart = 0; bubble(box, '/start', 'out read'); await TG.start(); if (g !== gen || RM) return;
+  for (const a of ['cat', 'add']) { await wait(900); if (g !== gen) return; const b = $(`#tgQuick [data-tg="${a}"]`); if (!b) return; await fingerTo($('#tgFinger'), b); if (g !== gen) return; $('#tgFinger').classList.remove('on'); await tgDo(a, b.textContent); }
+}
+track.addEventListener('click', (e) => { const b = e.target.closest('#tgQuick [data-tg]'); if (b && !b.disabled) tgDo(b.dataset.tg, b.textContent); if (e.target.closest('#tgReplay')) { gen++; timers.forEach(clearTimeout); tgEnter(); } });
+
+/* ===== Дети: поздравление с именем (голос CALM-1, субтитры) ===== */
+track.addEventListener('click', (e) => {
+  const b = e.target.closest('#kGreet'); if (!b) return;
+  if (audio && !audio.paused) { audio.pause(); b.textContent = '▶ Послушать пример'; b.setAttribute('aria-pressed', 'false'); return; }
+  audio = new Audio('media/v21/k-greet.m4a'); const sub = $('#kSub');
+  const Q = SUBS['media/v21/s04-book.mp4'];
+  const a = audio; a.ontimeupdate = () => { const c = Q.find((q) => a.currentTime >= q[0] && a.currentTime < q[1]); sub.textContent = c ? c[2] : ''; };
+  audio.onended = () => { b.textContent = '▶ Послушать пример'; b.setAttribute('aria-pressed', 'false'); sub.textContent = 'Сегодня это имя — Алия.'; };
+  audio.play().catch(() => { sub.textContent = 'Сегодня это имя — Алия.'; }); b.textContent = '❚❚ Пауза'; b.setAttribute('aria-pressed', 'true');
+});
+
+/* ===== Обучение: процесс-фильм и мини-истории ===== */
+async function learnEnter() {
+  const g = gen, st = $$('#lstory [data-s]'); st.forEach((x) => x.classList.toggle('on', RM)); if (RM) return;
+  for (const x of st) { await wait(900); if (g !== gen) return; x.classList.add('on'); }
+}
+track.addEventListener('click', (e) => {
+  if (e.target.closest('#lReplay')) { gen++; timers.forEach(clearTimeout); learnEnter(); }
+  const v = e.target.closest('#lVoice'); if (v) { if (audio && !audio.paused) { audio.pause(); v.textContent = '🔈 Послушать'; v.setAttribute('aria-pressed', 'false'); return; } audio = new Audio('media/v21/learn-voice.m4a'); audio.play().catch(() => {}); audio.onended = () => { v.textContent = '🔈 Послушать'; v.setAttribute('aria-pressed', 'false'); }; v.textContent = '❚❚ Пауза'; v.setAttribute('aria-pressed', 'true'); gen++; timers.forEach(clearTimeout); learnEnter(); }
+  const m = e.target.closest('#seg [data-m]'); if (m) { $$('#seg button').forEach((b) => b.setAttribute('aria-pressed', String(b === m))); gen++; timers.forEach(clearTimeout); miniEnter(m.dataset.m); }
+});
+const MINI = {
+  site: { s: [['Задача', '«Сайт для мастерской: этапы работы и заявка по чертежу»'], ['Первый экран', 'ИИ собирает страницу, вы смотрите её на телефоне'], ['Проверка', 'Просите поправить: крупнее кнопку, короче текст'], ['Готово', 'Сайт с анимацией и формой заявки']], img: 'img/v21/os-card.webp', link: ['demos/os/index.html', 'Открыть пример: ОСЬ'] },
+  shop: { s: [['Задача', '«Магазин наушников: цвета, корзина, оформление»'], ['Карточки', 'Товары, фото и цены появляются в каталоге'], ['Варианты', 'Выбор цвета меняет фото'], ['Корзина', 'Сумма, доставка и тестовое оформление']], img: 'img/v21/tembr-card.webp', link: ['demos/tembr/index.html', 'Открыть пример: ТЕМБР'] },
+  tg: { s: [['Задача', '«Бот для записи на примерку»'], ['Запуск', 'Команда /start и меню кнопок'], ['Сценарий', 'День → время → подтверждение'], ['Отмена', 'Клиент сам переносит или отменяет запись']], img: 'demos/lizza/img/m01-1.jpg', link: ['#bots/3', 'Открыть пример бота'] },
+  ai: { s: [['Задача', '«Помощник, который отвечает клиентам и собирает заявки»'], ['Знания', 'Каталог, цены и правила — в одном файле'], ['Ответ', 'Клиент спрашивает — помощник отвечает по вашим данным'], ['Заявка', 'Карточка заявки уходит сотруднику']], img: 'img/v2/t-bots.webp', link: ['#bots/2', 'Открыть пример диалога'] }
+};
+async function miniEnter(k) {
+  const g = gen, M = MINI[k], box = $('#mini'); if (!box) return;
+  box.innerHTML = M.s.map(([b, t], i) => `<div class="step"><i>${i + 1}</i><div><b>${b}</b><span>${t}</span></div></div>`).join('') + `<div class="result"><img src="${M.img}" alt="" loading="lazy"><div><b>Результат</b><span class="note">${M.s[3][1]}</span></div></div>`;
+  $('#miniLink').innerHTML = `<a class="btn press" href="${M.link[0]}">${M.link[1]} →</a>`;
+  const st = $$('.step,.result', box); if (RM) { st.forEach((x) => x.classList.add('on')); return; }
+  for (const x of st) { await wait(650); if (g !== gen) return; x.classList.add('on'); }
+}
+}
+/* глубокая ссылка — после объявления всего состояния */
+if (location.hash) route(location.hash);
+</script>
+</body>
+</html>
