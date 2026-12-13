@@ -1,76 +1,14 @@
-/* V4 Director's Cut — режиссура миров.
-   Разделы V3 (v3/<мир>.js) остаются источником проверенных сцен; здесь — новый монтаж каждого мира:
-   вход (полный ключевой кадр + одно действие) → 1–2 сильных живых демо → компактный выбор → финал с CTA.
-   Сцены, не прошедшие порог арт-критика (project/v4/qa/CRITIC.md), в монтаж не входят. */
-(() => {
-'use strict';
-const { esc, wa, MSG } = V3;
-Object.assign(MSG, {
-  home: 'Здравствуйте! Хочу обсудить проект с «ИИ на практике».',
-  sites: 'Здравствуйте! Хочу обсудить сайт.', shop: 'Здравствуйте! Хочу обсудить интернет-магазин.',
-  bots: 'Здравствуйте! Интересует ИИ-администратор для моего бизнеса.', tgbot: 'Здравствуйте! Хочу Telegram-бота для магазина или записи.',
-  video: 'Здравствуйте! Хочу обсудить видео.', kids: 'Здравствуйте! Хочу создать сказку или поздравление для ребёнка.',
-  learn: 'Здравствуйте! Хочу записаться на первое занятие.', project: 'Здравствуйте! Хочу обсудить мой проект и обучение.'
-});
-const img = (k) => `<img src="img/v4/w-${k}-1200.webp" srcset="img/v4/w-${k}-640.webp 640w, img/v4/w-${k}-1200.webp 1200w" sizes="(min-width:900px) 55vw, 100vw" alt="" width="1200" height="750" decoding="async">`;
-const go = (i, t, am) => `<button class="btn${am ? ' am' : ''} press" type="button" data-goto="${i}">${t}</button>`;
-const entry = (k, o) => ({ id: 'entry', msg: o.msg || k, html: `<div class="w4"><div class="w4-ph" data-anchor>${img(k)}</div><div class="w4-tx">
+(()=>{"use strict";const{esc,wa,MSG}=V3;Object.assign(MSG,{home:"Здравствуйте! Хочу обсудить проект с «ИИ на практике».",sites:"Здравствуйте! Хочу обсудить сайт.",shop:"Здравствуйте! Хочу обсудить интернет-магазин.",bots:"Здравствуйте! Интересует ИИ-администратор для моего бизнеса.",tgbot:"Здравствуйте! Хочу Telegram-бота для магазина или записи.",video:"Здравствуйте! Хочу обсудить видео.",kids:"Здравствуйте! Хочу создать сказку или поздравление для ребёнка.",learn:"Здравствуйте! Хочу записаться на первое занятие.",project:"Здравствуйте! Хочу обсудить мой проект и обучение."});const img=k=>`<img src="img/v4/w-${k}-1200.webp" srcset="img/v4/w-${k}-640.webp 640w, img/v4/w-${k}-1200.webp 1200w" sizes="(min-width:900px) 55vw, 100vw" alt="" width="1200" height="750" decoding="async">`,go=(i,t,am)=>`<button class="btn${am?" am":""} press" type="button" data-goto="${i}">${t}</button>`,entry=(k,o)=>({id:"entry",msg:o.msg||k,html:`<div class="w4"><div class="w4-ph" data-anchor>${img(k)}</div><div class="w4-tx">
   <span class="kick2 rv" style="--i:0">${o.kick}</span><h3 class="rv" style="--i:1">${o.h}</h3><p class="rv" style="--i:2">${o.p}</p>
-  ${o.more ? `<div class="rv" style="--i:3">${o.more}</div>` : ''}<div class="acts rv" style="--i:4">${o.acts}</div></div></div>` });
-const finale = (o) => ({ id: 'final', msg: o.msg, html: `<div class="w4f"><span class="kick2 rv" style="--i:0">${o.kick}</span>
-  <h3 class="rv" style="--i:1">${o.h}</h3>${o.p ? `<p class="rv" style="--i:2">${o.p}</p>` : ''}<div class="acts rv" style="--i:3">${o.acts}</div>
-  <p class="note rv" style="--i:4">Мы ответим в Instagram: кнопка подготовит текст сообщения — отправляете вы сами.</p></div>` });
-const pick = (items) => `<nav class="w4pick" aria-label="Примеры">${items.map(([i, t, s]) => `<button type="button" class="press" data-goto="${i}"><b>${t}</b><small>${s}</small></button>`).join('')}</nav>`;
-const take = (id, ids) => { const all = V3.get(id).scenes; return ids.map((x) => { const s = all.find((z) => z.id === x); if (!s) throw new Error(id + ': нет сцены ' + x); return s; }); };
-
-const cta = (o) => `<aside class="w4cta"><p class="w4cta-h">${o.h}</p>${o.p ? `<p class="note">${o.p}</p>` : ''}<div class="acts">${o.acts}</div></aside>`;
-const withCta = (sc, o) => ({ ...sc, html: (typeof sc.html === 'function' ? sc.html() : sc.html) + cta(o) });
-const amb = (b) => b.replace('btn ', 'btn am ');
-
-/* Монтаж по рецензии арт-критика (project/v4/qa/CRITIC-1.md): каждый мир открывается сильнейшим живым демо, фото мира — фон всего листа;
-   отдельные экраны-заставки и пустые финальные CTA убраны; клоны и экраны < 80 баллов из витрины исключены (услуги остаются в тексте CTA). */
-
-/* ===== Сайты: магазин в действии; концепты — компактные ссылки на живые демо ===== */
-{ const [LIZZA] = take('sites', ['lizza']);
-  V3.section('sites', { title: 'Сайты и магазины', scenes: [
-    withCta(LIZZA, { h: 'Создадим сайт, который не просто выглядит красиво, а помогает клиенту выбрать и обратиться',
-      p: 'Ещё три живых концепта: <a href="demos/os/index.html">ОСЬ — расчёт заказа</a> · <a href="demos/tau/index.html">ТАУ — бронирование</a> · <a href="demos/luma/index.html">ЛУМА — конфигуратор</a>',
-      acts: amb(wa('sites', 'Обсудить мой сайт')) + wa('shop', 'Обсудить магазин') })
-  ] }); }
-
-/* ===== ИИ-боты: вопрос → уточнение → решение → заявка → человек ===== */
-{ const [B01, B02, TG] = take('bots', ['b01', 'b02', 'tg']);
-  V3.section('bots', { title: 'ИИ-боты', tabs: [['WhatsApp', 0], ['Запись', 1], ['Telegram', 2]], scenes: [
-    B01, B02,
-    withCta(TG, { h: 'ИИ-администратор для вашего бизнеса: отвечает, записывает и передаёт заявку человеку',
-      p: 'Сценарии под ваши услуги: салон, массаж, учебный центр, магазин.', acts: amb(wa('bots', 'Хочу ИИ-администратора')) + wa('tgbot', 'Хочу Telegram-бота') })
-  ] }); }
-
-/* ===== Видео: фильмы этого мира не готовы (ART_PENDING, project/v4/BUDGET.json) — честная услуга без имитации ===== */
-{ const F = [['Рекламный ролик товара', 'Ваш товар в руках, крупные планы, финальный кадр с брендом.', 'Нужно: товар или его фото, логотип'],
-    ['Мультфильм со своими героями', 'Придумаем персонажей и короткую историю: завязка, событие, финал.', 'Нужно: идея или повод'],
-    ['Оживление фото', 'Человек на фото встаёт, делает шаг, взаимодействует — с вашего разрешения.', 'Нужно: фото взрослого с согласием'],
-    ['Фото → короткий фильм', 'Из одного портрета — несколько планов и смена кадров.', 'Нужно: 1–3 фото'],
-    ['Поздравление по имени', 'Оригинальные герои поздравляют по имени: голос, субтитры, подарок.', 'Нужно: имя и повод']];
-  V3.section('video', { title: 'Видео и анимация', scenes: [
-    { id: 'formats', msg: 'video', html: `<div class="w4f"><span class="kick2 rv" style="--i:0">Видео и анимация</span><h3 class="rv" style="--i:1">Кино для вашего товара, бренда и семьи</h3>
-      <p class="rv" style="--i:2">Нейросети по раскадровке, монтаж, звук и субтитры. Готовые примеры этого раздела сейчас в производстве — показываем только готовое, поэтому здесь описание форматов.</p>
-      <ol class="w4list">${F.map(([t, d, n], i) => `<li class="rv" style="--i:${i + 3}"><b>${t}</b><span>${d}</span><small>${n}</small></li>`).join('')}</ol>
-      <div class="acts rv" style="--i:9">${amb(wa('video', 'Обсудить видео'))}</div></div>` }
-  ] }); }
-
-/* ===== Детям: сказка на ночь первой ===== */
-{ const [K03] = take('kids', ['k03']);
-  V3.section('kids', { title: 'Детям', scenes: [
-    withCta(K03, { h: 'Сказка, где главный герой — ваш ребёнок', p: 'Также: поздравление по имени и приглашение на праздник. Голоса — синтетические взрослые; данные ребёнка не публикуются.',
-      acts: amb(wa('kids', 'Создать сказку для моего ребёнка')) })
-  ] }); }
-
-/* ===== Обучение: учебный сценарий (идея → продукт) и курс ===== */
-{ const [L1, COURSE] = take('learn', ['site', 'course']);
-  V3.section('learn', { title: 'Обучение', tabs: [['Попробовать', 0], ['Курс', 1]], scenes: [
-    L1,
-    withCta(COURSE, { h: 'Ваша идея становится продуктом', p: 'Для предпринимателей, начинающих и тех, у кого уже есть проект.',
-      acts: amb(wa('learn', 'Записаться на первое занятие')) + wa('project', 'Обсудить мой проект') })
-  ] }); }
-})();
+  ${o.more?`<div class="rv" style="--i:3">${o.more}</div>`:""}<div class="acts rv" style="--i:4">${o.acts}</div></div></div>`}),finale=o=>({id:"final",msg:o.msg,html:`<div class="w4f"><span class="kick2 rv" style="--i:0">${o.kick}</span>
+  <h3 class="rv" style="--i:1">${o.h}</h3>${o.p?`<p class="rv" style="--i:2">${o.p}</p>`:""}<div class="acts rv" style="--i:3">${o.acts}</div>
+  <p class="note rv" style="--i:4">Мы ответим в Instagram: кнопка подготовит текст сообщения — отправляете вы сами.</p></div>`}),pick=items=>`<nav class="w4pick" aria-label="Примеры">${items.map(([i,t,s])=>`<button type="button" class="press" data-goto="${i}"><b>${t}</b><small>${s}</small></button>`).join("")}</nav>`,take=(id,ids)=>{const all=V3.get(id).scenes;return ids.map(x=>{const s=all.find(z=>z.id===x);if(!s)throw new Error(id+": нет сцены "+x);return s})},cta=o=>`<aside class="w4cta"><p class="w4cta-h">${o.h}</p>${o.p?`<p class="note">${o.p}</p>`:""}<div class="acts">${o.acts}</div></aside>`,withCta=(sc,o)=>({...sc,html:(typeof sc.html=="function"?sc.html():sc.html)+cta(o)}),amb=b=>b.replace("btn ","btn am ");{const[LIZZA]=take("sites",["lizza"]);V3.section("sites",{title:"Сайты и магазины",scenes:[withCta(LIZZA,{h:"Создадим сайт, который не просто выглядит красиво, а помогает клиенту выбрать и обратиться",p:'Ещё три живых концепта: <a href="demos/os/index.html">ОСЬ — расчёт заказа</a> · <a href="demos/tau/index.html">ТАУ — бронирование</a> · <a href="demos/luma/index.html">ЛУМА — конфигуратор</a>',acts:amb(wa("sites","Обсудить мой сайт"))+wa("shop","Обсудить магазин")})]})}{const[B01,B02,TG]=take("bots",["b01","b02","tg"]);V3.section("bots",{title:"ИИ-боты",tabs:[["WhatsApp",0],["Запись",1],["Telegram",2]],scenes:[B01,B02,withCta(TG,{h:"ИИ-администратор для вашего бизнеса: отвечает, записывает и передаёт заявку человеку",p:"Сценарии под ваши услуги: салон, массаж, учебный центр, магазин.",acts:amb(wa("bots","Хочу ИИ-администратора"))+wa("tgbot","Хочу Telegram-бота")})]})}{const R=[["ad","Реклама","media/v4/vr-ad.mp4","img/v4/vr-ad.webp","Концепт-бренд «НОРТА»: металл, свет, горячий чай и финальный кадр с логотипом.","Концепт-бренд · 3D"],["greet","Праздник","media/v3/kids-greet.mp4","img/v4/vr-greet.webp","Совёнок поздравляет: конфетти, шар с буквой имени, подарок.","Наш герой · 3D"],["toon","Мультфильм","media/v3/kids-rocket.mp4","img/v3/kids-rocket.webp","Ракета стартует к Сатурну — короткая история со своим героем.","Наш мультфильм · 3D"]],FM=[["Оживление фото","Фото начинает двигаться"],["Фильм из 1–3 фото","Короткая история по вашим кадрам"],["Ролик для соцсетей","Вертикальный формат под бренд"]];V3.section("video",{title:"Видео и анимация",scenes:[{id:"reel",msg:"video",manualFilm:!0,html:`<div class="vr4">
+      <div class="vr4-tx"><span class="kick2">Видео и анимация · наши работы</span><h3>Кино для вашего товара, бренда и семьи</h3></div>
+      <canvas class="vr4-amb" width="24" height="32" aria-hidden="true"></canvas><div class="vr4-stage"><video class="vr4-v" muted playsinline loop preload="metadata" poster="${R[0][3]}" src="${R[0][2]}" aria-label="${R[0][1]} — пример ролика"></video>
+        <span class="vr4-tag">${R[0][5]}</span><span class="vr4-pp" aria-hidden="true"></span><div class="vr4-bar"><i></i></div>
+        <p class="vr4-cap"><b>${R[0][1]}</b></p></div><p class="vr4-desc" aria-live="polite">${R[0][4]}</p>
+      <div class="vr4-tabs" role="tablist" aria-label="Примеры роликов">${R.map((r,i)=>`<button type="button" role="tab" class="press" aria-selected="${!i}" data-r="${i}"><img src="${r[3]}" alt="" width="72" height="96" loading="lazy"><span>${r[1]}</span></button>`).join("")}</div>
+      <div class="vr4-side"><p class="vr4-get"><b>Что вы получаете:</b> готовый ролик — сценарий, анимация, монтаж и звук под ваш товар, бренд или праздник.</p>
+        <ul class="vr4-fmt" aria-label="Ещё делаем">${FM.map(f=>`<li><b>${f[0]}</b><span>${f[1]}</span></li>`).join("")}</ul>
+        
+        <div class="acts">${amb(wa("video","Обсудить видео"))}</div></div></div>`,enter(ctx){const el=ctx.el,v=el.querySelector(".vr4-v"),cap=el.querySelector(".vr4-cap"),bar=el.querySelector(".vr4-bar i"),tabs=[...el.querySelectorAll("[data-r]")];let k=0,user=!1;ctx.track(v);const show=(i,auto)=>{k=i;const r=R[i];tabs.forEach((t,j)=>t.setAttribute("aria-selected",String(j===i))),el.querySelector(".vr4-stage").classList.remove("in"),v.offsetWidth,v.poster=r[3],v.src=r[2],v.setAttribute("aria-label",r[1]+" — пример ролика"),v.loop=!auto,cap.innerHTML=`<b>${r[1]}</b>`,el.querySelector(".vr4-desc").textContent=r[4],el.querySelector(".vr4-tag").textContent=r[5],el.querySelector(".vr4-stage").classList.add("in");const st=el.querySelector(".vr4-stage");if(st.classList.remove("quiet"),clearTimeout(qt),qt=ctx.later(()=>st.classList.add("quiet"),2600),i===0)try{v.currentTime=.8}catch{}!V3.LITE&&!V3.RM&&v.play().catch(()=>{})};let qt=0;const amb2=el.querySelector(".vr4-amb"),ac=amb2.getContext("2d"),glow=()=>{if(ctx.alive()){if(!v.paused&&v.readyState>=2)try{ac.drawImage(v,0,0,24,32)}catch{}ctx.later(glow,160)}};ctx.on(v,"loadeddata",()=>{try{ac.drawImage(v,0,0,24,32)}catch{}}),ctx.on(v,"play",()=>el.querySelector(".vr4-stage").classList.remove("paused")),ctx.on(v,"pause",()=>el.querySelector(".vr4-stage").classList.add("paused")),!V3.LITE&&!V3.RM&&glow(),ctx.on(v,"timeupdate",()=>{v.duration&&(bar.style.transform=`scaleX(${(v.currentTime/v.duration).toFixed(3)})`)}),ctx.on(v,"ended",()=>{user||show((k+1)%R.length,!0)}),tabs.forEach((t,i)=>ctx.on(t,"click",()=>{user=!0,show(i,!1)})),ctx.on(v,"click",()=>{user=!0,v.paused?v.play().catch(()=>{}):v.pause()}),show(0,!0)},exit(ctx){const v=ctx.el.querySelector(".vr4-v");try{v.pause()}catch{}}}]})}{const[K03]=take("kids",["k03"]);V3.section("kids",{title:"Детям",scenes:[withCta(K03,{h:"Создадим такую сказку для вашего ребёнка",p:"А ещё — поздравление по имени и приглашение на праздник. Голоса синтетические взрослые; данные ребёнка не публикуются.",acts:wa("kids","Создать сказку для моего ребёнка")})]})}{const[L1,COURSE]=take("learn",["site","course"]);V3.section("learn",{title:"Обучение",tabs:[["Попробовать",0],["Курс",1]],scenes:[L1,withCta(COURSE,{h:"Есть свой проект, а не курс?",acts:wa("project","Обсудить мой проект")})]})}})();

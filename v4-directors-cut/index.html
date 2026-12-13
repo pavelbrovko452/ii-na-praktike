@@ -253,36 +253,36 @@ dialog textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid v
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001ms!important;scroll-behavior:auto!important}.rv,.film{opacity:1!important;transform:none!important}.ln>span{transform:none!important}.plx,.ptx{transform:none!important;opacity:1!important}.step{opacity:1!important;transform:none!important}.result{opacity:1;transform:none}}
 </style>
-<link rel="stylesheet" href="v3/sites.css">
-<link rel="stylesheet" href="v3/bots.css">
-<link rel="stylesheet" href="v3/video.css">
-<link rel="stylesheet" href="v3/kids.css">
-<link rel="stylesheet" href="v3/learn.css">
 <link rel="stylesheet" href="v4/v4.css">
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <a class="brand" href="./"><span class="lg-ii">ИИ</span><span class="lg-r">на практике</span><span class="sr"> — на главную</span></a>
-    <button class="ibtn" id="share" type="button">Поделиться</button>
+    <button class="ibtn press" id="share" type="button" aria-label="Поделиться" title="Поделиться">⤴</button><button class="btn press top-cta" type="button" data-wa="home">Обсудить</button>
   </header>
 
   <main id="home">
     <section class="h4" aria-labelledby="h1">
       <div class="h4-ph" aria-hidden="true">
         <picture><source media="(min-width:600px)" srcset="img/v4/h00-832.webp"><img src="img/v4/h00-720.webp" alt="" width="720" height="1052" fetchpriority="high"></picture>
+        <picture class="scr"><source media="(min-width:600px)" srcset="img/v4/h00-scr-832.webp"><img src="img/v4/h00-scr-720.webp" alt="" width="720" height="1052" decoding="async"></picture>
         <span class="glow"></span>
         <svg class="thread" viewBox="0 0 832 1216" preserveAspectRatio="xMidYMid slice" focusable="false">
           <path class="ln-main" pathLength="1" d="M330 668 C 420 600, 640 600, 700 520 C 740 460, 690 430, 600 430 L 120 430"/>
+          <path class="ln-b b1" pathLength="1" d="M300 640 C 240 612, 160 620, 148 562"/>
+          <path class="ln-b b2" pathLength="1" d="M430 612 C 426 560, 418 520, 416 468"/>
+          <path class="ln-pulse" pathLength="1" d="M330 668 C 420 600, 640 600, 700 520 C 740 460, 690 430, 600 430 L 120 430"/>
         </svg>
-        <div class="frag f1"><img src="img/v4/f-shop.webp" alt="" width="240" height="240"><span>Водолазка «Бордо»<br><b>12 900 ₸</b> · в корзине</span></div>
-        <div class="frag f2"><b style="display:block;color:var(--cy);font-size:10.5px;letter-spacing:.06em">САЛОН «ПИОН» · ДЕМО</b>Готово! Вы записаны на четверг, 15:00.<i>14:07 ✓✓</i></div>
+        <div class="frag f1"><img src="img/v4/f-shop.webp" alt="" width="240" height="240"><span><i class="dm">Демо</i><br>Водолазка «Бордо»<br><b>12 900 ₸</b></span></div>
+        <div class="frag f2"><b style="display:block;color:var(--cy);font-size:12px;letter-spacing:.06em">САЛОН «ПИОН» · ДЕМО</b>Готово! Вы записаны на четверг, 15:00.<i>14:07 ✓✓</i></div>
         <div class="frag f3"><img src="img/v4/f-tale.webp" alt="" width="200" height="250"><span>▶ Сказка на ночь</span></div>
       </div>
       <div class="h4-copy">
         <p class="h4-kick rv2" style="--i:0">Студия цифровых продуктов · Алматы</p>
         <h1 id="h1" class="rv2" style="--i:1">Превращаем идеи<br> в&nbsp;цифровые продукты<br> и&nbsp;кино</h1>
-        <p class="h4-sub rv2" style="--i:2">Сайты, ИИ-боты, видео, персональные истории и обучение.</p>
+        <p class="h4-sub rv2" style="--i:2">Сайты и&nbsp;боты, которые работают на&nbsp;ваш бизнес, и&nbsp;кино для вашего товара. Каждый пример ниже можно потрогать.</p>
+        <nav class="h4-chips rv2" style="--i:2.5" aria-label="Что мы делаем"><a href="#sites">Сайты и магазины</a><a href="#bots">ИИ-боты</a><a href="#video">Видео</a><a href="#kids">Сказки детям</a><a href="#learn">Обучение ИИ</a></nav>
         <div class="h4-acts rv2" style="--i:3"><a class="btn am press" href="#worlds" data-scroll="worlds">Посмотреть, что мы создаём <span aria-hidden="true">↓</span></a><button class="btn press" type="button" data-wa="home">Обсудить проект</button></div>
       </div>
     </section>
@@ -292,15 +292,25 @@ dialog textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid v
     <nav class="dirs worlds" aria-label="Направления" id="dirs">
       <a class="dir press" id="sites" href="#sites" data-open="sites" style="--i:0"><span class="tm"><span class="ins"><img src="img/v4/i-sites.webp" alt="" width="360" height="400" loading="lazy" decoding="async"></span><img src="img/v4/w-sites-640.webp" srcset="img/v4/w-sites-640.webp 640w, img/v4/w-sites-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" alt="" width="640" height="400" loading="lazy" decoding="async"></span><span class="tx"><em>01 · Сайты</em><b>Сайты и магазины</b><small>Сайт, который помогает клиенту выбрать и обратиться</small></span><i aria-hidden="true">→</i></a>
       <a class="dir press" id="bots" href="#bots" data-open="bots" style="--i:1"><span class="tm"><span class="ins"><img src="img/v4/i-bots.webp" alt="" width="360" height="400" loading="lazy" decoding="async"></span><img src="img/v4/w-bots-640.webp" srcset="img/v4/w-bots-640.webp 640w, img/v4/w-bots-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" alt="" width="640" height="400" loading="lazy" decoding="async"></span><span class="tx"><em>02 · Боты</em><b>ИИ-боты</b><small>ИИ-администратор отвечает, записывает и передаёт заявку</small></span><i aria-hidden="true">→</i></a>
-      <a class="dir press" id="video" href="#video" data-open="video" style="--i:2"><span class="tm"><img src="img/v4/w-video-640.webp" srcset="img/v4/w-video-640.webp 640w, img/v4/w-video-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" alt="" width="640" height="400" loading="lazy" decoding="async"></span><span class="tx"><em>03 · Кино</em><b>Видео и анимация</b><small>Реклама, мультфильм, оживление фото</small></span><i aria-hidden="true">→</i></a>
+      <a class="dir press" id="video" href="#video" data-open="video" style="--i:2"><span class="tm"><span class="ins vid"><img src="img/v4/vr-ad.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><b aria-hidden="true">▶</b></span><img src="img/v4/w-video-640.webp" srcset="img/v4/w-video-640.webp 640w, img/v4/w-video-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" alt="" width="640" height="400" loading="lazy" decoding="async"></span><span class="tx"><em>03 · Кино</em><b>Видео и анимация</b><small>Реклама, мультфильм, оживление фото</small></span><i aria-hidden="true">→</i></a>
       <a class="dir press" id="kids" href="#kids" data-open="kids" style="--i:3"><span class="tm"><span class="ins"><img src="img/v4/i-kids.webp" alt="" width="360" height="400" loading="lazy" decoding="async"></span><img src="img/v4/w-kids-640.webp" srcset="img/v4/w-kids-640.webp 640w, img/v4/w-kids-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" alt="" width="640" height="400" loading="lazy" decoding="async"></span><span class="tx"><em>04 · Детям</em><b>Детям</b><small>Персональная сказка и поздравление по имени</small></span><i aria-hidden="true">→</i></a>
       <a class="dir press" id="learn" href="#learn" data-open="learn" style="--i:4"><span class="tm"><img src="img/v4/w-learn-640.webp" srcset="img/v4/w-learn-640.webp 640w, img/v4/w-learn-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" alt="" width="640" height="400" loading="lazy" decoding="async"></span><span class="tx"><em>05 · Обучение</em><b>Обучение</b><small>Научим превращать свою идею в работающий продукт</small></span><i aria-hidden="true">→</i></a>
     </nav>
+    <section class="how" aria-labelledby="howH">
+      <h2 class="w4h" id="howH">Как мы работаем</h2>
+      <ol class="how-l">
+        <li style="--i:0"><span class="how-n" aria-hidden="true">1</span><img class="how-th" src="img/v4/i-bots.webp" alt="" width="120" height="90" loading="lazy" decoding="async"><b>Разговор</b><small>Разбираемся, что нужно вам и вашим клиентам, и выбираем формат.</small><em class="how-out">Итог: понятная задача и формат</em></li>
+        <li style="--i:1"><span class="how-n" aria-hidden="true">2</span><img class="how-th" src="img/v4/i-sites.webp" alt="" width="120" height="90" loading="lazy" decoding="async"><b>Черновик</b><small>Показываем первый вариант, который можно посмотреть и потрогать.</small><em class="how-out">Итог: прототип, который видно и можно нажать</em></li>
+        <li style="--i:2"><span class="how-n" aria-hidden="true">3</span><img class="how-th" src="img/v4/vr-ad.webp" alt="" width="120" height="90" loading="lazy" decoding="async"><b>Производство</b><small>Делаем сайт, бота, видео или историю и сверяемся с вами по ходу.</small><em class="how-out">Итог: готовый сайт, бот, ролик или сказка</em></li>
+        <li style="--i:3"><span class="how-n" aria-hidden="true">4</span><img class="how-th" src="img/v4/f-shop.webp" alt="" width="120" height="90" loading="lazy" decoding="async"><b>Запуск</b><small>Передаём готовый результат и показываем, как им пользоваться.</small><em class="how-out">Итог: продукт работает, вы им управляете</em></li>
+      </ol>
+      <div class="how-cta"><img class="how-vis" src="img/v4/h00-720.webp" alt="" width="720" height="1052" loading="lazy" decoding="async" aria-hidden="true"><p class="how-big">Расскажите идею —<br> покажем, как она может выглядеть.</p><div class="how-cta-a"><button class="btn am press" type="button" data-wa="home">Обсудить проект</button><span class="note">Напишите нам — разберёмся в задаче и предложим формат.</span></div></div>
+    </section>
     <noscript><p class="note">Живые примеры: <a href="demos/os/index.html">ОСЬ</a> · <a href="demos/tau/index.html">ТАУ</a> · <a href="demos/luma/index.html">ЛУМА</a> · <a href="demos/lizza/index.html">LIZZA</a> · <a href="https://www.instagram.com/pavelbrovko452/">Instagram</a></p></noscript>
   </main>
   <footer class="contact" id="contact">
     <div><b style="color:var(--wh)">«ИИ на практике»</b> · Алматы, Казахстан<br>Превращаем идеи в цифровые продукты и кино.</div>
-    <div class="acts"><button class="btn am press" type="button" data-wa="home">Обсудить проект</button><a class="btn press" id="igLink" href="https://www.instagram.com/pavelbrovko452/" target="_blank" rel="noopener">Instagram</a></div>
+    <div class="acts"><button class="btn press" type="button" data-wa="home">Написать нам</button><a class="btn press" id="igLink" href="https://www.instagram.com/pavelbrovko452/" target="_blank" rel="noopener">Instagram</a></div>
   </footer>
 </div>
 
@@ -322,21 +332,17 @@ dialog textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid v
 </section>
 
 <dialog id="waDlg" aria-labelledby="waH"><div class="d">
-  <h3 id="waH" style="margin:0">Связаться с «ИИ на практике»</h3>
-  <p class="note" id="waNote">Напишите нам в Instagram — ответим там. Скопируйте готовый текст и отправьте его в Direct; сами по себе сообщения не отправляются.</p>
-  <label for="waText"><b>Готовый текст сообщения</b></label>
-  <textarea id="waText"></textarea>
-  <div class="acts" id="waActs"><button class="btn am press" type="button" id="waCopy">Скопировать текст</button><a class="btn press" href="https://www.instagram.com/pavelbrovko452/" target="_blank" rel="noopener">Открыть Instagram</a><button class="btn press" type="button" data-close>Закрыть</button></div>
+  <div class="wd-top"><span class="wd-av" aria-hidden="true">ИИ</span><div><h3 id="waH">Обсудим <span id="waTopic">ваш проект</span></h3><p class="wd-sub">Instagram Direct</p></div><button class="wd-x press" type="button" data-close aria-label="Закрыть">×</button></div>
+  
+  <div class="wd-tp" role="group" aria-label="Тема"><button type="button" data-tp="sites">Сайт</button><button type="button" data-tp="shop">Магазин</button><button type="button" data-tp="bots">Бот</button><button type="button" data-tp="video">Видео</button><button type="button" data-tp="kids">Сказка</button><button type="button" data-tp="learn">Обучение</button></div>
+  <label for="waText" class="wd-l">Ваше сообщение · можно дописать</label>
+  <div class="wd-bub"><textarea id="waText" rows="3"></textarea></div>
+  <div class="acts" id="waActs"><a class="btn am press" id="waGo" href="https://ig.me/m/pavelbrovko452" target="_blank" rel="noopener">Скопировать и открыть Direct ↗</a><button class="wd-link press" type="button" id="waCopy">Только скопировать</button></div>
   <p class="note" id="waStatus" role="status"></p>
+  <p class="note wd-note" id="waNote">Кнопка копирует текст и открывает Direct — останется вставить и отправить.</p>
 </div></dialog>
 
 <script src="v3/core.js" defer></script>
-<script src="v3/sites.js" defer></script>
-<script src="v3/bots.js" defer></script>
-<script src="v3/video.js" defer></script>
-<script src="v3/kids.js" defer></script>
-<script src="v3/learn.js" defer></script>
-<script src="v4/worlds.js" defer></script>
 <script src="v4/home.js" defer></script>
 <script src="v3/boot.js" defer></script>
 </body>
